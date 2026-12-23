@@ -1,0 +1,2605 @@
+[moonbitlang/core] bench argparse/globals_bench_test.mbt:16 ("bench parse inherited globals with an override") ok
+time (mean ± σ)         range (min … max) 
+   6.28 µs ±  20.73 ns     6.26 µs …   6.33 µs  in 10 ×  15312 runs
+[moonbitlang/core] bench async/http/cookie_wbtest.mbt:16 ("bench Set-Cookie parsing") ok
+name        time (mean ± σ)         range (min … max) 
+plain        150.89 ns ±   0.67 ns   149.84 ns … 151.60 ns  in 10 × 100000 runs
+long cookie    1.58 µs ±   1.48 ns     1.58 µs …   1.58 µs  in 10 ×  61693 runs
+flags        268.70 ns ±   0.56 ns   267.38 ns … 269.28 ns  in 10 × 100000 runs
+lowercase    499.49 ns ±   1.02 ns   498.30 ns … 501.24 ns  in 10 × 100000 runs
+mixed case   639.57 ns ±   0.52 ns   638.74 ns … 640.19 ns  in 10 × 100000 runs
+extensions   533.64 ns ±   2.91 ns   530.74 ns … 540.89 ns  in 10 × 100000 runs
+long value   716.31 ns ±   0.58 ns   715.49 ns … 717.34 ns  in 10 × 100000 runs
+[moonbitlang/core] bench async/socket/addr_test.mbt:30 ("bench IPv6 parsing") ok
+name          time (mean ± σ)         range (min … max) 
+compressed     741.15 ns ±  15.12 ns   732.19 ns … 769.28 ns  in 10 × 100000 runs
+full           647.54 ns ±  41.89 ns   629.40 ns … 764.39 ns  in 10 × 100000 runs
+embedded IPv4  575.80 ns ±   0.79 ns   574.62 ns … 576.81 ns  in 10 × 100000 runs
+invalid        592.55 ns ±   0.44 ns   592.04 ns … 593.42 ns  in 10 × 100000 runs
+[moonbitlang/core] bench async/websocket/utf8_validation_bench_wbtest.mbt:16 ("bench WebSocket UTF-8 validation") ok
+name            time (mean ± σ)         range (min … max) 
+ASCII 1 B          4.07 ns ±   0.02 ns     4.06 ns …   4.11 ns  in 10 × 100000 runs
+ASCII 8 B          3.25 ns ±   0.00 ns     3.25 ns …   3.26 ns  in 10 × 100000 runs
+ASCII 9 B          5.69 ns ±   0.01 ns     5.69 ns …   5.73 ns  in 10 × 100000 runs
+ASCII 16 B         3.80 ns ±   0.01 ns     3.79 ns …   3.83 ns  in 10 × 100000 runs
+mixed 126 B      117.13 ns ±   0.15 ns   117.02 ns … 117.43 ns  in 10 × 100000 runs
+ASCII 4096 B     187.15 ns ±   0.11 ns   187.07 ns … 187.42 ns  in 10 × 100000 runs
+Japanese 4095 B    2.75 µs ±   5.26 ns     2.74 µs …   2.76 µs  in 10 ×  36426 runs
+Chinese 4095 B     2.79 µs ± 124.54 ns     2.74 µs …   3.14 µs  in 10 ×  36429 runs
+[moonbitlang/core] bench bench/hash_bench_test.mbt:16 ("bench Hash for Bytes (small)") ok
+time (mean ± σ)         range (min … max) 
+  18.06 ns ±   0.02 ns    18.04 ns …  18.08 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bench/hash_bench_test.mbt:22 ("bench Hash for Bytes (medium)") ok
+time (mean ± σ)         range (min … max) 
+ 135.35 ns ±   0.17 ns   135.20 ns … 135.64 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bench/hash_bench_test.mbt:28 ("bench Hash for Bytes (large)") ok
+time (mean ± σ)         range (min … max) 
+   2.24 µs ±  49.90 ns     2.21 µs …   2.34 µs  in 10 ×  45143 runs
+[moonbitlang/core] bench bench/hash_bench_test.mbt:34 ("bench Hash for BytesView (small)") ok
+time (mean ± σ)         range (min … max) 
+  30.54 ns ±   0.06 ns    30.46 ns …  30.62 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bench/hash_bench_test.mbt:41 ("bench Hash for BytesView (medium)") ok
+time (mean ± σ)         range (min … max) 
+ 328.52 ns ±   0.86 ns   327.13 ns … 329.58 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bench/hash_bench_test.mbt:48 ("bench Hash for BytesView (large)") ok
+time (mean ± σ)         range (min … max) 
+   5.11 µs ±   6.39 ns     5.09 µs …   5.12 µs  in 10 ×  19651 runs
+[moonbitlang/core] bench bench/hash_bench_test.mbt:55 ("bench Hasher::combine_bytes (small)") ok
+time (mean ± σ)         range (min … max) 
+  24.26 ns ±   0.05 ns    24.17 ns …  24.34 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bench/hash_bench_test.mbt:65 ("bench Hasher::combine_bytes (medium)") ok
+time (mean ± σ)         range (min … max) 
+ 211.94 ns ±   0.73 ns   211.38 ns … 213.30 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bench/hash_bench_test.mbt:75 ("bench Hasher::combine_bytes (large)") ok
+time (mean ± σ)         range (min … max) 
+   3.20 µs ±   7.14 ns     3.19 µs …   3.22 µs  in 10 ×  31173 runs
+[moonbitlang/core] bench bigint/to_string_radix_bench_test.mbt:22 ("bench bigint to_string radix=7 (4000 bits)") ok
+time (mean ± σ)         range (min … max) 
+ 380.88 µs ±   1.47 µs   379.86 µs … 384.80 µs  in 10 ×    223 runs
+[moonbitlang/core] bench bigint/to_string_radix_bench_test.mbt:28 ("bench bigint to_string radix=36 (4000 bits)") ok
+time (mean ± σ)         range (min … max) 
+ 235.05 µs ± 242.35 ns   234.64 µs … 235.40 µs  in 10 ×    425 runs
+[moonbitlang/core] bench bigint/to_string_radix_bench_test.mbt:34 ("bench bigint to_string radix=10 reference (4000 bits)") ok
+time (mean ± σ)         range (min … max) 
+  11.69 µs ±  15.54 ns    11.68 µs …  11.72 µs  in 10 ×   8514 runs
+[moonbitlang/core] bench bigint/to_string_bench_test.mbt:30 ("bench BigInt::to_string n=40 digits") ok
+time (mean ± σ)         range (min … max) 
+ 230.13 ns ±   0.18 ns   229.92 ns … 230.42 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bigint/to_string_bench_test.mbt:36 ("bench BigInt::to_string n=400 digits") ok
+time (mean ± σ)         range (min … max) 
+   1.90 µs ±   0.42 ns     1.90 µs …   1.90 µs  in 10 ×  52493 runs
+[moonbitlang/core] bench bigint/to_string_bench_test.mbt:42 ("bench BigInt::to_string n=4000 digits") ok
+time (mean ± σ)         range (min … max) 
+  86.94 µs ±   1.91 µs    85.97 µs …  90.71 µs  in 10 ×   1141 runs
+[moonbitlang/core] bench bigint/to_string_bench_test.mbt:48 ("bench BigInt::to_string n=40000 digits") ok
+time (mean ± σ)         range (min … max) 
+   4.44 ms ±   8.34 µs     4.43 ms …   4.46 ms  in 10 ×     22 runs
+[moonbitlang/core] bench bigint/to_string_bench_test.mbt:54 ("bench BigInt::to_string n=250000 digits") ok
+time (mean ± σ)         range (min … max) 
+  67.17 ms ± 121.17 µs    67.03 ms …  67.44 ms  in 10 ×      2 runs
+[moonbitlang/core] bench bigint/from_string_bench_test.mbt:29 ("bench parse_bigint n=19 digits") ok
+time (mean ± σ)         range (min … max) 
+  68.31 ns ±   0.04 ns    68.26 ns …  68.37 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bigint/from_string_bench_test.mbt:35 ("bench parse_bigint n=40 digits") ok
+time (mean ± σ)         range (min … max) 
+ 209.51 ns ±   0.43 ns   209.06 ns … 210.20 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bigint/from_string_bench_test.mbt:41 ("bench parse_bigint n=400 digits") ok
+time (mean ± σ)         range (min … max) 
+   2.25 µs ±   4.02 ns     2.24 µs …   2.25 µs  in 10 ×  44295 runs
+[moonbitlang/core] bench bigint/from_string_bench_test.mbt:47 ("bench parse_bigint n=4000 digits") ok
+time (mean ± σ)         range (min … max) 
+  85.84 µs ±  98.64 ns    85.75 µs …  86.00 µs  in 10 ×   1166 runs
+[moonbitlang/core] bench bigint/from_string_bench_test.mbt:53 ("bench parse_bigint n=20000 digits") ok
+time (mean ± σ)         range (min … max) 
+   1.72 ms ±  92.08 µs     1.68 ms …   1.97 ms  in 10 ×     60 runs
+[moonbitlang/core] bench bigint/from_octets_bench_test.mbt:21 ("bench BigInt::from_octets n=64") ok
+time (mean ± σ)         range (min … max) 
+  37.51 ns ±   0.05 ns    37.46 ns …  37.58 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bigint/from_octets_bench_test.mbt:27 ("bench BigInt::from_octets n=1024") ok
+time (mean ± σ)         range (min … max) 
+ 286.67 ns ±   0.47 ns   286.16 ns … 287.75 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bigint/division_bench_test.mbt:75 ("bench BigInt balanced division n=4000 digits") ok
+time (mean ± σ)         range (min … max) 
+ 105.74 µs ±   2.33 µs   104.24 µs … 110.32 µs  in 10 ×    954 runs
+[moonbitlang/core] bench bigint/division_bench_test.mbt:81 ("bench BigInt balanced division n=40000 digits") ok
+time (mean ± σ)         range (min … max) 
+   4.07 ms ±   6.03 µs     4.06 ms …   4.08 ms  in 10 ×     25 runs
+[moonbitlang/core] bench bigint/division_bench_test.mbt:87 ("bench BigInt balanced division n=250000 digits") ok
+time (mean ± σ)         range (min … max) 
+  88.98 ms ± 199.08 µs    88.81 ms …  89.35 ms  in 10 ×      2 runs
+[moonbitlang/core] bench bigint/division_bench_test.mbt:93 ("bench BigInt unbalanced division q=65536 d=64 limbs") ok
+time (mean ± σ)         range (min … max) 
+  13.02 ms ± 295.92 µs    12.91 ms …  13.86 ms  in 10 ×      8 runs
+[moonbitlang/core] bench bigint/division_bench_test.mbt:99 ("bench BigInt narrow division q=9 d=64 limbs") ok
+time (mean ± σ)         range (min … max) 
+ 666.60 ns ±   0.39 ns   666.16 ns … 667.36 ns  in 10 × 100000 runs
+[moonbitlang/core] bench buffer/write_bench_test.mbt:30 ("bench Buffer::write_byte n=4096") ok
+time (mean ± σ)         range (min … max) 
+   7.74 µs ±  20.62 ns     7.72 µs …   7.79 µs  in 10 ×  12945 runs
+[moonbitlang/core] bench buffer/write_bench_test.mbt:42 ("bench Buffer::write_uint16_be n=4096") ok
+time (mean ± σ)         range (min … max) 
+   8.30 µs ±   6.02 ns     8.29 µs …   8.31 µs  in 10 ×  12046 runs
+[moonbitlang/core] bench buffer/write_bench_test.mbt:54 ("bench Buffer::write_uint_le n=4096") ok
+time (mean ± σ)         range (min … max) 
+   9.39 µs ± 217.44 ns     9.24 µs …   9.80 µs  in 10 ×  10919 runs
+[moonbitlang/core] bench buffer/write_bench_test.mbt:66 ("bench Buffer::write_uint64_be n=4096") ok
+time (mean ± σ)         range (min … max) 
+  21.75 µs ± 490.62 ns    21.53 µs …  23.10 µs  in 10 ×   4639 runs
+[moonbitlang/core] bench buffer/write_bench_test.mbt:78 ("bench Buffer::write_char_utf8 ASCII n=4096") ok
+time (mean ± σ)         range (min … max) 
+   9.55 µs ±  66.31 ns     9.46 µs …   9.61 µs  in 10 ×  10576 runs
+[moonbitlang/core] bench buffer/write_bench_test.mbt:90 ("bench Buffer::write_char_utf8 non-BMP n=4096") ok
+time (mean ± σ)         range (min … max) 
+  13.53 µs ± 128.32 ns    13.34 µs …  13.62 µs  in 10 ×   7344 runs
+[moonbitlang/core] bench buffer/write_bench_test.mbt:103 ("bench Buffer::write_char_utf16le BMP n=4096") ok
+time (mean ± σ)         range (min … max) 
+   8.23 µs ±  33.08 ns     8.19 µs …   8.30 µs  in 10 ×  12057 runs
+[moonbitlang/core] bench buffer/write_bench_test.mbt:115 ("bench Buffer::write_string_utf16le chunks n=4096") ok
+time (mean ± σ)         range (min … max) 
+  51.68 µs ±  32.33 ns    51.64 µs …  51.74 µs  in 10 ×   1936 runs
+[moonbitlang/core] bench buffer/write_bench_test.mbt:130 ("bench @buffer.from_array n=4096") ok
+time (mean ± σ)         range (min … max) 
+   2.00 µs ±   2.96 ns     2.00 µs …   2.01 µs  in 10 ×  50021 runs
+[moonbitlang/core] bench buffer/default_capacity_bench_test.mbt:18 ("bench Buffer default empty") ok
+time (mean ± σ)         range (min … max) 
+  24.19 ns ±   0.03 ns    24.16 ns …  24.24 ns  in 10 × 100000 runs
+[moonbitlang/core] bench buffer/default_capacity_bench_test.mbt:23 ("bench Buffer default 16 bytes") ok
+time (mean ± σ)         range (min … max) 
+ 112.41 ns ±   0.29 ns   112.02 ns … 112.88 ns  in 10 × 100000 runs
+[moonbitlang/core] bench buffer/default_capacity_bench_test.mbt:34 ("bench Buffer default 4 uint32") ok
+time (mean ± σ)         range (min … max) 
+ 102.00 ns ±   0.46 ns   101.06 ns … 102.43 ns  in 10 × 100000 runs
+[moonbitlang/core] bench buffer/default_capacity_bench_test.mbt:45 ("bench Buffer default 64 bytes") ok
+time (mean ± σ)         range (min … max) 
+ 230.71 ns ±   0.33 ns   230.33 ns … 231.34 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:34 ("bench ArrayView::at Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+  70.35 µs ±   1.83 µs    68.76 µs …  73.40 µs  in 10 ×   1461 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:47 ("bench ArrayView::get Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+  69.60 µs ± 412.94 ns    68.71 µs …  70.01 µs  in 10 ×   1462 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:62 ("bench ArrayView::unsafe_get Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+  61.65 µs ± 139.76 ns    61.49 µs …  62.01 µs  in 10 ×   1627 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:75 ("bench ArrayView::rev_fold Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+  54.56 µs ±  40.21 ns    54.46 µs …  54.60 µs  in 10 ×   1839 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:82 ("bench ArrayView::rev_foldi Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+  45.68 µs ± 979.92 ns    45.21 µs …  48.10 µs  in 10 ×   2218 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:91 ("bench ArrayView::equal Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+  89.39 µs ± 461.14 ns    88.84 µs …  89.98 µs  in 10 ×   1120 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:99 ("bench ArrayView::compare Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+  97.04 µs ±   2.67 µs    92.72 µs …  99.82 µs  in 10 ×   1083 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:107 ("bench MutArrayView::at Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+  69.76 µs ± 335.74 ns    69.21 µs …  70.25 µs  in 10 ×   1452 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:120 ("bench MutArrayView::unsafe_get Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+  61.66 µs ± 151.11 ns    61.48 µs …  61.97 µs  in 10 ×   1563 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:133 ("bench MutArrayView::set Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+  89.57 µs ±   4.34 µs    87.81 µs … 101.54 µs  in 10 ×   1138 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:145 ("bench MutArrayView::unsafe_set Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+  74.74 µs ± 367.24 ns    74.37 µs …  75.11 µs  in 10 ×   1333 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:157 ("bench BytesView::at n=100000") ok
+time (mean ± σ)         range (min … max) 
+  54.23 µs ±  20.43 ns    54.20 µs …  54.26 µs  in 10 ×   1844 runs
+[moonbitlang/core] bench builtin/view_bench_test.mbt:170 ("bench BytesView::unsafe_get n=100000") ok
+time (mean ± σ)         range (min … max) 
+  46.36 µs ± 105.43 ns    46.26 µs …  46.54 µs  in 10 ×   2215 runs
+[moonbitlang/core] bench builtin/stringview_clamped_view_bench_test.mbt:44 ("bench StringView::clamped_view start only") ok
+time (mean ± σ)         range (min … max) 
+ 208.16 ns ±   0.08 ns   208.09 ns … 208.36 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringview_clamped_view_bench_test.mbt:70 ("bench StringView::clamped_view mixed starts") ok
+time (mean ± σ)         range (min … max) 
+ 195.41 ns ±   0.31 ns   195.16 ns … 196.02 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_utf16_bench_test.mbt:16 ("bench UTF-16 StringBuilder write string 1M units") ok
+time (mean ± σ)         range (min … max) 
+ 153.23 µs ± 806.46 ns   152.16 µs … 154.36 µs  in 10 ×    648 runs
+[moonbitlang/core] bench builtin/stringbuilder_utf16_bench_test.mbt:26 ("bench UTF-16 StringBuilder write view offset 1M units") ok
+time (mean ± σ)         range (min … max) 
+ 154.44 µs ±   1.68 µs   152.74 µs … 157.54 µs  in 10 ×    630 runs
+[moonbitlang/core] bench builtin/stringbuilder_utf16_bench_test.mbt:37 ("bench UTF-16 StringBuilder write chunks 4096x32") ok
+time (mean ± σ)         range (min … max) 
+  27.81 µs ± 440.61 ns    27.56 µs …  28.82 µs  in 10 ×   3388 runs
+[moonbitlang/core] bench builtin/stringbuilder_utf16_bench_test.mbt:49 ("bench UTF-16 StringBuilder short write 7 units") ok
+time (mean ± σ)         range (min … max) 
+  64.74 ns ±   0.03 ns    64.68 ns …  64.78 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_utf16_bench_test.mbt:58 ("bench UTF-16 StringBuilder block write 8 units") ok
+time (mean ± σ)         range (min … max) 
+  62.26 ns ±   0.05 ns    62.21 ns …  62.37 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_utf16_bench_test.mbt:67 ("bench UTF-16 StringBuilder write char control 4096") ok
+time (mean ± σ)         range (min … max) 
+   9.89 µs ±   1.16 µs     8.20 µs …  10.63 µs  in 10 ×  12137 runs
+[moonbitlang/core] bench builtin/stringbuilder_utf16_bench_test.mbt:78 ("bench UTF-16 JSON stringify plain string 128k units") ok
+time (mean ± σ)         range (min … max) 
+  31.68 µs ± 120.99 ns    31.56 µs …  31.88 µs  in 10 ×   3128 runs
+[moonbitlang/core] bench builtin/stringbuilder_utf16_bench_test.mbt:84 ("bench UTF-16 JSON stringify 1000 strings 128-unit prefixes") ok
+time (mean ± σ)         range (min … max) 
+  51.22 µs ±   1.54 µs    50.22 µs …  54.27 µs  in 10 ×   1997 runs
+[moonbitlang/core] bench builtin/stringbuilder_utf16_bench_test.mbt:93 ("bench UTF-16 JSON stringify 64 prose strings with newline") ok
+time (mean ± σ)         range (min … max) 
+ 187.54 µs ±   1.67 µs   186.60 µs … 191.64 µs  in 10 ×    536 runs
+[moonbitlang/core] bench builtin/stringbuilder_reset_bench_test.mbt:16 ("bench StringBuilder full convert reset 4096") ok
+time (mean ± σ)         range (min … max) 
+ 166.12 µs ±  53.87 ns   166.05 µs … 166.22 µs  in 10 ×    602 runs
+[moonbitlang/core] bench builtin/stringbuilder_reset_bench_test.mbt:28 ("bench StringBuilder partial convert reset 4096") ok
+time (mean ± σ)         range (min … max) 
+ 165.81 µs ±  83.00 ns   165.72 µs … 165.92 µs  in 10 ×    604 runs
+[moonbitlang/core] bench builtin/stringbuilder_reset_bench_test.mbt:40 ("bench StringBuilder write reset without conversion 4096") ok
+time (mean ± σ)         range (min … max) 
+  70.61 µs ±   1.47 µs    69.70 µs …  73.37 µs  in 10 ×   1435 runs
+[moonbitlang/core] bench builtin/stringbuilder_large_bench_test.mbt:23 ("bench StringBuilder reserve 1 MiB") ok
+time (mean ± σ)         range (min … max) 
+  48.66 ns ±   0.14 ns    48.49 ns …  48.85 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_large_bench_test.mbt:29 ("bench StringBuilder reserve 8 MiB") ok
+time (mean ± σ)         range (min … max) 
+  48.63 ns ±   0.05 ns    48.54 ns …  48.71 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_large_bench_test.mbt:35 ("bench StringBuilder reserve 32 MiB") ok
+time (mean ± σ)         range (min … max) 
+  48.26 ns ±   0.08 ns    48.18 ns …  48.43 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_large_bench_test.mbt:41 ("bench StringBuilder build 1 MiB") ok
+time (mean ± σ)         range (min … max) 
+  72.16 µs ± 237.28 ns    71.86 µs …  72.58 µs  in 10 ×   1297 runs
+[moonbitlang/core] bench builtin/stringbuilder_large_bench_test.mbt:52 ("bench StringBuilder build 8 MiB") ok
+time (mean ± σ)         range (min … max) 
+ 684.59 µs ±   2.53 µs   681.56 µs … 690.04 µs  in 10 ×    146 runs
+[moonbitlang/core] bench builtin/stringbuilder_large_bench_test.mbt:63 ("bench StringBuilder build 32 MiB") ok
+time (mean ± σ)         range (min … max) 
+   2.66 ms ±   4.18 µs     2.65 ms …   2.67 ms  in 10 ×     38 runs
+[moonbitlang/core] bench builtin/stringbuilder_capacity_bench_test.mbt:16 ("bench StringBuilder default empty") ok
+time (mean ± σ)         range (min … max) 
+  32.45 ns ±   0.04 ns    32.39 ns …  32.51 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_capacity_bench_test.mbt:21 ("bench StringBuilder default 8 ASCII chars") ok
+time (mean ± σ)         range (min … max) 
+  76.71 ns ±   0.18 ns    76.50 ns …  76.92 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_capacity_bench_test.mbt:32 ("bench StringBuilder default 4 non-BMP chars") ok
+time (mean ± σ)         range (min … max) 
+  69.59 ns ±   0.03 ns    69.54 ns …  69.63 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_capacity_bench_test.mbt:43 ("bench StringBuilder default single 7-unit string") ok
+time (mean ± σ)         range (min … max) 
+  64.72 ns ±   0.03 ns    64.68 ns …  64.76 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_capacity_bench_test.mbt:52 ("bench StringBuilder default single 64k-unit string") ok
+time (mean ± σ)         range (min … max) 
+   9.11 µs ± 229.08 ns     8.77 µs …   9.27 µs  in 10 ×  11316 runs
+[moonbitlang/core] bench builtin/stringbuilder_capacity_bench_test.mbt:62 ("bench StringBuilder explicit zero 8 ASCII chars") ok
+time (mean ± σ)         range (min … max) 
+  91.02 ns ±   0.17 ns    90.83 ns …  91.23 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_capacity_bench_test.mbt:73 ("bench StringBuilder join 64 strings") ok
+time (mean ± σ)         range (min … max) 
+ 585.50 ns ±   0.79 ns   584.46 ns … 586.57 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_capacity_bench_test.mbt:79 ("bench StringBuilder default single ASCII char") ok
+time (mean ± σ)         range (min … max) 
+  57.49 ns ±   0.39 ns    57.29 ns …  58.53 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_capacity_bench_test.mbt:88 ("bench StringBuilder default 32 ASCII chars") ok
+time (mean ± σ)         range (min … max) 
+ 187.19 ns ±   2.60 ns   186.06 ns … 194.54 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/stringbuilder_bench_test.mbt:28 ("bench StringBuilder::write_string chunks n=4096") ok
+time (mean ± σ)         range (min … max) 
+  20.77 µs ±   4.84 ns    20.77 µs …  20.78 µs  in 10 ×   4824 runs
+[moonbitlang/core] bench builtin/stringbuilder_bench_test.mbt:41 ("bench StringBuilder::write_view chunks n=4096") ok
+time (mean ± σ)         range (min … max) 
+  20.94 µs ±  13.86 ns    20.92 µs …  20.96 µs  in 10 ×   4767 runs
+[moonbitlang/core] bench builtin/stringbuilder_bench_test.mbt:54 ("bench StringBuilder::write_stringview chunks n=4096") ok
+time (mean ± σ)         range (min … max) 
+  20.65 µs ±  10.65 ns    20.63 µs …  20.67 µs  in 10 ×   4845 runs
+[moonbitlang/core] bench builtin/stringbuilder_bench_test.mbt:67 ("bench StringBuilder::write_char ASCII n=4096") ok
+time (mean ± σ)         range (min … max) 
+  10.23 µs ±   1.47 µs     8.18 µs …  12.22 µs  in 10 ×  12170 runs
+[moonbitlang/core] bench builtin/stringbuilder_bench_test.mbt:79 ("bench StringBuilder::write_char non-BMP n=4096") ok
+time (mean ± σ)         range (min … max) 
+  13.19 µs ±   1.78 µs    11.11 µs …  14.58 µs  in 10 ×   8983 runs
+[moonbitlang/core] bench builtin/stringbuilder_bench_test.mbt:92 ("bench StringBuilder::reset reuse spare capacity n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 117.02 µs ±  55.43 ns   116.94 µs … 117.10 µs  in 10 ×    855 runs
+[moonbitlang/core] bench builtin/string_to_upper_bench_test.mbt:61 ("bench String::to_upper short") ok
+time (mean ± σ)         range (min … max) 
+  32.31 ns ±   0.05 ns    32.26 ns …  32.39 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_upper_bench_test.mbt:66 ("bench String::to_upper long") ok
+time (mean ± σ)         range (min … max) 
+ 144.66 ns ±   0.28 ns   144.38 ns … 145.23 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_upper_bench_test.mbt:71 ("bench String::to_upper sparse") ok
+time (mean ± σ)         range (min … max) 
+ 145.21 ns ±   1.93 ns   144.09 ns … 149.62 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_upper_bench_test.mbt:76 ("bench String::to_upper late-lowercase") ok
+time (mean ± σ)         range (min … max) 
+ 156.80 ns ±   5.00 ns   152.78 ns … 165.39 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_upper_bench_test.mbt:81 ("bench String::to_upper one-unit runs") ok
+time (mean ± σ)         range (min … max) 
+ 155.99 ns ±   0.15 ns   155.80 ns … 156.21 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_upper_bench_test.mbt:86 ("bench String::to_upper all-lowercase") ok
+time (mean ± σ)         range (min … max) 
+ 144.94 ns ±   0.25 ns   144.55 ns … 145.19 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_upper_bench_test.mbt:91 ("bench String::to_upper no-change short") ok
+time (mean ± σ)         range (min … max) 
+  20.72 ns ±   0.05 ns    20.68 ns …  20.82 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_upper_bench_test.mbt:96 ("bench String::to_upper no-change long") ok
+time (mean ± σ)         range (min … max) 
+  57.96 ns ±   0.10 ns    57.87 ns …  58.15 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_upper_bench_test.mbt:101 ("bench StringView::to_upper short") ok
+time (mean ± σ)         range (min … max) 
+  34.44 ns ±   0.06 ns    34.39 ns …  34.56 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_upper_bench_test.mbt:106 ("bench StringView::to_upper long") ok
+time (mean ± σ)         range (min … max) 
+ 147.45 ns ±   0.48 ns   147.03 ns … 148.27 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_upper_bench_test.mbt:111 ("bench StringView::to_upper no-change long") ok
+time (mean ± σ)         range (min … max) 
+  59.96 ns ±   0.08 ns    59.89 ns …  60.15 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_lower_bench_test.mbt:61 ("bench String::to_lower short") ok
+time (mean ± σ)         range (min … max) 
+  32.31 ns ±   0.03 ns    32.27 ns …  32.36 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_lower_bench_test.mbt:66 ("bench String::to_lower long") ok
+time (mean ± σ)         range (min … max) 
+ 144.89 ns ±   0.05 ns   144.83 ns … 144.99 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_lower_bench_test.mbt:71 ("bench String::to_lower sparse") ok
+time (mean ± σ)         range (min … max) 
+ 144.86 ns ±   0.22 ns   144.54 ns … 145.23 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_lower_bench_test.mbt:76 ("bench String::to_lower late-uppercase") ok
+time (mean ± σ)         range (min … max) 
+ 151.26 ns ±   0.22 ns   150.99 ns … 151.57 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_lower_bench_test.mbt:81 ("bench String::to_lower one-unit runs") ok
+time (mean ± σ)         range (min … max) 
+ 144.65 ns ±   0.21 ns   144.44 ns … 145.14 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_lower_bench_test.mbt:86 ("bench String::to_lower all-uppercase") ok
+time (mean ± σ)         range (min … max) 
+ 144.28 ns ±   0.19 ns   144.09 ns … 144.70 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_lower_bench_test.mbt:91 ("bench String::to_lower no-change short") ok
+time (mean ± σ)         range (min … max) 
+  20.72 ns ±   0.03 ns    20.69 ns …  20.78 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_lower_bench_test.mbt:96 ("bench String::to_lower no-change long") ok
+time (mean ± σ)         range (min … max) 
+  57.89 ns ±   0.04 ns    57.85 ns …  57.96 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_lower_bench_test.mbt:101 ("bench StringView::to_lower short") ok
+time (mean ± σ)         range (min … max) 
+  34.17 ns ±   0.03 ns    34.13 ns …  34.22 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_lower_bench_test.mbt:106 ("bench StringView::to_lower long") ok
+time (mean ± σ)         range (min … max) 
+ 147.43 ns ±   0.43 ns   147.04 ns … 148.15 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_lower_bench_test.mbt:111 ("bench StringView::to_lower no-change long") ok
+time (mean ± σ)         range (min … max) 
+  59.97 ns ±   0.10 ns    59.89 ns …  60.24 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_array_bench_test.mbt:24 ("bench String::to_array ASCII 51 chars") ok
+time (mean ± σ)         range (min … max) 
+ 138.85 ns ±   0.09 ns   138.73 ns … 139.03 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_to_array_bench_test.mbt:29 ("bench String::to_array mixed 1KB") ok
+time (mean ± σ)         range (min … max) 
+   1.90 µs ±  25.09 ns     1.89 µs …   1.97 µs  in 10 ×  50316 runs
+[moonbitlang/core] bench builtin/string_to_array_bench_test.mbt:34 ("bench StringView::to_array mixed 1KB") ok
+time (mean ± σ)         range (min … max) 
+   1.91 µs ±  40.58 ns     1.89 µs …   1.98 µs  in 10 ×  53022 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:53 ("bench split_once short ':'") ok
+time (mean ± σ)         range (min … max) 
+ 134.57 ns ±   0.17 ns   134.41 ns … 134.79 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:60 ("bench split_once short ': '") ok
+time (mean ± σ)         range (min … max) 
+ 181.81 ns ±   0.21 ns   181.56 ns … 182.16 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:67 ("bench split_once short crlfcrlf") ok
+time (mean ± σ)         range (min … max) 
+ 105.40 ns ±   0.23 ns   105.18 ns … 105.80 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:76 ("bench split_once long ':'") ok
+time (mean ± σ)         range (min … max) 
+ 211.40 ns ±   0.10 ns   211.29 ns … 211.63 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:83 ("bench split_once long ': '") ok
+time (mean ± σ)         range (min … max) 
+ 361.62 ns ±   0.21 ns   361.36 ns … 362.07 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:90 ("bench split_once long crlfcrlf") ok
+time (mean ± σ)         range (min … max) 
+ 365.29 ns ±   0.19 ns   365.07 ns … 365.66 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:99 ("bench find header terminator in builder text") ok
+time (mean ± σ)         range (min … max) 
+  87.57 ns ±   0.09 ns    87.47 ns …  87.74 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:110 ("bench bounded find z 32 in 1MiB") ok
+time (mean ± σ)         range (min … max) 
+  15.38 ns ±   0.02 ns    15.35 ns …  15.43 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:117 ("bench bounded rev_find z 32 in 1MiB") ok
+time (mean ± σ)         range (min … max) 
+  16.94 ns ±   0.01 ns    16.93 ns …  16.96 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:124 ("bench bounded find zz 32 in 1MiB") ok
+time (mean ± σ)         range (min … max) 
+  20.22 ns ±   0.03 ns    20.19 ns …  20.29 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:131 ("bench find hit start n=256") ok
+time (mean ± σ)         range (min … max) 
+  13.47 ns ±   0.01 ns    13.44 ns …  13.49 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:137 ("bench reverse hit end n=256") ok
+time (mean ± σ)         range (min … max) 
+  14.02 ns ±   0.02 ns    13.98 ns …  14.05 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:143 ("bench dense aZ n=65536") ok
+time (mean ± σ)         range (min … max) 
+   6.13 µs ± 100.23 ns     5.99 µs …   6.22 µs  in 10 ×  15984 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:149 ("bench unicode find miss n=256") ok
+time (mean ± σ)         range (min … max) 
+  25.94 ns ±   0.03 ns    25.91 ns …  26.00 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:155 ("bench threshold m249 n=65536") ok
+time (mean ± σ)         range (min … max) 
+ 173.99 µs ± 310.83 ns   173.44 µs … 174.36 µs  in 10 ×    575 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:162 ("bench threshold m250 n=65536") ok
+time (mean ± σ)         range (min … max) 
+ 172.60 µs ± 352.00 ns   172.09 µs … 173.17 µs  in 10 ×    580 runs
+[moonbitlang/core] bench builtin/string_search_workloads_bench_test.mbt:169 ("bench threshold m251 n=65536") ok
+time (mean ± σ)         range (min … max) 
+ 174.52 µs ±   3.78 µs   172.35 µs … 181.81 µs  in 10 ×    573 runs
+[moonbitlang/core] bench builtin/string_methods_bench_test.mbt:36 ("bench StringView::has_prefix match n=100000 needle=128") ok
+time (mean ± σ)         range (min … max) 
+  22.66 ns ±   0.56 ns    22.22 ns …  23.46 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_methods_bench_test.mbt:45 ("bench StringView::has_prefix mismatch n=100000 needle=128") ok
+time (mean ± σ)         range (min … max) 
+  11.06 ns ±   0.03 ns    11.03 ns …  11.13 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_methods_bench_test.mbt:54 ("bench StringView::has_suffix match n=100000 needle=128") ok
+time (mean ± σ)         range (min … max) 
+  22.86 ns ±   0.03 ns    22.82 ns …  22.91 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_methods_bench_test.mbt:63 ("bench StringView::has_suffix mismatch n=100000 needle=128") ok
+time (mean ± σ)         range (min … max) 
+  11.73 ns ±   0.03 ns    11.71 ns …  11.79 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_join_bench_test.mbt:16 ("bench join FixedArray 64 short strings") ok
+time (mean ± σ)         range (min … max) 
+ 586.67 ns ±   2.04 ns   585.08 ns … 592.08 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_join_bench_test.mbt:22 ("bench join ArrayView 64 offset views") ok
+time (mean ± σ)         range (min … max) 
+ 588.22 ns ±   0.94 ns   587.42 ns … 589.65 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_join_bench_test.mbt:29 ("bench join Iter 64 short strings") ok
+time (mean ± σ)         range (min … max) 
+   1.10 µs ±   0.77 ns     1.10 µs …   1.10 µs  in 10 ×  90671 runs
+[moonbitlang/core] bench builtin/string_join_bench_test.mbt:35 ("bench join FixedArray 1 MiB content") ok
+time (mean ± σ)         range (min … max) 
+  52.02 µs ± 167.28 ns    51.84 µs …  52.24 µs  in 10 ×   1930 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:16 ("bench find one code unit absent n=4") ok
+time (mean ± σ)         range (min … max) 
+  14.83 ns ±   0.03 ns    14.80 ns …  14.89 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:22 ("bench find one code unit absent n=8") ok
+time (mean ± σ)         range (min … max) 
+  14.55 ns ±   0.05 ns    14.51 ns …  14.64 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:28 ("bench find one code unit present@0 n=8") ok
+time (mean ± σ)         range (min … max) 
+  13.49 ns ±   0.06 ns    13.43 ns …  13.62 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:34 ("bench find one code unit absent n=64") ok
+time (mean ± σ)         range (min … max) 
+  17.02 ns ±   0.03 ns    16.99 ns …  17.07 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:40 ("bench find one code unit absent n=256") ok
+time (mean ± σ)         range (min … max) 
+  29.32 ns ±   0.06 ns    29.16 ns …  29.36 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:46 ("bench find one code unit present@end n=256") ok
+time (mean ± σ)         range (min … max) 
+  26.34 ns ±   0.04 ns    26.30 ns …  26.41 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:52 ("bench rev_find one code unit absent n=256") ok
+time (mean ± σ)         range (min … max) 
+  26.76 ns ±   0.06 ns    26.70 ns …  26.88 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:58 ("bench rev_find one code unit present@start n=256") ok
+time (mean ± σ)         range (min … max) 
+  26.25 ns ±   0.09 ns    26.18 ns …  26.46 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:64 ("bench rev_find one code unit present@end n=8") ok
+time (mean ± σ)         range (min … max) 
+  13.49 ns ±   0.03 ns    13.45 ns …  13.56 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:70 ("bench StringView find one code unit absent n=256") ok
+time (mean ± σ)         range (min … max) 
+  25.94 ns ±   0.02 ns    25.92 ns …  25.97 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:77 ("bench StringView rev_find one code unit absent n=256") ok
+time (mean ± σ)         range (min … max) 
+  26.50 ns ±   0.05 ns    26.44 ns …  26.58 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:84 ("bench find two anchors absent n=256") ok
+time (mean ± σ)         range (min … max) 
+  44.52 ns ±   0.98 ns    43.64 ns …  46.48 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:90 ("bench find two anchors present@end n=256") ok
+time (mean ± σ)         range (min … max) 
+  41.68 ns ±   0.04 ns    41.62 ns …  41.74 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:96 ("bench find two anchors dense false positives n=256") ok
+time (mean ± σ)         range (min … max) 
+ 691.98 ns ±   0.69 ns   691.23 ns … 693.47 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:102 ("bench find two anchors long absent n=256") ok
+time (mean ± σ)         range (min … max) 
+  36.48 ns ±   0.04 ns    36.43 ns …  36.54 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:108 ("bench rev_find two anchors absent n=256") ok
+time (mean ± σ)         range (min … max) 
+  38.98 ns ±   0.05 ns    38.92 ns …  39.08 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:114 ("bench rev_find two anchors present@start n=256") ok
+time (mean ± σ)         range (min … max) 
+  38.17 ns ±   0.06 ns    38.10 ns …  38.26 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:120 ("bench rev_find two anchors dense false positives n=256") ok
+time (mean ± σ)         range (min … max) 
+ 690.45 ns ±   0.34 ns   689.99 ns … 691.06 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:126 ("bench StringView find two anchors absent n=256") ok
+time (mean ± σ)         range (min … max) 
+  41.95 ns ±   0.04 ns    41.90 ns …  42.02 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:133 ("bench rev_find one code unit absent n=16") ok
+time (mean ± σ)         range (min … max) 
+  14.85 ns ±   0.04 ns    14.80 ns …  14.91 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:139 ("bench rev_find one code unit absent n=64") ok
+time (mean ± σ)         range (min … max) 
+  18.63 ns ±   0.89 ns    17.55 ns …  19.79 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:145 ("bench rev_find one code unit absent n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 199.75 ns ±   0.21 ns   199.56 ns … 200.18 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:151 ("bench find one code unit absent n=16") ok
+time (mean ± σ)         range (min … max) 
+  15.09 ns ±   0.02 ns    15.07 ns …  15.13 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:157 ("bench find one code unit absent n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 231.15 ns ±   0.11 ns   231.05 ns … 231.42 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:163 ("bench find two anchors absent n=24") ok
+time (mean ± σ)         range (min … max) 
+  21.88 ns ±   0.03 ns    21.85 ns …  21.93 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:169 ("bench find two anchors absent n=40") ok
+time (mean ± σ)         range (min … max) 
+  23.22 ns ±   0.02 ns    23.20 ns …  23.25 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:175 ("bench find two anchors absent n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 408.69 ns ±   0.44 ns   407.92 ns … 409.40 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:181 ("bench rev_find two anchors absent n=40") ok
+time (mean ± σ)         range (min … max) 
+  20.50 ns ±   0.03 ns    20.47 ns …  20.54 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_code_unit_bench_test.mbt:187 ("bench rev_find two anchors absent n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 364.26 ns ±   0.35 ns   363.84 ns … 364.71 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_adversary_bench_test.mbt:26 ("bench find adversary m=64 n=4096") ok
+time (mean ± σ)         range (min … max) 
+  11.02 µs ± 100.02 ns    10.88 µs …  11.20 µs  in 10 ×   9252 runs
+[moonbitlang/core] bench builtin/string_find_adversary_bench_test.mbt:33 ("bench rev_find adversary m=64 n=4096") ok
+time (mean ± σ)         range (min … max) 
+  10.48 µs ±  24.42 ns    10.46 µs …  10.55 µs  in 10 ×   9083 runs
+[moonbitlang/core] bench builtin/string_find_adversary_bench_test.mbt:40 ("bench find adversary m=512 n=65536") ok
+time (mean ± σ)         range (min … max) 
+ 176.23 µs ±   1.08 µs   175.00 µs … 178.86 µs  in 10 ×    463 runs
+[moonbitlang/core] bench builtin/string_find_adversary_bench_test.mbt:47 ("bench find dense miss fast path n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 407.53 ns ±   0.44 ns   406.96 ns … 408.15 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_find_adversary_bench_test.mbt:53 ("bench find rare hit end fast path n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 391.76 ns ±   0.48 ns   390.95 ns … 392.45 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:61 ("bench String::escape short plain") ok
+time (mean ± σ)         range (min … max) 
+ 101.07 ns ±   0.40 ns   100.60 ns … 101.88 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:66 ("bench String::escape short escaped") ok
+time (mean ± σ)         range (min … max) 
+ 121.01 ns ±   0.21 ns   120.65 ns … 121.44 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:71 ("bench String::escape threshold plain") ok
+time (mean ± σ)         range (min … max) 
+ 100.07 ns ±   0.17 ns    99.82 ns … 100.34 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:76 ("bench String::escape prose") ok
+time (mean ± σ)         range (min … max) 
+ 145.54 ns ±   0.26 ns   145.14 ns … 145.90 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:81 ("bench String::escape escape-first") ok
+time (mean ± σ)         range (min … max) 
+ 136.82 ns ±   0.25 ns   136.43 ns … 137.12 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:86 ("bench String::escape long plain") ok
+time (mean ± σ)         range (min … max) 
+   1.17 µs ±  14.45 ns     1.16 µs …   1.19 µs  in 10 ×  86315 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:91 ("bench String::escape long dense") ok
+time (mean ± σ)         range (min … max) 
+  12.99 µs ± 777.44 ns    12.69 µs …  15.18 µs  in 10 ×   7565 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:96 ("bench String::escape long all-escaped") ok
+time (mean ± σ)         range (min … max) 
+  23.79 µs ±  20.72 ns    23.77 µs …  23.83 µs  in 10 ×   4201 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:101 ("bench String::escape long unicode") ok
+time (mean ± σ)         range (min … max) 
+   1.16 µs ±  31.69 ns     1.12 µs …   1.21 µs  in 10 ×  89878 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:106 ("bench StringView::escape long plain view") ok
+time (mean ± σ)         range (min … max) 
+ 990.42 ns ±   5.46 ns   984.08 ns …   1.00 µs  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:112 ("bench debug to_string short plain") ok
+time (mean ± σ)         range (min … max) 
+ 274.88 ns ±   0.15 ns   274.67 ns … 275.14 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:117 ("bench debug to_string prose") ok
+time (mean ± σ)         range (min … max) 
+ 321.13 ns ±   0.33 ns   320.82 ns … 321.87 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_escape_bench_test.mbt:122 ("bench debug to_string long plain") ok
+time (mean ± σ)         range (min … max) 
+   1.34 µs ±   7.46 ns     1.34 µs …   1.36 µs  in 10 ×  73901 runs
+[moonbitlang/core] bench builtin/string_equal_bench_test.mbt:28 ("bench StringView::equal n=100000 equal") ok
+time (mean ± σ)         range (min … max) 
+   8.51 µs ±  14.10 ns     8.50 µs …   8.54 µs  in 10 ×  11418 runs
+[moonbitlang/core] bench builtin/string_equal_bench_test.mbt:35 ("bench StringView::equal n=100000 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+   8.52 µs ±  17.16 ns     8.50 µs …   8.55 µs  in 10 ×  11707 runs
+[moonbitlang/core] bench builtin/string_equal_bench_test.mbt:44 ("bench StringView::equal_to_string n=100000 equal") ok
+time (mean ± σ)         range (min … max) 
+   8.53 µs ±   5.53 ns     8.52 µs …   8.54 µs  in 10 ×  11697 runs
+[moonbitlang/core] bench builtin/string_clamped_view_bench_test.mbt:46 ("bench String::clamped_view start only") ok
+time (mean ± σ)         range (min … max) 
+ 216.21 ns ±   0.20 ns   215.99 ns … 216.56 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_clamped_view_bench_test.mbt:61 ("bench String::clamped_view start and end at the end") ok
+time (mean ± σ)         range (min … max) 
+ 431.56 ns ±   0.24 ns   431.35 ns … 432.04 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_clamped_view_bench_test.mbt:77 ("bench String::clamped_view start and end") ok
+time (mean ± σ)         range (min … max) 
+ 514.64 ns ±   1.44 ns   513.18 ns … 516.70 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_clamped_view_bench_test.mbt:102 ("bench String::clamped_view mixed starts") ok
+time (mean ± σ)         range (min … max) 
+ 217.49 ns ±   2.67 ns   216.45 ns … 225.07 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_set_bench_test.mbt:43 ("bench StringView::contains_any ASCII miss n=100000") ok
+time (mean ± σ)         range (min … max) 
+  14.72 µs ± 634.25 ns    14.46 µs …  16.51 µs  in 10 ×   6881 runs
+[moonbitlang/core] bench builtin/string_char_set_bench_test.mbt:54 ("bench StringView::contains_any ASCII match at end n=100000") ok
+time (mean ± σ)         range (min … max) 
+  14.49 µs ±  37.21 ns    14.46 µs …  14.58 µs  in 10 ×   6893 runs
+[moonbitlang/core] bench builtin/string_char_set_bench_test.mbt:67 ("bench StringView::trim_start ASCII n=100000") ok
+time (mean ± σ)         range (min … max) 
+  16.18 µs ±  16.80 ns    16.15 µs …  16.20 µs  in 10 ×   6166 runs
+[moonbitlang/core] bench builtin/string_char_set_bench_test.mbt:74 ("bench StringView::trim_end ASCII n=100000") ok
+time (mean ± σ)         range (min … max) 
+  16.20 µs ±  15.20 ns    16.18 µs …  16.23 µs  in 10 ×   6159 runs
+[moonbitlang/core] bench builtin/string_char_set_bench_test.mbt:79 ("bench StringView::trim ASCII n=100000") ok
+time (mean ± σ)         range (min … max) 
+  35.91 µs ±   5.40 µs    32.32 µs …  43.92 µs  in 10 ×   3086 runs
+[moonbitlang/core] bench builtin/string_char_set_bench_test.mbt:96 ("bench StringView::trim short inputs") ok
+time (mean ± σ)         range (min … max) 
+ 217.96 ns ±   0.69 ns   216.95 ns … 218.96 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_set_bench_test.mbt:107 ("bench StringView::contains_any short inputs") ok
+time (mean ± σ)         range (min … max) 
+ 140.63 ns ±  35.10 ns   118.01 ns … 220.20 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:51 ("bench char_length ascii 8") ok
+time (mean ± σ)         range (min … max) 
+  25.42 ns ±   0.02 ns    25.39 ns …  25.45 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:56 ("bench char_length ascii 16") ok
+time (mean ± σ)         range (min … max) 
+  14.57 ns ±   0.02 ns    14.54 ns …  14.60 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:61 ("bench char_length ascii 100") ok
+time (mean ± σ)         range (min … max) 
+  22.80 ns ±   0.05 ns    22.74 ns …  22.89 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:66 ("bench char_length ascii 4k") ok
+time (mean ± σ)         range (min … max) 
+ 327.85 ns ±   0.18 ns   327.62 ns … 328.27 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:71 ("bench char_length ascii 64k") ok
+time (mean ± σ)         range (min … max) 
+   5.01 µs ± 111.00 ns     4.94 µs …   5.22 µs  in 10 ×  20181 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:76 ("bench char_length cjk 4k") ok
+time (mean ± σ)         range (min … max) 
+ 332.24 ns ±   0.18 ns   332.11 ns … 332.68 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:81 ("bench char_length emoji 4k") ok
+time (mean ± σ)         range (min … max) 
+ 814.19 ns ±   0.20 ns   813.96 ns … 814.62 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:86 ("bench char_length mixed 4k") ok
+time (mean ± σ)         range (min … max) 
+ 450.02 ns ±   0.74 ns   449.57 ns … 452.03 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:91 ("bench StringView::char_length ascii 4k unaligned") ok
+time (mean ± σ)         range (min … max) 
+ 328.46 ns ±   0.19 ns   328.28 ns … 328.82 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:97 ("bench char_length_eq ascii 16") ok
+time (mean ± σ)         range (min … max) 
+  14.29 ns ±   0.03 ns    14.26 ns …  14.33 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:102 ("bench char_length_eq ascii 4k") ok
+time (mean ± σ)         range (min … max) 
+ 412.92 ns ±  21.48 ns   397.30 ns … 459.49 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:107 ("bench char_length_eq emoji 4k") ok
+time (mean ± σ)         range (min … max) 
+ 885.36 ns ±   0.34 ns   884.83 ns … 885.96 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:112 ("bench char_length_eq mixed 4k") ok
+time (mean ± σ)         range (min … max) 
+ 560.37 ns ±   0.35 ns   559.99 ns … 561.03 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:119 ("bench char_length_ge ascii 4k len 3") ok
+time (mean ± σ)         range (min … max) 
+  17.03 ns ±   0.03 ns    17.00 ns …  17.08 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:124 ("bench char_length_ge ascii 4k len 2000") ok
+time (mean ± σ)         range (min … max) 
+ 202.82 ns ±   1.02 ns   201.76 ns … 204.24 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:129 ("bench char_length_ge cjk 4k len 4096") ok
+time (mean ± σ)         range (min … max) 
+ 394.41 ns ±   0.15 ns   394.19 ns … 394.71 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/string_char_length_bench_test.mbt:134 ("bench char_length_ge emoji 4k len 2048") ok
+time (mean ± σ)         range (min … max) 
+ 886.11 ns ±   0.36 ns   885.68 ns … 886.68 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/sort_bench_test.mbt:21 ("bench Array::sort n=1000") ok
+time (mean ± σ)         range (min … max) 
+  14.90 µs ± 141.51 ns    14.81 µs …  15.28 µs  in 10 ×   6687 runs
+[moonbitlang/core] bench builtin/sort_bench_test.mbt:31 ("bench Array::sort n=100000") ok
+time (mean ± σ)         range (min … max) 
+   5.28 ms ± 163.26 µs     5.21 ms …   5.74 ms  in 10 ×     20 runs
+[moonbitlang/core] bench builtin/sort_bench_test.mbt:41 ("bench Array::sort_by n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 464.84 µs ± 816.25 ns   463.91 µs … 466.18 µs  in 10 ×    215 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:64 ("bench range_equal StringView== n=4 equal") ok
+time (mean ± σ)         range (min … max) 
+  14.83 ns ±   0.03 ns    14.79 ns …  14.89 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:69 ("bench range_equal StringView== n=8 equal") ok
+time (mean ± σ)         range (min … max) 
+  13.47 ns ±   0.03 ns    13.43 ns …  13.53 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:74 ("bench range_equal StringView== n=8 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+  13.45 ns ±   0.02 ns    13.44 ns …  13.48 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:79 ("bench range_equal StringView== n=16 equal") ok
+time (mean ± σ)         range (min … max) 
+  14.00 ns ±   0.02 ns    13.97 ns …  14.03 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:84 ("bench range_equal StringView== n=16 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+  13.77 ns ±   0.06 ns    13.72 ns …  13.91 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:89 ("bench range_equal StringView== n=15 equal") ok
+time (mean ± σ)         range (min … max) 
+  14.03 ns ±   0.07 ns    13.98 ns …  14.21 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:94 ("bench range_equal StringView== n=64 equal") ok
+time (mean ± σ)         range (min … max) 
+  17.58 ns ±   0.03 ns    17.54 ns …  17.61 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:99 ("bench range_equal StringView== n=64 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+  17.57 ns ±   0.03 ns    17.53 ns …  17.63 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:104 ("bench range_equal StringView== n=1024 equal") ok
+time (mean ± σ)         range (min … max) 
+  98.60 ns ±   0.11 ns    98.53 ns …  98.89 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:109 ("bench range_equal StringView== n=1024 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+  98.63 ns ±   0.13 ns    98.52 ns …  98.85 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:114 ("bench range_equal StringView== n=1024 mismatch at 0") ok
+time (mean ± σ)         range (min … max) 
+  12.96 ns ±   0.05 ns    12.91 ns …  13.05 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:119 ("bench range_equal StringView== n=65536 equal") ok
+time (mean ± σ)         range (min … max) 
+   5.70 µs ±   7.94 ns     5.70 µs …   5.72 µs  in 10 ×  17502 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:124 ("bench range_equal StringView== n=65536 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+   5.73 µs ±  66.19 ns     5.70 µs …   5.91 µs  in 10 ×  14735 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:129 ("bench range_equal BytesView== n=4 equal") ok
+time (mean ± σ)         range (min … max) 
+  14.34 ns ±   0.07 ns    14.28 ns …  14.51 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:134 ("bench range_equal BytesView== n=8 equal") ok
+time (mean ± σ)         range (min … max) 
+  16.06 ns ±   0.04 ns    16.03 ns …  16.14 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:139 ("bench range_equal BytesView== n=8 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+  15.68 ns ±   0.05 ns    15.63 ns …  15.75 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:144 ("bench range_equal BytesView== n=16 equal") ok
+time (mean ± σ)         range (min … max) 
+  13.20 ns ±   0.04 ns    13.17 ns …  13.30 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:149 ("bench range_equal BytesView== n=16 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+  13.21 ns ±   0.04 ns    13.17 ns …  13.29 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:154 ("bench range_equal BytesView== n=31 equal") ok
+time (mean ± σ)         range (min … max) 
+  13.47 ns ±   0.03 ns    13.44 ns …  13.51 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:159 ("bench range_equal BytesView== n=64 equal") ok
+time (mean ± σ)         range (min … max) 
+  14.71 ns ±   0.07 ns    14.67 ns …  14.88 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:164 ("bench range_equal BytesView== n=64 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+  14.72 ns ±   0.04 ns    14.68 ns …  14.79 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:169 ("bench range_equal BytesView== n=1024 equal") ok
+time (mean ± σ)         range (min … max) 
+  54.67 ns ±   0.06 ns    54.61 ns …  54.75 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:174 ("bench range_equal BytesView== n=1024 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+  54.68 ns ±   0.04 ns    54.62 ns …  54.76 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:179 ("bench range_equal BytesView== n=1024 mismatch at 0") ok
+time (mean ± σ)         range (min … max) 
+  12.92 ns ±   0.02 ns    12.90 ns …  12.96 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:184 ("bench range_equal BytesView== n=65536 equal") ok
+time (mean ± σ)         range (min … max) 
+   2.83 µs ±   1.39 ns     2.82 µs …   2.83 µs  in 10 ×  35361 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:189 ("bench range_equal BytesView== n=65536 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+   2.90 µs ± 120.34 ns     2.82 µs …   3.20 µs  in 10 ×  35376 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:194 ("bench range_equal StringView::has_prefix prefix=32 hit") ok
+time (mean ± σ)         range (min … max) 
+  15.10 ns ±   0.04 ns    15.06 ns …  15.20 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/range_equal_bench_test.mbt:201 ("bench range_equal StringView::has_prefix prefix=32 miss at end") ok
+time (mean ± σ)         range (min … max) 
+  15.11 ns ±   0.08 ns    15.06 ns …  15.32 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/linked_hash_map_map_bench_test.mbt:16 ("bench Map::map int n=0") ok
+time (mean ± σ)         range (min … max) 
+  48.21 ns ±   0.16 ns    48.05 ns …  48.53 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/linked_hash_map_map_bench_test.mbt:25 ("bench Map::map int n=1") ok
+time (mean ± σ)         range (min … max) 
+  67.81 ns ±   0.48 ns    66.95 ns …  68.40 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/linked_hash_map_map_bench_test.mbt:34 ("bench Map::map int n=16") ok
+time (mean ± σ)         range (min … max) 
+ 410.22 ns ±   0.85 ns   409.30 ns … 411.72 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/linked_hash_map_map_bench_test.mbt:43 ("bench Map::map int n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 218.87 µs ±   1.07 µs   217.92 µs … 220.65 µs  in 10 ×    449 runs
+[moonbitlang/core] bench builtin/linked_hash_map_map_bench_test.mbt:52 ("bench Map::map int n=100000") ok
+time (mean ± σ)         range (min … max) 
+   2.43 ms ±   6.38 µs     2.42 ms …   2.44 ms  in 10 ×     42 runs
+[moonbitlang/core] bench builtin/linked_hash_map_map_bench_test.mbt:61 ("bench Map::map string n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 292.25 µs ±   1.63 µs   289.90 µs … 293.60 µs  in 10 ×    341 runs
+[moonbitlang/core] bench builtin/linked_hash_map_bench_test.mbt:19 ("bench Map::set n=50000") ok
+time (mean ± σ)         range (min … max) 
+   3.37 ms ± 139.55 µs     3.27 ms …   3.71 ms  in 10 ×     31 runs
+[moonbitlang/core] bench builtin/linked_hash_map_bench_test.mbt:30 ("bench Map::get n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.02 ms ±   2.41 µs     1.02 ms …   1.02 ms  in 10 ×     99 runs
+[moonbitlang/core] bench builtin/linked_hash_map_bench_test.mbt:47 ("bench Map::get miss n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.08 ms ± 791.86 ns     1.08 ms …   1.09 ms  in 10 ×     93 runs
+[moonbitlang/core] bench builtin/linked_hash_map_bench_test.mbt:67 ("bench Map::set+remove n=50000") ok
+time (mean ± σ)         range (min … max) 
+   4.89 ms ±   8.35 µs     4.87 ms …   4.90 ms  in 10 ×     21 runs
+[moonbitlang/core] bench builtin/linked_hash_map_bench_test.mbt:83 ("bench Map::each n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 109.46 µs ± 109.66 ns   109.29 µs … 109.63 µs  in 10 ×    912 runs
+[moonbitlang/core] bench builtin/linked_hash_map_bench_test.mbt:101 ("bench Map::filter n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.42 ms ±  56.53 µs     1.40 ms …   1.58 ms  in 10 ×     72 runs
+[moonbitlang/core] bench builtin/linked_hash_map_bench_test.mbt:107 ("bench Map comprehension filter n=50000") ok
+time (mean ± σ)         range (min … max) 
+   3.54 ms ±   8.87 µs     3.53 ms …   3.56 ms  in 10 ×     29 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:42 ("bench lexical_compare equal n=256") ok
+time (mean ± σ)         range (min … max) 
+  27.08 ns ±   0.09 ns    27.01 ns …  27.31 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:47 ("bench lexical_compare common-prefix n=256") ok
+time (mean ± σ)         range (min … max) 
+  27.44 ns ±   0.02 ns    27.41 ns …  27.47 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:52 ("bench lexical_compare early-diff n=256") ok
+time (mean ± σ)         range (min … max) 
+  12.26 ns ±   0.02 ns    12.23 ns …  12.30 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:89 ("bench String::lexical_compare equal n=256") ok
+time (mean ± σ)         range (min … max) 
+ 158.34 ns ±   0.15 ns   158.21 ns … 158.56 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:94 ("bench String::lexical_compare common-prefix n=256") ok
+time (mean ± σ)         range (min … max) 
+ 166.29 ns ±   5.23 ns   158.13 ns … 174.51 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:99 ("bench String::lexical_compare early-diff n=256") ok
+time (mean ± σ)         range (min … max) 
+  12.44 ns ±   0.03 ns    12.40 ns …  12.47 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:104 ("bench StringView::lexical_compare equal n=256") ok
+time (mean ± σ)         range (min … max) 
+ 158.33 ns ±   0.11 ns   158.22 ns … 158.53 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:109 ("bench StringView::lexical_compare common-prefix n=256") ok
+time (mean ± σ)         range (min … max) 
+ 157.80 ns ±   0.11 ns   157.68 ns … 157.99 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:114 ("bench StringView::lexical_compare early-diff n=256") ok
+time (mean ± σ)         range (min … max) 
+  12.39 ns ±   0.01 ns    12.39 ns …  12.41 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:121 ("bench String::compare equal-length common-prefix n=256") ok
+time (mean ± σ)         range (min … max) 
+ 157.71 ns ±   0.25 ns   157.53 ns … 158.25 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:128 ("bench StringView::compare equal-length common-prefix n=256") ok
+time (mean ± σ)         range (min … max) 
+ 158.25 ns ±   0.17 ns   158.05 ns … 158.64 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:135 ("bench StringView::compare_ignore_ascii_case common-prefix n=256") ok
+time (mean ± σ)         range (min … max) 
+ 277.92 ns ±   0.18 ns   277.70 ns … 278.22 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:149 ("bench StringView::compare_ignore_ascii_case equal same-case n=256") ok
+time (mean ± σ)         range (min … max) 
+ 277.24 ns ±   0.16 ns   277.09 ns … 277.48 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:158 ("bench StringView::compare_ignore_ascii_case equal mixed-case n=256") ok
+time (mean ± σ)         range (min … max) 
+ 500.07 ns ±   6.78 ns   496.66 ns … 515.61 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:167 ("bench StringView::equal_ignore_ascii_case equal same-case n=256") ok
+time (mean ± σ)         range (min … max) 
+ 200.76 ns ±   0.16 ns   200.62 ns … 201.06 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/lexical_compare_bench_test.mbt:176 ("bench StringView::equal_ignore_ascii_case equal mixed-case n=256") ok
+time (mean ± σ)         range (min … max) 
+ 295.43 ns ±   0.15 ns   295.22 ns … 295.70 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/float_total_compare_bench_test.mbt:54 ("bench Double::total_compare") ok
+name                     time (mean ± σ)         range (min … max) 
+double store finite         2.31 µs ±   1.50 ns     2.31 µs …   2.31 µs  in 10 ×  43093 runs
+double sum finite           1.96 µs ±   0.39 ns     1.96 µs …   1.96 µs  in 10 ×  50950 runs
+double store nan-heavy      2.31 µs ±   0.61 ns     2.31 µs …   2.31 µs  in 10 ×  43330 runs
+double sum nan-heavy        2.02 µs ± 106.36 ns     1.96 µs …   2.30 µs  in 10 ×  51002 runs
+double store random-bits    2.31 µs ±   1.04 ns     2.31 µs …   2.31 µs  in 10 ×  43306 runs
+double sum random-bits      1.96 µs ±   0.57 ns     1.96 µs …   1.96 µs  in 10 ×  50967 runs
+[moonbitlang/core] bench builtin/float_total_compare_bench_test.mbt:77 ("bench Float::total_compare") ok
+name                    time (mean ± σ)         range (min … max) 
+float store finite         2.31 µs ±   4.05 ns     2.31 µs …   2.32 µs  in 10 ×  43331 runs
+float sum finite           1.96 µs ±   0.76 ns     1.96 µs …   1.96 µs  in 10 ×  50984 runs
+float store nan-heavy      2.31 µs ±   0.99 ns     2.31 µs …   2.31 µs  in 10 ×  43296 runs
+float sum nan-heavy        2.00 µs ±  86.12 ns     1.96 µs …   2.23 µs  in 10 ×  50970 runs
+float store random-bits    2.31 µs ±   0.48 ns     2.31 µs …   2.31 µs  in 10 ×  43315 runs
+float sum random-bits      1.99 µs ±  44.41 ns     1.96 µs …   2.06 µs  in 10 ×  50980 runs
+[moonbitlang/core] bench builtin/fixedarray_from_array_bench_test.mbt:34 ("bench array conversions Int32 n=32") ok
+name                         time (mean ± σ)         range (min … max) 
+fresh Array to FixedArray      41.05 ns ±   0.14 ns    40.90 ns …  41.28 ns  in 10 × 100000 runs
+fresh Array to ReadOnlyArray   40.80 ns ±   0.09 ns    40.71 ns …  40.99 ns  in 10 × 100000 runs
+shared view to FixedArray      37.54 ns ±   0.02 ns    37.51 ns …  37.58 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/fixedarray_from_array_bench_test.mbt:39 ("bench array conversions Int32 n=262144") ok
+name                         time (mean ± σ)         range (min … max) 
+fresh Array to FixedArray     124.33 µs ± 247.58 ns   123.91 µs … 124.63 µs  in 10 ×    803 runs
+fresh Array to ReadOnlyArray  125.76 µs ±   4.51 µs   123.47 µs … 137.75 µs  in 10 ×    808 runs
+shared view to FixedArray      16.87 µs ± 148.92 ns    16.65 µs …  17.14 µs  in 10 ×   6002 runs
+[moonbitlang/core] bench builtin/fixedarray_from_array_bench_test.mbt:44 ("bench array conversions references n=32") ok
+name                         time (mean ± σ)         range (min … max) 
+fresh Array to FixedArray     129.90 ns ±   0.13 ns   129.79 ns … 130.14 ns  in 10 × 100000 runs
+fresh Array to ReadOnlyArray  129.16 ns ±   0.16 ns   128.98 ns … 129.35 ns  in 10 × 100000 runs
+shared view to FixedArray     122.66 ns ±   0.39 ns   122.06 ns … 123.24 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/fixedarray_from_array_bench_test.mbt:49 ("bench array conversions references n=262144") ok
+name                         time (mean ± σ)         range (min … max) 
+fresh Array to FixedArray     972.48 µs ± 434.39 ns   971.90 µs … 973.06 µs  in 10 ×    103 runs
+fresh Array to ReadOnlyArray  972.24 µs ± 492.68 ns   971.51 µs … 972.76 µs  in 10 ×    103 runs
+shared view to FixedArray     999.35 µs ±  22.61 µs   985.63 µs …   1.04 ms  in 10 ×    101 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:19 ("bench contains_code_unit absent n=4") ok
+time (mean ± σ)         range (min … max) 
+  14.85 ns ±   0.02 ns    14.82 ns …  14.89 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:25 ("bench contains_code_unit absent n=8") ok
+time (mean ± σ)         range (min … max) 
+  15.35 ns ±   0.62 ns    14.57 ns …  16.49 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:31 ("bench contains_code_unit present@0 n=8") ok
+time (mean ± σ)         range (min … max) 
+  13.25 ns ±   0.08 ns    13.18 ns …  13.43 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:37 ("bench contains_code_unit absent n=16") ok
+time (mean ± σ)         range (min … max) 
+  14.85 ns ±   0.11 ns    14.78 ns …  15.08 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:43 ("bench contains_code_unit absent n=64") ok
+time (mean ± σ)         range (min … max) 
+  17.26 ns ±   0.03 ns    17.22 ns …  17.33 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:49 ("bench contains_code_unit absent n=256") ok
+time (mean ± σ)         range (min … max) 
+  26.24 ns ±   0.07 ns    26.17 ns …  26.39 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:55 ("bench contains_code_unit present@end n=256") ok
+time (mean ± σ)         range (min … max) 
+  24.05 ns ±   0.02 ns    24.02 ns …  24.10 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:61 ("bench contains_code_unit present@0 n=256") ok
+time (mean ± σ)         range (min … max) 
+  12.95 ns ±   0.04 ns    12.91 ns …  13.02 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:67 ("bench StringView contains_code_unit absent n=256") ok
+time (mean ± σ)         range (min … max) 
+  24.57 ns ±   0.03 ns    24.54 ns …  24.61 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:74 ("bench contains_code_unit absent n=24") ok
+time (mean ± σ)         range (min … max) 
+  15.11 ns ±   0.06 ns    15.06 ns …  15.23 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:80 ("bench contains_code_unit absent n=40") ok
+time (mean ± σ)         range (min … max) 
+  15.90 ns ±   0.02 ns    15.87 ns …  15.93 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/contains_code_unit_bench_test.mbt:86 ("bench contains_code_unit absent n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 232.68 ns ±   0.14 ns   232.54 ns … 232.92 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/bytesview_compare_bench_test.mbt:16 ("bench BytesView Compare equal n=1000000") ok
+time (mean ± σ)         range (min … max) 
+  59.38 µs ±  61.19 ns    59.32 µs …  59.53 µs  in 10 ×   1685 runs
+[moonbitlang/core] bench builtin/bytesview_compare_bench_test.mbt:23 ("bench BytesView Compare last-diff n=1000000") ok
+time (mean ± σ)         range (min … max) 
+  59.35 µs ±  27.45 ns    59.33 µs …  59.41 µs  in 10 ×   1685 runs
+[moonbitlang/core] bench builtin/bytes_unsafe_bench_test.mbt:31 ("bench Bytes::unsafe_read_uint16_le n=4096") ok
+time (mean ± σ)         range (min … max) 
+   2.25 µs ±  66.45 ns     2.23 µs …   2.44 µs  in 10 ×  44847 runs
+[moonbitlang/core] bench builtin/bytes_unsafe_bench_test.mbt:43 ("bench Bytes::unsafe_read_uint32_le n=4096") ok
+time (mean ± σ)         range (min … max) 
+   1.84 µs ±  14.57 ns     1.82 µs …   1.86 µs  in 10 ×  56724 runs
+[moonbitlang/core] bench builtin/bytes_unsafe_bench_test.mbt:55 ("bench Bytes::unsafe_read_uint64_le n=4096") ok
+time (mean ± σ)         range (min … max) 
+   1.85 µs ±   0.72 ns     1.85 µs …   1.85 µs  in 10 ×  54759 runs
+[moonbitlang/core] bench builtin/bytes_unsafe_bench_test.mbt:67 ("bench FixedArray::unsafe_write_uint16_le n=4096") ok
+time (mean ± σ)         range (min … max) 
+   1.29 µs ±   5.01 ns     1.28 µs …   1.30 µs  in 10 ×  74240 runs
+[moonbitlang/core] bench builtin/bytes_unsafe_bench_test.mbt:78 ("bench FixedArray::unsafe_write_uint32_le n=4096") ok
+time (mean ± σ)         range (min … max) 
+   1.27 µs ±   0.46 ns     1.27 µs …   1.27 µs  in 10 ×  78655 runs
+[moonbitlang/core] bench builtin/bytes_unsafe_bench_test.mbt:89 ("bench FixedArray::unsafe_write_uint64_le n=4096") ok
+time (mean ± σ)         range (min … max) 
+   1.77 µs ±   2.48 ns     1.77 µs …   1.77 µs  in 10 ×  56450 runs
+[moonbitlang/core] bench builtin/bytes_output_bench_test.mbt:19 ("bench Bytes Show binary n=100000") ok
+time (mean ± σ)         range (min … max) 
+   1.05 ms ±  41.56 µs     1.03 ms …   1.14 ms  in 10 ×     98 runs
+[moonbitlang/core] bench builtin/bytes_output_bench_test.mbt:24 ("bench Bytes ToJson binary n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 695.68 µs ± 499.94 ns   695.16 µs … 696.58 µs  in 10 ×    144 runs
+[moonbitlang/core] bench builtin/bytes_hash_bench_test.mbt:54 ("bench Hash::hash(Bytes) n=32") ok
+time (mean ± σ)         range (min … max) 
+  24.04 ns ±   0.03 ns    24.00 ns …  24.10 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/bytes_hash_bench_test.mbt:60 ("bench Hash::hash(Bytes) n=8192") ok
+time (mean ± σ)         range (min … max) 
+   4.44 µs ±   1.66 ns     4.44 µs …   4.44 µs  in 10 ×  22575 runs
+[moonbitlang/core] bench builtin/bytes_hash_bench_test.mbt:66 ("bench Map::at Bytes n=1024 key_bytes=32") ok
+time (mean ± σ)         range (min … max) 
+  24.98 µs ±  55.20 ns    24.93 µs …  25.09 µs  in 10 ×   4012 runs
+[moonbitlang/core] bench builtin/bytes_from_array_bench_test.mbt:30 ("bench Bytes::from_array n=262144 full") ok
+time (mean ± σ)         range (min … max) 
+   4.25 µs ± 125.20 ns     4.15 µs …   4.44 µs  in 10 ×  26203 runs
+[moonbitlang/core] bench builtin/bytes_from_array_bench_test.mbt:41 ("bench Bytes::from_array n=262144 sliced") ok
+time (mean ± σ)         range (min … max) 
+   4.28 µs ± 108.06 ns     4.17 µs …   4.46 µs  in 10 ×  24340 runs
+[moonbitlang/core] bench builtin/bytes_from_array_bench_test.mbt:48 ("bench Bytes::makei from ArrayView n=262144 full") ok
+time (mean ± σ)         range (min … max) 
+ 571.04 µs ±   1.34 µs   570.00 µs … 574.23 µs  in 10 ×    176 runs
+[moonbitlang/core] bench builtin/bytes_from_array_bench_test.mbt:59 ("bench Bytes::makei from ArrayView n=262144 sliced") ok
+time (mean ± σ)         range (min … max) 
+ 573.01 µs ±   1.20 µs   571.49 µs … 574.70 µs  in 10 ×    175 runs
+[moonbitlang/core] bench builtin/bytes_from_array_bench_test.mbt:83 ("bench Bytes::from_array ownership n=32") ok
+name               time (mean ± σ)         range (min … max) 
+fresh FixedArray     29.21 ns ±   0.04 ns    29.16 ns …  29.29 ns  in 10 × 100000 runs
+fresh Array          40.06 ns ±   0.04 ns    40.01 ns …  40.11 ns  in 10 × 100000 runs
+shared full buffer   39.88 ns ±   0.03 ns    39.83 ns …  39.92 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/bytes_from_array_bench_test.mbt:88 ("bench Bytes::from_array ownership n=4096") ok
+name               time (mean ± σ)         range (min … max) 
+fresh FixedArray     87.74 ns ±   1.58 ns    85.84 ns …  90.50 ns  in 10 × 100000 runs
+fresh Array           1.33 µs ±   3.71 ns     1.33 µs …   1.34 µs  in 10 ×  75052 runs
+shared full buffer  102.97 ns ±   0.63 ns   102.55 ns … 104.41 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/bytes_from_array_bench_test.mbt:93 ("bench Bytes::from_array ownership n=262144") ok
+name               time (mean ± σ)         range (min … max) 
+fresh FixedArray      8.77 µs ±   2.51 µs     4.23 µs …  10.24 µs  in 10 ×  18470 runs
+fresh Array          90.22 µs ±   2.01 µs    88.84 µs …  93.51 µs  in 10 ×   1126 runs
+shared full buffer    4.21 µs ±   4.28 ns     4.20 µs …   4.21 µs  in 10 ×  23908 runs
+[moonbitlang/core] bench builtin/bytes_equal_bench_test.mbt:37 ("bench Bytes::equal n=100000 equal") ok
+time (mean ± σ)         range (min … max) 
+   4.23 µs ±   1.73 ns     4.22 µs …   4.23 µs  in 10 ×  23578 runs
+[moonbitlang/core] bench builtin/bytes_equal_bench_test.mbt:44 ("bench Bytes::equal n=100000 aliased object") ok
+time (mean ± σ)         range (min … max) 
+  14.05 ns ±   0.03 ns    14.02 ns …  14.11 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/bytes_equal_bench_test.mbt:54 ("bench Bytes::equal n=100000 mismatch at end") ok
+time (mean ± σ)         range (min … max) 
+   4.23 µs ±   3.66 ns     4.22 µs …   4.23 µs  in 10 ×  23570 runs
+[moonbitlang/core] bench builtin/bytes_add_bench_test.mbt:16 ("bench Bytes add total=1000000") ok
+time (mean ± σ)         range (min … max) 
+  16.00 µs ± 245.29 ns    15.79 µs …  16.46 µs  in 10 ×   6265 runs
+[moonbitlang/core] bench builtin/bitstring_uint_aligned_bench_test.mbt:24 ("bench Bytes::unsafe_extract_uint_le_aligned n=8192") ok
+time (mean ± σ)         range (min … max) 
+ 802.00 ns ±   1.14 ns   800.45 ns … 803.92 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/bitstring_uint64_aligned_bench_test.mbt:24 ("bench Bytes::unsafe_extract_uint64_le_aligned n=8192") ok
+time (mean ± σ)         range (min … max) 
+ 428.61 ns ±   0.22 ns   428.25 ns … 428.90 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:35 ("bench BytesView uint_le aligned len=32") ok
+time (mean ± σ)         range (min … max) 
+   1.27 µs ±   2.25 ns     1.27 µs …   1.28 µs  in 10 ×  78714 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:48 ("bench BytesView uint_be aligned len=32") ok
+time (mean ± σ)         range (min … max) 
+   2.03 µs ±   6.46 ns     2.03 µs …   2.05 µs  in 10 ×  47964 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:61 ("bench ArrayView uint_le aligned len=32") ok
+time (mean ± σ)         range (min … max) 
+   2.75 µs ±   1.16 ns     2.74 µs …   2.75 µs  in 10 ×  36128 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:75 ("bench ArrayView uint_be aligned len=32") ok
+time (mean ± σ)         range (min … max) 
+   2.06 µs ±  81.24 ns     2.03 µs …   2.29 µs  in 10 ×  49081 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:89 ("bench BytesView uint64_le aligned len=64") ok
+time (mean ± σ)         range (min … max) 
+   1.38 µs ±   0.66 ns     1.38 µs …   1.38 µs  in 10 ×  72426 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:102 ("bench BytesView uint64_be aligned len=64") ok
+time (mean ± σ)         range (min … max) 
+   1.57 µs ±   0.91 ns     1.57 µs …   1.57 µs  in 10 ×  63197 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:115 ("bench ArrayView uint64_le aligned len=64") ok
+time (mean ± σ)         range (min … max) 
+   1.38 µs ±   2.61 ns     1.38 µs …   1.39 µs  in 10 ×  72477 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:129 ("bench ArrayView uint64_be aligned len=64") ok
+time (mean ± σ)         range (min … max) 
+   1.57 µs ±   1.76 ns     1.57 µs …   1.57 µs  in 10 ×  62028 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:143 ("bench BytesView uint_le unaligned len=32") ok
+time (mean ± σ)         range (min … max) 
+  14.06 µs ±   1.20 µs    12.49 µs …  16.16 µs  in 10 ×   6922 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:156 ("bench BytesView uint64_le unaligned len=64") ok
+time (mean ± σ)         range (min … max) 
+  14.91 µs ± 777.56 ns    13.22 µs …  15.31 µs  in 10 ×   6545 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:169 ("bench BytesView uint_le aligned len=16") ok
+time (mean ± σ)         range (min … max) 
+   2.53 µs ±   1.91 ns     2.53 µs …   2.54 µs  in 10 ×  39467 runs
+[moonbitlang/core] bench builtin/bitstring_extract_bench_test.mbt:182 ("bench BytesView uint_le aligned len=24") ok
+time (mean ± σ)         range (min … max) 
+   9.56 µs ±   1.33 µs     8.52 µs …  11.12 µs  in 10 ×   8997 runs
+[moonbitlang/core] bench builtin/arrayview_to_owned_bench_test.mbt:32 ("bench array conversions Int32 n=32") ok
+name                  time (mean ± σ)         range (min … max) 
+fresh view to Array     51.37 ns ±   0.34 ns    51.02 ns …  51.86 ns  in 10 × 100000 runs
+shared view to Array    44.49 ns ±   0.11 ns    44.40 ns …  44.69 ns  in 10 × 100000 runs
+fresh suffix to Array   63.07 ns ±   0.15 ns    62.91 ns …  63.37 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/arrayview_to_owned_bench_test.mbt:37 ("bench array conversions Int32 n=262144") ok
+name                  time (mean ± σ)         range (min … max) 
+fresh view to Array    125.39 µs ±   3.04 µs   123.64 µs … 133.57 µs  in 10 ×    796 runs
+shared view to Array    16.91 µs ± 223.76 ns    16.63 µs …  17.18 µs  in 10 ×   5988 runs
+fresh suffix to Array   54.02 µs ±  57.81 ns    53.94 µs …  54.10 µs  in 10 ×   1848 runs
+[moonbitlang/core] bench builtin/arrayview_to_owned_bench_test.mbt:42 ("bench array conversions references n=32") ok
+name                  time (mean ± σ)         range (min … max) 
+fresh view to Array    141.55 ns ±   0.15 ns   141.39 ns … 141.86 ns  in 10 × 100000 runs
+shared view to Array   134.69 ns ±   0.06 ns   134.60 ns … 134.81 ns  in 10 × 100000 runs
+fresh suffix to Array  110.38 ns ±   0.24 ns   110.05 ns … 110.79 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/arrayview_to_owned_bench_test.mbt:47 ("bench array conversions references n=262144") ok
+name                  time (mean ± σ)         range (min … max) 
+fresh view to Array    973.54 µs ± 490.31 ns   972.94 µs … 974.39 µs  in 10 ×    103 runs
+shared view to Array     1.00 ms ±  21.19 µs   986.73 µs …   1.03 ms  in 10 ×    102 runs
+fresh suffix to Array  553.00 µs ±  19.06 µs   544.41 µs … 605.90 µs  in 10 ×    185 runs
+[moonbitlang/core] bench builtin/array_retain_bench_test.mbt:29 ("bench Array::retain all keep Int n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 175.30 µs ± 119.60 ns   175.19 µs … 175.59 µs  in 10 ×    571 runs
+[moonbitlang/core] bench builtin/array_retain_bench_test.mbt:42 ("bench Array::retain all keep Ref n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 179.83 µs ± 106.74 ns   179.67 µs … 179.95 µs  in 10 ×    556 runs
+[moonbitlang/core] bench builtin/array_retain_bench_test.mbt:55 ("bench Array::retain drop tail n=100000") ok
+time (mean ± σ)         range (min … max) 
+  78.44 µs ±  52.60 ns    78.37 µs …  78.52 µs  in 10 ×   1273 runs
+[moonbitlang/core] bench builtin/array_retain_bench_test.mbt:66 ("bench Array::retain late sparse drop n=100000") ok
+time (mean ± σ)         range (min … max) 
+  82.31 µs ± 100.31 ns    82.13 µs …  82.41 µs  in 10 ×   1212 runs
+[moonbitlang/core] bench builtin/array_retain_bench_test.mbt:77 ("bench Array::retain drop first n=100000") ok
+time (mean ± σ)         range (min … max) 
+  94.75 µs ±   4.55 µs    92.73 µs … 107.39 µs  in 10 ×   1073 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:32 ("bench FixedArray::copy Ref n=1000000") ok
+time (mean ± σ)         range (min … max) 
+   1.97 ms ±  34.62 µs     1.95 ms …   2.04 ms  in 10 ×     52 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:38 ("bench Array::from_fixed_array Ref n=1000000") ok
+time (mean ± σ)         range (min … max) 
+   1.96 ms ±  17.07 µs     1.95 ms …   2.00 ms  in 10 ×     52 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:44 ("bench Array::add Ref n=500000+500000") ok
+time (mean ± σ)         range (min … max) 
+   3.60 ms ±   3.99 µs     3.59 ms …   3.60 ms  in 10 ×     28 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:51 ("bench ArrayView::add Ref n=500000+500000") ok
+time (mean ± σ)         range (min … max) 
+   3.60 ms ±   2.72 µs     3.59 ms …   3.60 ms  in 10 ×     28 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:60 ("bench Array::blit_to Ref n=1000000 overwrite") ok
+time (mean ± σ)         range (min … max) 
+   2.68 ms ±  79.18 µs     2.65 ms …   2.91 ms  in 10 ×     38 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:70 ("bench Array::blit_to Ref n=1000000 grow") ok
+time (mean ± σ)         range (min … max) 
+   4.34 ms ±   8.58 µs     4.32 ms …   4.35 ms  in 10 ×     24 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:80 ("bench ArrayView::blit_to Ref n=1000000 overwrite") ok
+time (mean ± σ)         range (min … max) 
+   2.66 ms ±   3.92 µs     2.66 ms …   2.67 ms  in 10 ×     38 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:90 ("bench ArrayView::blit_to Ref n=1000000 grow") ok
+time (mean ± σ)         range (min … max) 
+   4.34 ms ±   4.88 µs     4.33 ms …   4.35 ms  in 10 ×     24 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:100 ("bench Array::append Ref n=1000000 grow") ok
+time (mean ± σ)         range (min … max) 
+   4.39 ms ±  87.50 µs     4.33 ms …   4.53 ms  in 10 ×     24 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:110 ("bench Array::push Ref n=1000000 resize") ok
+time (mean ± σ)         range (min … max) 
+   3.76 ms ±  78.25 µs     3.72 ms …   3.98 ms  in 10 ×     27 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:129 ("bench Array::copy Int n=1000000") ok
+time (mean ± σ)         range (min … max) 
+  62.87 µs ±  27.99 ns    62.82 µs …  62.91 µs  in 10 ×   1467 runs
+[moonbitlang/core] bench builtin/array_make_blit_bench_test.mbt:135 ("bench Array::copy Ref n=1000000") ok
+time (mean ± σ)         range (min … max) 
+   3.84 ms ±   1.64 µs     3.84 ms …   3.84 ms  in 10 ×     27 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:29 ("bench Array::retain_map n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 136.94 µs ±   1.74 µs   135.57 µs … 140.34 µs  in 10 ×    738 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:38 ("bench Array::shuffle_in_place n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 189.81 µs ±  48.05 ns   189.75 µs … 189.88 µs  in 10 ×    527 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:50 ("bench Array::filter_map n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 129.52 µs ±   5.08 µs   127.52 µs … 143.71 µs  in 10 ×    783 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:58 ("bench FixedArray::each n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 176.14 µs ±  52.77 ns   176.08 µs … 176.23 µs  in 10 ×    568 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:68 ("bench FixedArray::eachi n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 180.99 µs ±   4.22 µs   178.31 µs … 188.72 µs  in 10 ×    561 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:78 ("bench FixedArray::rev_each n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 176.09 µs ±  57.09 ns   175.99 µs … 176.17 µs  in 10 ×    568 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:88 ("bench FixedArray::rev_eachi n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 179.10 µs ± 337.77 ns   178.86 µs … 180.02 µs  in 10 ×    559 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:98 ("bench FixedArray::map n=100000") ok
+time (mean ± σ)         range (min … max) 
+  68.25 µs ±   1.20 µs    66.45 µs …  70.94 µs  in 10 ×   1526 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:104 ("bench FixedArray::mapi n=100000") ok
+time (mean ± σ)         range (min … max) 
+  64.55 µs ± 548.50 ns    63.63 µs …  65.06 µs  in 10 ×   1593 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:110 ("bench FixedArray::makei n=100000") ok
+time (mean ± σ)         range (min … max) 
+  65.80 µs ± 282.61 ns    65.45 µs …  66.16 µs  in 10 ×   1511 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:115 ("bench FixedArray::fold n=100000") ok
+time (mean ± σ)         range (min … max) 
+  50.56 µs ± 877.06 ns    49.31 µs …  51.37 µs  in 10 ×   2024 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:121 ("bench FixedArray::rev_fold n=100000") ok
+time (mean ± σ)         range (min … max) 
+  47.42 µs ± 239.85 ns    46.96 µs …  47.57 µs  in 10 ×   2119 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:127 ("bench FixedArray::foldi n=100000") ok
+time (mean ± σ)         range (min … max) 
+  66.54 µs ±   1.96 µs    65.42 µs …  71.24 µs  in 10 ×   1453 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:133 ("bench FixedArray::rev_foldi n=100000") ok
+time (mean ± σ)         range (min … max) 
+  60.02 µs ±  75.35 ns    59.95 µs …  60.13 µs  in 10 ×   1666 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:139 ("bench ArrayView::chunk_by n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 109.06 µs ±   1.14 µs   107.11 µs … 109.79 µs  in 10 ×    908 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:146 ("bench ArrayView::each n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 176.18 µs ±  40.04 ns   176.12 µs … 176.25 µs  in 10 ×    568 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:157 ("bench ArrayView::eachi n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 178.62 µs ±  76.79 ns   178.54 µs … 178.74 µs  in 10 ×    560 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:168 ("bench ArrayView::rev_each n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 176.32 µs ±  70.76 ns   176.25 µs … 176.49 µs  in 10 ×    568 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:179 ("bench ArrayView::rev_eachi n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 178.76 µs ± 415.14 ns   178.48 µs … 179.86 µs  in 10 ×    506 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:190 ("bench ArrayView::all n=100000") ok
+time (mean ± σ)         range (min … max) 
+  61.34 µs ± 755.38 ns    60.63 µs …  63.02 µs  in 10 ×   1653 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:197 ("bench ArrayView::any n=100000") ok
+time (mean ± σ)         range (min … max) 
+  61.77 µs ± 439.38 ns    60.95 µs …  62.15 µs  in 10 ×   1649 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:204 ("bench ArrayView::search_by n=100000") ok
+time (mean ± σ)         range (min … max) 
+  65.81 µs ±  43.37 ns    65.74 µs …  65.87 µs  in 10 ×   1520 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:213 ("bench ArrayView::fold n=100000") ok
+time (mean ± σ)         range (min … max) 
+  56.86 µs ± 199.78 ns    56.42 µs …  57.11 µs  in 10 ×   1779 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:220 ("bench ArrayView::rev_fold n=100000") ok
+time (mean ± σ)         range (min … max) 
+  55.18 µs ±   1.57 µs    54.45 µs …  59.45 µs  in 10 ×   1840 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:227 ("bench ArrayView::foldi n=100000") ok
+time (mean ± σ)         range (min … max) 
+  65.56 µs ± 142.88 ns    65.47 µs …  65.94 µs  in 10 ×   1527 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:234 ("bench ArrayView::rev_foldi n=100000") ok
+time (mean ± σ)         range (min … max) 
+  60.50 µs ±  23.32 ns    60.47 µs …  60.54 µs  in 10 ×   1654 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:241 ("bench ArrayView::map n=100000") ok
+time (mean ± σ)         range (min … max) 
+  82.55 µs ± 216.26 ns    82.17 µs …  82.83 µs  in 10 ×   1206 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:248 ("bench ArrayView::mapi n=100000") ok
+time (mean ± σ)         range (min … max) 
+  86.53 µs ±   1.51 µs    85.70 µs …  89.41 µs  in 10 ×   1164 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:255 ("bench ArrayView::filter n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 111.15 µs ±   3.81 µs   109.49 µs … 121.54 µs  in 10 ×    914 runs
+[moonbitlang/core] bench builtin/array_locals_bench_test.mbt:262 ("bench ArrayView::filter_map n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 127.57 µs ±  97.94 ns   127.44 µs … 127.76 µs  in 10 ×    784 runs
+[moonbitlang/core] bench builtin/array_from_fixed_bench_test.mbt:34 ("bench array conversions Int32 n=32") ok
+name                       time (mean ± σ)         range (min … max) 
+fresh FixedArray to Array    40.98 ns ±   0.26 ns    40.76 ns …  41.48 ns  in 10 × 100000 runs
+shared FixedArray to Array   46.56 ns ±   0.08 ns    46.47 ns …  46.72 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/array_from_fixed_bench_test.mbt:39 ("bench array conversions Int32 n=262144") ok
+name                       time (mean ± σ)         range (min … max) 
+fresh FixedArray to Array    29.62 µs ±   3.84 µs    24.19 µs …  34.97 µs  in 10 ×   4172 runs
+shared FixedArray to Array   16.29 µs ±  92.82 ns    16.16 µs …  16.39 µs  in 10 ×   6188 runs
+[moonbitlang/core] bench builtin/array_from_fixed_bench_test.mbt:44 ("bench array conversions references n=32") ok
+name                       time (mean ± σ)         range (min … max) 
+fresh FixedArray to Array    90.15 ns ±   0.03 ns    90.12 ns …  90.20 ns  in 10 × 100000 runs
+shared FixedArray to Array  136.38 ns ±   0.12 ns   136.14 ns … 136.52 ns  in 10 × 100000 runs
+[moonbitlang/core] bench builtin/array_from_fixed_bench_test.mbt:49 ("bench array conversions references n=262144") ok
+name                       time (mean ± σ)         range (min … max) 
+fresh FixedArray to Array   531.24 µs ±  19.00 µs   521.82 µs … 569.21 µs  in 10 ×    192 runs
+shared FixedArray to Array  987.02 µs ± 649.39 ns   985.95 µs … 987.87 µs  in 10 ×    102 runs
+[moonbitlang/core] bench bytes/regex_bench_test.mbt:41 ("bench regex /aa?b/ on 1MB") ok
+name            time (mean ± σ)         range (min … max) 
+aa?b 1MB/string    2.32 ms ±  52.91 µs     2.29 ms …   2.43 ms  in 10 ×     44 runs
+aa?b 1MB/bytes     2.14 ms ±   4.74 µs     2.14 ms …   2.15 ms  in 10 ×     47 runs
+[moonbitlang/core] bench bytes/regex_bench_test.mbt:46 ("bench regex word boundary scan 1MB") ok
+name                 time (mean ± σ)         range (min … max) 
+\bzebra\b 1MB/string    2.29 ms ±   3.49 µs     2.29 ms …   2.30 ms  in 10 ×     44 runs
+\bzebra\b 1MB/bytes     2.19 ms ±   4.72 µs     2.18 ms …   2.20 ms  in 10 ×     46 runs
+[moonbitlang/core] bench bytes/regex_bench_test.mbt:52 ("bench regex key=value groups") ok
+name             time (mean ± σ)         range (min … max) 
+key=value/string  531.92 µs ± 425.59 ns   531.57 µs … 532.99 µs  in 10 ×    188 runs
+key=value/bytes   531.29 µs ± 352.62 ns   530.90 µs … 532.13 µs  in 10 ×    190 runs
+[moonbitlang/core] bench bytes/regex_bench_test.mbt:63 ("bench regex phone lines") ok
+name         time (mean ± σ)         range (min … max) 
+phone/string    3.11 µs ±   1.17 ns     3.10 µs …   3.11 µs  in 10 ×  30943 runs
+phone/bytes     3.01 µs ±   4.81 ns     3.01 µs …   3.03 µs  in 10 ×  32679 runs
+[moonbitlang/core] bench bytes/regex_bench_test.mbt:80 ("bench regex large pattern") ok
+name                 time (mean ± σ)         range (min … max) 
+large pattern/string    1.87 ms ±  40.54 µs     1.84 ms …   1.95 ms  in 10 ×     55 runs
+large pattern/bytes     1.85 ms ±  70.29 µs     1.82 ms …   2.02 ms  in 10 ×     55 runs
+[moonbitlang/core] bench bytes/regex_bench_test.mbt:99 ("bench regex periodic literal n=300, fresh regex") ok
+name                    time (mean ± σ)         range (min … max) 
+periodic literal/string   23.64 ms ±  59.33 µs    23.58 ms …  23.75 ms  in 10 ×      5 runs
+periodic literal/bytes    23.11 ms ±  21.12 µs    23.08 ms …  23.14 ms  in 10 ×      5 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:92 ("bench BytesView::find single byte hit end n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 111.81 ns ±   0.07 ns   111.73 ns … 111.95 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:99 ("bench BytesView::find single byte miss n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 111.56 ns ±   0.04 ns   111.52 ns … 111.67 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:106 ("bench BytesView::find substring rare hit end n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 206.53 ns ±   0.69 ns   206.20 ns … 208.42 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:113 ("bench BytesView::find substring dense miss n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 211.57 ns ±   4.33 ns   207.70 ns … 217.67 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:120 ("bench BytesView::find offset view rare hit end n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 206.25 ns ±   0.12 ns   206.15 ns … 206.59 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:127 ("bench BytesView::find long dense miss n=4096") ok
+time (mean ± σ)         range (min … max) 
+   4.99 µs ± 205.24 ns     4.89 µs …   5.53 µs  in 10 ×  20354 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:134 ("bench BytesView::find single byte miss n=32") ok
+time (mean ± σ)         range (min … max) 
+  16.01 ns ±   0.03 ns    15.98 ns …  16.06 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:141 ("bench BytesView::find substring miss n=32") ok
+time (mean ± σ)         range (min … max) 
+  26.36 ns ±   0.04 ns    26.32 ns …  26.43 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:148 ("bench BytesView::rev_find single byte hit start n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 108.31 ns ±   0.06 ns   108.26 ns … 108.42 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:155 ("bench BytesView::rev_find single byte miss n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 108.93 ns ±   0.25 ns   108.46 ns … 109.29 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:162 ("bench BytesView::rev_find substring rare hit start n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 206.81 ns ±   7.58 ns   202.13 ns … 220.23 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:169 ("bench BytesView::rev_find substring dense miss n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 205.96 ns ±   0.15 ns   205.79 ns … 206.24 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:176 ("bench BytesView::rev_find offset view rare hit start n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 202.40 ns ±   0.14 ns   202.25 ns … 202.68 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:185 ("bench BytesView::rev_find long dense miss n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 206.45 ns ±   0.19 ns   206.33 ns … 206.96 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:192 ("bench BytesView::find single byte miss n=8") ok
+time (mean ± σ)         range (min … max) 
+  17.56 ns ±   0.03 ns    17.53 ns …  17.62 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:199 ("bench BytesView::find single byte miss n=24") ok
+time (mean ± σ)         range (min … max) 
+  18.12 ns ±   0.03 ns    18.09 ns …  18.20 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:206 ("bench BytesView::find single byte miss n=40") ok
+time (mean ± σ)         range (min … max) 
+  18.16 ns ±   0.01 ns    18.13 ns …  18.19 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:213 ("bench BytesView::find single byte miss n=256") ok
+time (mean ± σ)         range (min … max) 
+  21.20 ns ±   0.05 ns    21.16 ns …  21.32 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:220 ("bench BytesView::rev_find single byte miss n=8") ok
+time (mean ± σ)         range (min … max) 
+  18.01 ns ±   0.04 ns    17.97 ns …  18.08 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:227 ("bench BytesView::rev_find single byte miss n=24") ok
+time (mean ± σ)         range (min … max) 
+  18.20 ns ±   0.03 ns    18.17 ns …  18.26 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:234 ("bench BytesView::rev_find single byte miss n=40") ok
+time (mean ± σ)         range (min … max) 
+  18.19 ns ±   0.06 ns    18.13 ns …  18.31 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:241 ("bench BytesView::rev_find single byte miss n=256") ok
+time (mean ± σ)         range (min … max) 
+  21.22 ns ±   0.02 ns    21.19 ns …  21.26 ns  in 10 × 100000 runs
+[moonbitlang/core] bench bytes/find_bench_test.mbt:248 ("bench BytesView::rev_find single byte miss n=32") ok
+time (mean ± σ)         range (min … max) 
+  15.50 ns ±   0.10 ns    15.38 ns …  15.72 ns  in 10 × 100000 runs
+[moonbitlang/core] bench compress/flate/stored_bound_wbtest.mbt:64 ("bench materializing stored output") ok
+name                          time (mean ± σ)         range (min … max) 
+stored 0 previous bound          1.75 µs ± 716.52 ns     1.16 µs …   2.58 µs  in 7 ×  40415 runs
+stored 0 exact bound             2.64 µs ±   0.93 ns     2.64 µs …   2.64 µs  in 7 ×  38185 runs
+stored 1024 previous bound       2.59 µs ±   7.31 ns     2.58 µs …   2.60 µs  in 7 ×  38786 runs
+stored 1024 exact bound          2.51 µs ±   7.65 ns     2.50 µs …   2.52 µs  in 7 ×  39865 runs
+stored 262144 previous bound    11.94 µs ±   7.47 ns    11.93 µs …  11.95 µs  in 7 ×   8378 runs
+stored 262144 exact bound        7.88 µs ± 462.46 ns     7.55 µs …   8.55 µs  in 7 ×  13244 runs
+stored 1048576 previous bound   37.91 µs ± 110.62 ns    37.83 µs …  38.15 µs  in 7 ×   2641 runs
+stored 1048576 exact bound      26.00 µs ± 944.91 ns    24.08 µs …  26.87 µs  in 7 ×   4269 runs
+[moonbitlang/core] bench crypto/aes/aes_bench_wbtest.mbt:16 ("bench aes128 encrypt 256 blocks (4 KiB)") ok
+time (mean ± σ)         range (min … max) 
+  25.18 µs ±  78.11 ns    25.07 µs …  25.35 µs  in 10 ×   3969 runs
+[moonbitlang/core] bench crypto/aes/aes_bench_wbtest.mbt:28 ("bench aes128 decrypt 256 blocks (4 KiB)") ok
+time (mean ± σ)         range (min … max) 
+  24.57 µs ±  19.55 ns    24.55 µs …  24.60 µs  in 10 ×   4047 runs
+[moonbitlang/core] bench crypto/aes/aes_bench_wbtest.mbt:40 ("bench aes256 encrypt 256 blocks (4 KiB)") ok
+time (mean ± σ)         range (min … max) 
+  34.11 µs ±  40.62 ns    34.07 µs …  34.17 µs  in 10 ×   2935 runs
+[moonbitlang/core] bench crypto/aes/aes_bench_wbtest.mbt:52 ("bench aes256 decrypt 256 blocks (4 KiB)") ok
+time (mean ± σ)         range (min … max) 
+  33.37 µs ±  66.40 ns    33.31 µs …  33.49 µs  in 10 ×   2993 runs
+[moonbitlang/core] bench crypto/aes/aes_bench_wbtest.mbt:64 ("bench aes128-gcm seal 64 B") ok
+time (mean ± σ)         range (min … max) 
+ 902.85 ns ±   0.62 ns   901.50 ns … 903.56 ns  in 10 × 100000 runs
+[moonbitlang/core] bench crypto/aes/aes_bench_wbtest.mbt:73 ("bench aes128-gcm seal 4 KiB") ok
+time (mean ± σ)         range (min … max) 
+  40.32 µs ±   1.67 µs    39.65 µs …  44.96 µs  in 10 ×   2510 runs
+[moonbitlang/core] bench crypto/aes/aes_bench_wbtest.mbt:82 ("bench aes128-gcm seal 64 KiB") ok
+time (mean ± σ)         range (min … max) 
+ 640.48 µs ±  13.97 µs   631.29 µs … 668.82 µs  in 10 ×    159 runs
+[moonbitlang/core] bench crypto/aes/aes_bench_wbtest.mbt:91 ("bench aes128-gcm open 4 KiB") ok
+time (mean ± σ)         range (min … max) 
+  39.73 µs ±  53.66 ns    39.68 µs …  39.85 µs  in 10 ×   2504 runs
+[moonbitlang/core] bench crypto/aes/aes_bench_wbtest.mbt:104 ("bench aes128-ctr xor_key_stream 4 KiB") ok
+time (mean ± σ)         range (min … max) 
+  26.53 µs ±  12.88 ns    26.51 µs …  26.55 µs  in 10 ×   3762 runs
+[moonbitlang/core] bench crypto/aes/aes_bench_wbtest.mbt:114 ("bench aes128-ctr xor_key_stream 64 KiB") ok
+time (mean ± σ)         range (min … max) 
+ 426.28 µs ± 403.92 ns   425.53 µs … 426.67 µs  in 10 ×    236 runs
+[moonbitlang/core] bench crypto/ecdh/ecdh_bench_test.mbt:16 ("bench x25519 public_key") ok
+time (mean ± σ)         range (min … max) 
+  75.62 µs ±   3.27 µs    74.45 µs …  84.89 µs  in 10 ×   1334 runs
+[moonbitlang/core] bench crypto/ecdh/ecdh_bench_test.mbt:27 ("bench x25519 ecdh") ok
+time (mean ± σ)         range (min … max) 
+  74.44 µs ± 105.32 ns    74.31 µs …  74.63 µs  in 10 ×   1340 runs
+[moonbitlang/core] bench crypto/ed25519/ed25519_test.mbt:549 ("bench from_seed") ok
+time (mean ± σ)         range (min … max) 
+  41.52 µs ±  53.40 ns    41.44 µs …  41.60 µs  in 10 ×   2392 runs
+[moonbitlang/core] bench crypto/ed25519/ed25519_test.mbt:555 ("bench sign") ok
+time (mean ± σ)         range (min … max) 
+  39.10 µs ±  53.90 ns    39.04 µs …  39.19 µs  in 10 ×   2545 runs
+[moonbitlang/core] bench crypto/ed25519/ed25519_test.mbt:562 ("bench verify") ok
+time (mean ± σ)         range (min … max) 
+  78.80 µs ±   2.44 µs    77.46 µs …  85.34 µs  in 10 ×   1223 runs
+[moonbitlang/core] bench crypto/ed25519/ed25519_test.mbt:571 ("bench from_bytes + verify") ok
+time (mean ± σ)         range (min … max) 
+  83.95 µs ± 114.06 ns    83.78 µs …  84.15 µs  in 10 ×   1186 runs
+[moonbitlang/core] bench crypto/hkdf/hkdf_bench_test.mbt:21 ("bench hkdf-sha256 extract 32B") ok
+time (mean ± σ)         range (min … max) 
+ 856.93 ns ±   0.57 ns   856.26 ns … 858.04 ns  in 10 × 100000 runs
+[moonbitlang/core] bench crypto/hkdf/hkdf_bench_test.mbt:28 ("bench hkdf-sha256 extract 256B") ok
+time (mean ± σ)         range (min … max) 
+   1.56 µs ±   2.02 ns     1.55 µs …   1.56 µs  in 10 ×  64212 runs
+[moonbitlang/core] bench crypto/hkdf/hkdf_bench_test.mbt:35 ("bench hkdf-sha256 extract 257B") ok
+time (mean ± σ)         range (min … max) 
+   1.56 µs ±   1.04 ns     1.56 µs …   1.56 µs  in 10 ×  64122 runs
+[moonbitlang/core] bench crypto/hkdf/hkdf_bench_test.mbt:42 ("bench hkdf-sha256 expand 32B") ok
+time (mean ± σ)         range (min … max) 
+ 977.22 ns ±   1.97 ns   975.87 ns … 982.59 ns  in 10 × 100000 runs
+[moonbitlang/core] bench crypto/hkdf/hkdf_bench_test.mbt:52 ("bench hkdf-sha256 expand 128B") ok
+time (mean ± σ)         range (min … max) 
+   3.60 µs ± 141.30 ns     3.53 µs …   3.98 µs  in 10 ×  28235 runs
+[moonbitlang/core] bench crypto/hkdf/hkdf_bench_test.mbt:67 ("bench hkdf-sha256 expand info 256B") ok
+time (mean ± σ)         range (min … max) 
+   1.68 µs ±   0.40 ns     1.67 µs …   1.68 µs  in 10 ×  59518 runs
+[moonbitlang/core] bench crypto/hkdf/hkdf_bench_test.mbt:77 ("bench hkdf-sha256 expand info 257B") ok
+time (mean ± σ)         range (min … max) 
+   1.69 µs ±  36.66 ns     1.67 µs …   1.77 µs  in 10 ×  59627 runs
+[moonbitlang/core] bench crypto/hkdf/hkdf_bench_test.mbt:87 ("bench hkdf-sha256 key 32B") ok
+time (mean ± σ)         range (min … max) 
+   1.83 µs ±   0.63 ns     1.83 µs …   1.83 µs  in 10 ×  54647 runs
+[moonbitlang/core] bench crypto/hkdf/hkdf_bench_test.mbt:98 ("bench hkdf-sha512 key 64B") ok
+time (mean ± σ)         range (min … max) 
+   2.84 µs ±   1.42 ns     2.84 µs …   2.84 µs  in 10 ×  35180 runs
+[moonbitlang/core] bench crypto/hmac/hmac_bench_test.mbt:21 ("bench hmac-sha256 64B") ok
+time (mean ± σ)         range (min … max) 
+   1.05 µs ±  41.78 ns     1.03 µs …   1.15 µs  in 10 ×  96888 runs
+[moonbitlang/core] bench crypto/hmac/hmac_bench_test.mbt:28 ("bench hmac-sha256 1KiB") ok
+time (mean ± σ)         range (min … max) 
+   3.62 µs ±   3.48 ns     3.62 µs …   3.63 µs  in 10 ×  27484 runs
+[moonbitlang/core] bench crypto/hmac/hmac_bench_test.mbt:35 ("bench hmac-sha256 64KiB") ok
+time (mean ± σ)         range (min … max) 
+ 176.19 µs ±  88.80 ns   176.08 µs … 176.33 µs  in 10 ×    568 runs
+[moonbitlang/core] bench crypto/pbkdf2/pbkdf2_bench_test.mbt:16 ("bench pbkdf2 sha256 4096 32B") ok
+time (mean ± σ)         range (min … max) 
+   1.44 ms ± 701.25 ns     1.44 ms …   1.44 ms  in 10 ×     70 runs
+[moonbitlang/core] bench crypto/pbkdf2/pbkdf2_bench_test.mbt:26 ("bench pbkdf2 sha512 4096 32B") ok
+time (mean ± σ)         range (min … max) 
+   2.41 ms ±   1.91 µs     2.41 ms …   2.41 ms  in 10 ×     42 runs
+[moonbitlang/core] bench crypto/pbkdf2/pbkdf2_bench_test.mbt:36 ("bench pbkdf2 sha1 4096 32B") ok
+time (mean ± σ)         range (min … max) 
+   1.66 ms ±  63.25 µs     1.62 ms …   1.77 ms  in 10 ×     60 runs
+[moonbitlang/core] bench crypto/pbkdf2/pbkdf2_bench_test.mbt:46 ("bench pbkdf2 sha384 4096 32B") ok
+time (mean ± σ)         range (min … max) 
+   2.39 ms ±   4.40 µs     2.39 ms …   2.41 ms  in 10 ×     42 runs
+[moonbitlang/core] bench crypto/sha1/sha1_bench_test.mbt:21 ("bench sha1 64B") ok
+time (mean ± σ)         range (min … max) 
+ 219.57 ns ±   0.19 ns   219.37 ns … 219.83 ns  in 10 × 100000 runs
+[moonbitlang/core] bench crypto/sha1/sha1_bench_test.mbt:27 ("bench sha1 1KiB") ok
+time (mean ± σ)         range (min … max) 
+   1.62 µs ±   0.31 ns     1.62 µs …   1.62 µs  in 10 ×  61689 runs
+[moonbitlang/core] bench crypto/sha1/sha1_bench_test.mbt:33 ("bench sha1 64KiB") ok
+time (mean ± σ)         range (min … max) 
+  95.39 µs ±  26.38 ns    95.36 µs …  95.43 µs  in 10 ×   1049 runs
+[moonbitlang/core] bench crypto/sha1/sha1_bench_test.mbt:39 ("bench sha1 64KiB unaligned") ok
+time (mean ± σ)         range (min … max) 
+  95.39 µs ±  23.72 ns    95.35 µs …  95.42 µs  in 10 ×   1049 runs
+[moonbitlang/core] bench crypto/sha1/sha1_bench_test.mbt:46 ("bench sha1 1MiB") ok
+time (mean ± σ)         range (min … max) 
+   1.53 ms ±   5.59 µs     1.52 ms …   1.54 ms  in 10 ×     61 runs
+[moonbitlang/core] bench crypto/sha256/sha256_bench_test.mbt:21 ("bench sha256 64B") ok
+time (mean ± σ)         range (min … max) 
+ 379.70 ns ±   0.17 ns   379.45 ns … 379.91 ns  in 10 × 100000 runs
+[moonbitlang/core] bench crypto/sha256/sha256_bench_test.mbt:27 ("bench sha256 1KiB") ok
+time (mean ± σ)         range (min … max) 
+   2.97 µs ±  35.75 ns     2.95 µs …   3.07 µs  in 10 ×  33721 runs
+[moonbitlang/core] bench crypto/sha256/sha256_bench_test.mbt:33 ("bench sha256 64KiB") ok
+time (mean ± σ)         range (min … max) 
+ 175.29 µs ±  61.19 ns   175.20 µs … 175.39 µs  in 10 ×    571 runs
+[moonbitlang/core] bench crypto/sha3/sha3_bench_test.mbt:21 ("bench sha3-256 64B") ok
+time (mean ± σ)         range (min … max) 
+ 248.17 ns ±   0.12 ns   247.93 ns … 248.35 ns  in 10 × 100000 runs
+[moonbitlang/core] bench crypto/sha3/sha3_bench_test.mbt:27 ("bench sha3-256 1KiB") ok
+time (mean ± σ)         range (min … max) 
+   1.66 µs ±   0.36 ns     1.66 µs …   1.67 µs  in 10 ×  59851 runs
+[moonbitlang/core] bench crypto/sha3/sha3_bench_test.mbt:33 ("bench sha3-256 64KiB") ok
+time (mean ± σ)         range (min … max) 
+  97.47 µs ±   2.41 µs    96.48 µs … 104.27 µs  in 10 ×    892 runs
+[moonbitlang/core] bench crypto/sha3/sha3_bench_test.mbt:39 ("bench shake128 64KiB") ok
+time (mean ± σ)         range (min … max) 
+  79.30 µs ±  18.88 ns    79.28 µs …  79.34 µs  in 10 ×   1261 runs
+[moonbitlang/core] bench crypto/sha512/sha512_bench_test.mbt:21 ("bench sum512 64B") ok
+time (mean ± σ)         range (min … max) 
+ 353.34 ns ±   0.19 ns   353.10 ns … 353.59 ns  in 10 × 100000 runs
+[moonbitlang/core] bench crypto/sha512/sha512_bench_test.mbt:27 ("bench sum512 1KiB") ok
+time (mean ± σ)         range (min … max) 
+   2.58 µs ±   0.66 ns     2.58 µs …   2.58 µs  in 10 ×  38618 runs
+[moonbitlang/core] bench crypto/sha512/sha512_bench_test.mbt:33 ("bench sum512 64KiB offset 0") ok
+time (mean ± σ)         range (min … max) 
+ 143.49 µs ±  49.47 ns   143.42 µs … 143.58 µs  in 10 ×    697 runs
+[moonbitlang/core] bench crypto/sha512/sha512_bench_test.mbt:39 ("bench sum512 64KiB offset 1") ok
+time (mean ± σ)         range (min … max) 
+ 143.83 µs ±   1.78 µs   143.20 µs … 148.89 µs  in 10 ×    698 runs
+[moonbitlang/core] bench crypto/subtle/subtle_bench_test.mbt:21 ("bench constant_time_compare 64B") ok
+time (mean ± σ)         range (min … max) 
+  14.00 ns ±   0.03 ns    13.96 ns …  14.06 ns  in 10 × 100000 runs
+[moonbitlang/core] bench crypto/subtle/subtle_bench_test.mbt:28 ("bench constant_time_compare 1KiB") ok
+time (mean ± σ)         range (min … max) 
+  39.47 ns ±   0.07 ns    39.40 ns …  39.63 ns  in 10 × 100000 runs
+[moonbitlang/core] bench crypto/subtle/subtle_bench_test.mbt:35 ("bench constant_time_compare 64KiB") ok
+time (mean ± σ)         range (min … max) 
+   1.75 µs ±   0.55 ns     1.75 µs …   1.75 µs  in 10 ×  57038 runs
+[moonbitlang/core] bench debug/debug_inspect_bench_test.mbt:16 ("bench debug_inspect passing Int") ok
+time (mean ± σ)         range (min … max) 
+ 195.66 ns ±   0.16 ns   195.51 ns … 195.97 ns  in 10 × 100000 runs
+[moonbitlang/core] bench debug/debug_inspect_bench_test.mbt:21 ("bench debug_inspect passing Array") ok
+time (mean ± σ)         range (min … max) 
+   2.58 µs ±   3.20 ns     2.57 µs …   2.58 µs  in 10 ×  38706 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:22 ("bench Deque::to_array Int n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 176.30 µs ± 566.90 ns   175.64 µs … 177.07 µs  in 10 ×    569 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:28 ("bench Deque::to_array Ref n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 315.73 µs ± 734.04 ns   315.23 µs … 317.75 µs  in 10 ×    316 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:34 ("bench Deque steady-state pop_front/push_back x100000 len=1000") ok
+time (mean ± σ)         range (min … max) 
+ 381.12 µs ± 547.97 ns   380.75 µs … 382.60 µs  in 10 ×    230 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:51 ("bench Deque steady-state push_front/pop_back x100000 len=1000") ok
+time (mean ± σ)         range (min … max) 
+ 381.62 µs ± 185.09 ns   381.40 µs … 381.91 µs  in 10 ×    263 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:67 ("bench Deque::get x100000 len=1000") ok
+time (mean ± σ)         range (min … max) 
+ 648.46 µs ±  13.92 µs   639.52 µs … 671.22 µs  in 10 ×    157 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:95 ("bench Deque iter wrapped n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 149.16 µs ±  47.00 ns   149.08 µs … 149.22 µs  in 10 ×    670 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:107 ("bench Deque rev_iter2 wrapped n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 567.89 µs ±   1.54 µs   566.60 µs … 571.99 µs  in 10 ×    177 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:119 ("bench Deque::map wrapped n=50000") ok
+time (mean ± σ)         range (min … max) 
+  46.89 µs ± 105.64 ns    46.76 µs …  47.09 µs  in 10 ×   2116 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:125 ("bench Deque::search miss wrapped n=50000") ok
+time (mean ± σ)         range (min … max) 
+  35.81 µs ±  81.19 ns    35.70 µs …  35.90 µs  in 10 ×   2801 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:131 ("bench Deque::extract_if none wrapped n=50000") ok
+time (mean ± σ)         range (min … max) 
+  49.26 µs ±  32.00 ns    49.21 µs …  49.32 µs  in 10 ×   2029 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:137 ("bench Deque::shuffle_in_place wrapped n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 114.89 µs ± 196.86 ns   114.69 µs … 115.22 µs  in 10 ×    869 runs
+[moonbitlang/core] bench deque/deque_bench_test.mbt:146 ("bench Deque insert/remove wrapped n=4096") ok
+name       time (mean ± σ)         range (min … max) 
+index=1024    3.54 µs ±   3.82 ns     3.54 µs …   3.55 µs  in 10 ×  28180 runs
+index=2048   20.78 µs ± 775.96 ns    20.08 µs …  22.45 µs  in 10 ×   4975 runs
+[moonbitlang/core] bench encoding/ascii/ascii_bench_test.mbt:40 ("bench ASCII decode n=15") ok
+time (mean ± σ)         range (min … max) 
+  32.10 ns ±   0.06 ns    32.04 ns …  32.22 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/ascii/ascii_bench_test.mbt:46 ("bench ASCII decode n=16") ok
+time (mean ± σ)         range (min … max) 
+  32.03 ns ±   0.85 ns    30.97 ns …  33.21 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/ascii/ascii_bench_test.mbt:52 ("bench ASCII decode n=32") ok
+time (mean ± σ)         range (min … max) 
+  39.61 ns ±   0.04 ns    39.57 ns …  39.66 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/ascii/ascii_bench_test.mbt:58 ("bench ASCII decode n=64") ok
+time (mean ± σ)         range (min … max) 
+  39.13 ns ±   0.21 ns    38.91 ns …  39.42 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/ascii/ascii_bench_test.mbt:64 ("bench ASCII decode n=100000") ok
+time (mean ± σ)         range (min … max) 
+  16.37 µs ±  25.53 ns    16.32 µs …  16.40 µs  in 10 ×   5729 runs
+[moonbitlang/core] bench encoding/ascii/ascii_bench_test.mbt:70 ("bench ASCII decode n=1000000") ok
+time (mean ± σ)         range (min … max) 
+ 160.87 µs ± 205.19 ns   160.59 µs … 161.20 µs  in 10 ×    590 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:34 ("bench encode scalar n=64") ok
+time (mean ± σ)         range (min … max) 
+ 337.62 ns ±   0.19 ns   337.25 ns … 337.85 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:39 ("bench encode v128 n=64") ok
+time (mean ± σ)         range (min … max) 
+ 131.07 ns ±   0.17 ns   130.88 ns … 131.34 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:45 ("bench encode scalar n=1024") ok
+time (mean ± σ)         range (min … max) 
+   4.22 µs ± 165.20 ns     4.15 µs …   4.68 µs  in 10 ×  23922 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:50 ("bench encode v128 n=1024") ok
+time (mean ± σ)         range (min … max) 
+ 562.49 ns ±   0.38 ns   562.19 ns … 563.17 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:56 ("bench encode scalar n=65536") ok
+time (mean ± σ)         range (min … max) 
+ 260.89 µs ± 258.82 ns   260.61 µs … 261.31 µs  in 10 ×    384 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:61 ("bench encode v128 n=65536") ok
+time (mean ± σ)         range (min … max) 
+  36.88 µs ±  42.57 ns    36.82 µs …  36.94 µs  in 10 ×   2718 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:67 ("bench decode scalar n=64") ok
+time (mean ± σ)         range (min … max) 
+ 206.47 ns ±   5.34 ns   203.04 ns … 216.48 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:74 ("bench decode v128 n=64") ok
+time (mean ± σ)         range (min … max) 
+  92.73 ns ±   0.16 ns    92.55 ns …  92.96 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:80 ("bench decode scalar n=1024") ok
+time (mean ± σ)         range (min … max) 
+   2.84 µs ±  10.14 ns     2.82 µs …   2.85 µs  in 10 ×  35146 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:87 ("bench decode v128 n=1024") ok
+time (mean ± σ)         range (min … max) 
+ 372.52 ns ±  34.57 ns   352.41 ns … 442.71 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:93 ("bench decode scalar n=65536") ok
+time (mean ± σ)         range (min … max) 
+ 286.68 µs ±   1.12 µs   285.44 µs … 288.72 µs  in 10 ×    347 runs
+[moonbitlang/core] bench encoding/base32/v128_bench_wbtest.mbt:100 ("bench decode v128 n=65536") ok
+time (mean ± σ)         range (min … max) 
+  16.55 µs ±  94.11 ns    16.47 µs …  16.72 µs  in 10 ×   6053 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:38 ("bench encode scalar n=64") ok
+time (mean ± σ)         range (min … max) 
+ 284.19 ns ±   0.58 ns   283.60 ns … 285.24 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:43 ("bench encode v128 n=64") ok
+time (mean ± σ)         range (min … max) 
+  65.70 ns ±   0.13 ns    65.60 ns …  65.96 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:48 ("bench encode scalar n=1024") ok
+time (mean ± σ)         range (min … max) 
+   3.40 µs ±   0.84 ns     3.40 µs …   3.40 µs  in 10 ×  28979 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:53 ("bench encode v128 n=1024") ok
+time (mean ± σ)         range (min … max) 
+ 353.04 ns ±   0.17 ns   352.86 ns … 353.32 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:58 ("bench encode scalar n=65536") ok
+time (mean ± σ)         range (min … max) 
+ 211.77 µs ± 135.02 ns   211.52 µs … 212.03 µs  in 10 ×    474 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:63 ("bench encode v128 n=65536") ok
+time (mean ± σ)         range (min … max) 
+  19.70 µs ± 427.82 ns    19.24 µs …  20.47 µs  in 10 ×   4265 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:68 ("bench decode scalar n=64") ok
+time (mean ± σ)         range (min … max) 
+ 333.61 ns ±   0.19 ns   333.39 ns … 333.85 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:77 ("bench decode v128 n=64") ok
+time (mean ± σ)         range (min … max) 
+ 129.03 ns ±   0.43 ns   128.56 ns … 129.84 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:82 ("bench decode scalar n=1024") ok
+time (mean ± σ)         range (min … max) 
+   4.23 µs ±  48.78 ns     4.21 µs …   4.37 µs  in 10 ×  23641 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:91 ("bench decode v128 n=1024") ok
+time (mean ± σ)         range (min … max) 
+ 465.16 ns ±   0.38 ns   464.77 ns … 465.93 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:96 ("bench decode scalar n=65536") ok
+time (mean ± σ)         range (min … max) 
+ 607.51 µs ±   4.22 µs   603.49 µs … 613.34 µs  in 10 ×    164 runs
+[moonbitlang/core] bench encoding/base64/v128_bench_wbtest.mbt:105 ("bench decode v128 n=65536") ok
+time (mean ± σ)         range (min … max) 
+  22.32 µs ± 362.08 ns    21.82 µs …  22.67 µs  in 10 ×   4571 runs
+[moonbitlang/core] bench encoding/csv/csv_bench_wbtest.mbt:50 ("bench decode 1000 rows plain (8 cols)") ok
+time (mean ± σ)         range (min … max) 
+ 623.49 µs ±   7.70 µs   619.94 µs … 644.76 µs  in 10 ×    123 runs
+[moonbitlang/core] bench encoding/csv/csv_bench_wbtest.mbt:59 ("bench decode 1000 rows quoted (6 cols)") ok
+time (mean ± σ)         range (min … max) 
+ 538.14 µs ± 412.50 ns   537.85 µs … 539.03 µs  in 10 ×    186 runs
+[moonbitlang/core] bench encoding/csv/csv_bench_wbtest.mbt:68 ("bench encode 1000 rows plain (8 cols)") ok
+time (mean ± σ)         range (min … max) 
+ 160.72 µs ±  40.98 ns   160.66 µs … 160.79 µs  in 10 ×    623 runs
+[moonbitlang/core] bench encoding/csv/csv_bench_wbtest.mbt:77 ("bench encode 1000 rows quoted (6 cols)") ok
+time (mean ± σ)         range (min … max) 
+ 211.19 µs ±   3.10 µs   209.56 µs … 218.04 µs  in 10 ×    450 runs
+[moonbitlang/core] bench encoding/hex/v128_bench_wbtest.mbt:34 ("bench encode scalar 4k") ok
+time (mean ± σ)         range (min … max) 
+  22.86 µs ±  50.60 ns    22.82 µs …  23.00 µs  in 10 ×   4375 runs
+[moonbitlang/core] bench encoding/hex/v128_bench_wbtest.mbt:39 ("bench encode public 64") ok
+time (mean ± σ)         range (min … max) 
+  77.64 ns ±   0.17 ns    77.35 ns …  77.79 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/hex/v128_bench_wbtest.mbt:44 ("bench encode public 4k") ok
+time (mean ± σ)         range (min … max) 
+ 942.47 ns ±  43.66 ns   864.61 ns …   1.03 µs  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/hex/v128_bench_wbtest.mbt:49 ("bench encode public 64k") ok
+time (mean ± σ)         range (min … max) 
+  14.22 µs ±  25.29 ns    14.18 µs …  14.26 µs  in 10 ×   7067 runs
+[moonbitlang/core] bench encoding/hex/v128_bench_wbtest.mbt:54 ("bench decode scalar 4k") ok
+time (mean ± σ)         range (min … max) 
+  17.63 µs ± 824.22 ns    16.47 µs …  18.96 µs  in 10 ×   5381 runs
+[moonbitlang/core] bench encoding/hex/v128_bench_wbtest.mbt:62 ("bench decode public 4k") ok
+time (mean ± σ)         range (min … max) 
+   1.50 µs ±   0.51 ns     1.50 µs …   1.50 µs  in 10 ×  66615 runs
+[moonbitlang/core] bench encoding/hex/v128_bench_wbtest.mbt:70 ("bench decode public 64k") ok
+time (mean ± σ)         range (min … max) 
+  23.29 µs ±  17.01 ns    23.26 µs …  23.32 µs  in 10 ×   4289 runs
+[moonbitlang/core] bench encoding/html/html_bench_test.mbt:25 ("bench encode") ok
+time (mean ± σ)         range (min … max) 
+   8.46 µs ± 489.74 ns     8.19 µs …   9.56 µs  in 10 ×  12152 runs
+[moonbitlang/core] bench encoding/html/html_bench_test.mbt:31 ("bench encode none") ok
+time (mean ± σ)         range (min … max) 
+   2.32 µs ±   0.57 ns     2.32 µs …   2.32 µs  in 10 ×  43061 runs
+[moonbitlang/core] bench encoding/html/html_bench_test.mbt:37 ("bench decode") ok
+time (mean ± σ)         range (min … max) 
+  10.87 µs ±   9.82 ns    10.86 µs …  10.88 µs  in 10 ×   9188 runs
+[moonbitlang/core] bench encoding/html/html_bench_test.mbt:45 ("bench decode none") ok
+time (mean ± σ)         range (min … max) 
+ 217.88 ns ±   0.23 ns   217.68 ns … 218.32 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/html/html_bench_test.mbt:51 ("bench decode sparse") ok
+time (mean ± σ)         range (min … max) 
+ 948.33 ns ±  12.58 ns   932.49 ns … 963.60 ns  in 10 × 100000 runs
+[moonbitlang/core] bench encoding/html/html_bench_test.mbt:59 ("bench decode dense") ok
+time (mean ± σ)         range (min … max) 
+   6.30 µs ±   7.52 ns     6.29 µs …   6.31 µs  in 10 ×  15807 runs
+[moonbitlang/core] bench encoding/html/html_bench_test.mbt:65 ("bench decode named_and_numeric") ok
+time (mean ± σ)         range (min … max) 
+  22.71 µs ± 958.40 ns    22.29 µs …  25.31 µs  in 10 ×   4468 runs
+[moonbitlang/core] bench encoding/pem/pem_bench_wbtest.mbt:39 ("bench encode 1 KiB cert") ok
+time (mean ± σ)         range (min … max) 
+   2.04 µs ±   3.70 ns     2.03 µs …   2.05 µs  in 10 ×  49145 runs
+[moonbitlang/core] bench encoding/pem/pem_bench_wbtest.mbt:44 ("bench encode 4 KiB key") ok
+time (mean ± σ)         range (min … max) 
+   7.72 µs ±   6.66 ns     7.71 µs …   7.73 µs  in 10 ×  12908 runs
+[moonbitlang/core] bench encoding/pem/pem_bench_wbtest.mbt:49 ("bench encode 64 KiB block") ok
+time (mean ± σ)         range (min … max) 
+ 123.09 µs ±   2.63 µs   121.44 µs … 128.02 µs  in 10 ×    822 runs
+[moonbitlang/core] bench encoding/pem/pem_bench_wbtest.mbt:54 ("bench decode 1 KiB cert") ok
+time (mean ± σ)         range (min … max) 
+   2.56 µs ±   0.92 ns     2.56 µs …   2.56 µs  in 10 ×  38987 runs
+[moonbitlang/core] bench encoding/pem/pem_bench_wbtest.mbt:62 ("bench decode 4 KiB key") ok
+time (mean ± σ)         range (min … max) 
+   9.34 µs ± 396.29 ns     9.18 µs …  10.46 µs  in 10 ×  10829 runs
+[moonbitlang/core] bench encoding/pem/pem_bench_wbtest.mbt:70 ("bench decode 64 KiB block") ok
+time (mean ± σ)         range (min … max) 
+ 143.61 µs ±  82.77 ns   143.47 µs … 143.71 µs  in 10 ×    700 runs
+[moonbitlang/core] bench encoding/percent/percent_bench_wbtest.mbt:16 ("bench decode") ok
+name                    time (mean ± σ)         range (min … max) 
+decode plain short        19.99 ns ±   0.03 ns    19.96 ns …  20.04 ns  in 10 × 100000 runs
+decode plain long         42.85 ns ±   0.13 ns    42.74 ns …  43.09 ns  in 10 × 100000 runs
+decode sparse escapes    195.77 ns ±   0.50 ns   195.34 ns … 196.81 ns  in 10 × 100000 runs
+decode dense utf8          1.03 µs ±   1.36 ns     1.03 µs …   1.03 µs  in 10 ×  97399 runs
+decode_lossy plain long   42.59 ns ±   0.03 ns    42.55 ns …  42.63 ns  in 10 × 100000 runs
+decode_lossy malformed     1.74 µs ±   6.55 ns     1.74 µs …   1.76 µs  in 10 ×  57239 runs
+[moonbitlang/core] bench encoding/percent/percent_bench_wbtest.mbt:35 ("bench decode_to_bytes") ok
+name                       time (mean ± σ)         range (min … max) 
+decode_to_bytes plain long    1.23 µs ±  28.93 ns     1.22 µs …   1.29 µs  in 10 ×  82576 runs
+decode_to_bytes sparse      273.68 ns ±   0.52 ns   273.04 ns … 274.57 ns  in 10 × 100000 runs
+decode_to_bytes dense         1.16 µs ±   0.37 ns     1.16 µs …   1.16 µs  in 10 ×  86159 runs
+[moonbitlang/core] bench encoding/percent/percent_bench_wbtest.mbt:51 ("bench encode") ok
+name               time (mean ± σ)         range (min … max) 
+encode plain short   44.02 ns ±   0.73 ns    43.56 ns …  45.40 ns  in 10 × 100000 runs
+encode plain long   473.53 ns ±   0.28 ns   473.22 ns … 474.09 ns  in 10 × 100000 runs
+encode mixed ascii  427.24 ns ±   1.60 ns   426.17 ns … 430.84 ns  in 10 × 100000 runs
+encode unicode        3.90 µs ±  32.88 ns     3.88 µs …   3.97 µs  in 10 ×  25758 runs
+[moonbitlang/core] bench encoding/utf16/utf16_v128_bench_test.mbt:57 ("bench utf16 encode ASCII LE n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 127.20 µs ±   4.27 µs   124.48 µs … 138.40 µs  in 10 ×    803 runs
+[moonbitlang/core] bench encoding/utf16/utf16_v128_bench_test.mbt:63 ("bench utf16 encode ASCII BE n=100000") ok
+time (mean ± σ)         range (min … max) 
+  12.20 µs ±  49.03 ns    12.15 µs …  12.28 µs  in 10 ×   8137 runs
+[moonbitlang/core] bench encoding/utf16/utf16_v128_bench_test.mbt:69 ("bench utf16 encode mixed LE n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 125.24 µs ± 254.76 ns   124.93 µs … 125.70 µs  in 10 ×    796 runs
+[moonbitlang/core] bench encoding/utf16/utf16_v128_bench_test.mbt:75 ("bench utf16 encode mixed BE n=100000") ok
+time (mean ± σ)         range (min … max) 
+  12.19 µs ±  47.82 ns    12.15 µs …  12.28 µs  in 10 ×   8070 runs
+[moonbitlang/core] bench encoding/utf16/utf16_v128_bench_test.mbt:81 ("bench utf16 decode ASCII LE n=100000") ok
+time (mean ± σ)         range (min … max) 
+  25.78 µs ±   1.88 µs    20.49 µs …  27.06 µs  in 10 ×   6524 runs
+[moonbitlang/core] bench encoding/utf16/utf16_v128_bench_test.mbt:87 ("bench utf16 decode ASCII BE n=100000") ok
+time (mean ± σ)         range (min … max) 
+  31.47 µs ± 934.73 ns    30.57 µs …  33.88 µs  in 10 ×   3211 runs
+[moonbitlang/core] bench encoding/utf16/utf16_v128_bench_test.mbt:95 ("bench utf16 decode mixed LE n=100000") ok
+time (mean ± σ)         range (min … max) 
+  25.60 µs ±   1.90 µs    20.19 µs …  26.22 µs  in 10 ×   6507 runs
+[moonbitlang/core] bench encoding/utf16/utf16_v128_bench_test.mbt:101 ("bench utf16 decode mixed BE n=100000") ok
+time (mean ± σ)         range (min … max) 
+  31.11 µs ± 175.06 ns    30.61 µs …  31.19 µs  in 10 ×   3207 runs
+[moonbitlang/core] bench encoding/utf16/utf16_v128_bench_test.mbt:109 ("bench utf16 decode emoji LE n=100000") ok
+time (mean ± σ)         range (min … max) 
+  85.43 µs ±  52.88 ns    85.36 µs …  85.52 µs  in 10 ×   1171 runs
+[moonbitlang/core] bench encoding/utf16/utf16_v128_bench_test.mbt:115 ("bench utf16 decode emoji BE n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 184.55 µs ±  93.79 ns   184.42 µs … 184.71 µs  in 10 ×    542 runs
+[moonbitlang/core] bench encoding/utf16/encode_be_bench_test.mbt:16 ("bench big endian encoding keeps the entire result") ok
+name        time (mean ± σ)         range (min … max) 
+BE n=7        32.42 ns ±   0.15 ns    32.31 ns …  32.70 ns  in 10 × 100000 runs
+BE n=8        23.48 ns ±   0.08 ns    23.40 ns …  23.64 ns  in 10 × 100000 runs
+BE n=17       25.51 ns ±   0.11 ns    25.42 ns …  25.72 ns  in 10 × 100000 runs
+BE n=100000   12.88 µs ± 323.65 ns    12.50 µs …  13.40 µs  in 10 ×   7565 runs
+[moonbitlang/core] bench hash/adler32/adler32_bench_test.mbt:21 ("bench adler32 64B") ok
+time (mean ± σ)         range (min … max) 
+  32.69 ns ±   0.11 ns    32.58 ns …  32.93 ns  in 10 × 100000 runs
+[moonbitlang/core] bench hash/adler32/adler32_bench_test.mbt:27 ("bench adler32 1KiB") ok
+time (mean ± σ)         range (min … max) 
+  56.72 ns ±   0.06 ns    56.64 ns …  56.82 ns  in 10 × 100000 runs
+[moonbitlang/core] bench hash/adler32/adler32_bench_test.mbt:33 ("bench adler32 64KiB") ok
+time (mean ± σ)         range (min … max) 
+   1.94 µs ±   1.13 ns     1.94 µs …   1.95 µs  in 10 ×  51425 runs
+[moonbitlang/core] bench hash/adler32/adler32_bench_test.mbt:39 ("bench adler32 1MiB") ok
+time (mean ± σ)         range (min … max) 
+  30.76 µs ±  15.72 ns    30.74 µs …  30.78 µs  in 10 ×   3251 runs
+[moonbitlang/core] bench hash/adler32/adler32_bench_test.mbt:45 ("bench adler32 update_array 64KiB") ok
+time (mean ± σ)         range (min … max) 
+   3.07 µs ±   1.19 ns     3.06 µs …   3.07 µs  in 10 ×  32223 runs
+[moonbitlang/core] bench hash/crc32/crc32_bench_test.mbt:21 ("bench crc32 64B") ok
+time (mean ± σ)         range (min … max) 
+  45.75 ns ±   0.23 ns    45.62 ns …  46.38 ns  in 10 × 100000 runs
+[moonbitlang/core] bench hash/crc32/crc32_bench_test.mbt:27 ("bench crc32 256B") ok
+time (mean ± σ)         range (min … max) 
+ 142.03 ns ±   0.10 ns   141.93 ns … 142.28 ns  in 10 × 100000 runs
+[moonbitlang/core] bench hash/crc32/crc32_bench_test.mbt:33 ("bench crc32 1KiB") ok
+time (mean ± σ)         range (min … max) 
+ 393.88 ns ±   0.49 ns   393.39 ns … 394.86 ns  in 10 × 100000 runs
+[moonbitlang/core] bench hash/crc32/crc32_bench_test.mbt:39 ("bench crc32 64KiB") ok
+time (mean ± σ)         range (min … max) 
+  22.64 µs ±  52.60 ns    22.57 µs …  22.70 µs  in 10 ×   4353 runs
+[moonbitlang/core] bench hash/crc32/crc32_bench_test.mbt:45 ("bench crc32 1MiB") ok
+time (mean ± σ)         range (min … max) 
+ 365.25 µs ± 236.82 ns   364.95 µs … 365.56 µs  in 10 ×    275 runs
+[moonbitlang/core] bench hash/crc32/crc32_bench_test.mbt:51 ("bench crc32 update_array 64KiB") ok
+time (mean ± σ)         range (min … max) 
+  24.48 µs ± 479.57 ns    24.06 µs …  25.27 µs  in 10 ×   4114 runs
+[moonbitlang/core] bench hashmap/hashmap_bench_test.mbt:19 ("bench HashMap::set n=50000") ok
+time (mean ± σ)         range (min … max) 
+   2.77 ms ±   1.98 µs     2.77 ms …   2.77 ms  in 10 ×     37 runs
+[moonbitlang/core] bench hashmap/hashmap_bench_test.mbt:30 ("bench HashMap::get n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 445.99 µs ±   1.31 µs   444.55 µs … 447.98 µs  in 10 ×    216 runs
+[moonbitlang/core] bench hashmap/hashmap_bench_test.mbt:47 ("bench HashMap::get miss n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 570.91 µs ±   3.50 µs   566.39 µs … 576.10 µs  in 10 ×    175 runs
+[moonbitlang/core] bench hashmap/hashmap_bench_test.mbt:67 ("bench HashMap::set+remove n=50000") ok
+time (mean ± σ)         range (min … max) 
+   3.07 ms ±   2.13 µs     3.06 ms …   3.07 ms  in 10 ×     33 runs
+[moonbitlang/core] bench hashmap/hashmap_bench_test.mbt:87 ("bench HashMap::copy+remove n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.81 ms ±   1.38 µs     1.81 ms …   1.81 ms  in 10 ×     56 runs
+[moonbitlang/core] bench hashmap/hashmap_bench_test.mbt:102 ("bench HashMap::copy n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.54 ms ±   1.45 µs     1.53 ms …   1.54 ms  in 10 ×     66 runs
+[moonbitlang/core] bench hashmap/hashmap_bench_test.mbt:114 ("bench HashMap::to_array Int n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.06 ms ±   6.07 µs     1.05 ms …   1.07 ms  in 10 ×     76 runs
+[moonbitlang/core] bench hashmap/hashmap_bench_test.mbt:123 ("bench HashMap::to_array Ref n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.21 ms ±  29.03 µs     1.18 ms …   1.27 ms  in 10 ×     84 runs
+[moonbitlang/core] bench hashmap/hashmap_bench_test.mbt:141 ("bench HashMap::filter n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.54 ms ±   4.74 µs     1.54 ms …   1.55 ms  in 10 ×     65 runs
+[moonbitlang/core] bench hashmap/hashmap_bench_test.mbt:147 ("bench HashMap comprehension filter n=50000") ok
+time (mean ± σ)         range (min … max) 
+   3.71 ms ±   2.53 µs     3.70 ms …   3.71 ms  in 10 ×     28 runs
+[moonbitlang/core] bench hashset/set_algebra_bench_test.mbt:29 ("bench HashSet::union String 10k 50% overlap") ok
+time (mean ± σ)         range (min … max) 
+   1.11 ms ± 393.68 ns     1.11 ms …   1.11 ms  in 10 ×     91 runs
+[moonbitlang/core] bench hashset/set_algebra_bench_test.mbt:36 ("bench HashSet::union Int 10k 50% overlap") ok
+time (mean ± σ)         range (min … max) 
+ 943.37 µs ±  45.68 µs   927.29 µs …   1.07 ms  in 10 ×    108 runs
+[moonbitlang/core] bench hashset/set_algebra_bench_test.mbt:43 ("bench HashSet::intersection String 10k 50% overlap") ok
+time (mean ± σ)         range (min … max) 
+ 598.93 µs ± 921.04 ns   597.66 µs … 600.42 µs  in 10 ×    167 runs
+[moonbitlang/core] bench hashset/set_algebra_bench_test.mbt:50 ("bench HashSet::difference String 10k 50% overlap") ok
+time (mean ± σ)         range (min … max) 
+ 480.70 µs ±   1.61 µs   478.78 µs … 482.82 µs  in 10 ×    209 runs
+[moonbitlang/core] bench hashset/set_algebra_bench_test.mbt:57 ("bench HashSet::is_subset String 10k true") ok
+time (mean ± σ)         range (min … max) 
+ 150.10 µs ±   3.41 µs   146.66 µs … 155.77 µs  in 10 ×    672 runs
+[moonbitlang/core] bench hashset/set_algebra_bench_test.mbt:64 ("bench HashSet == String 10k") ok
+time (mean ± σ)         range (min … max) 
+ 149.83 µs ±   3.10 µs   147.19 µs … 155.30 µs  in 10 ×    669 runs
+[moonbitlang/core] bench hashset/set_algebra_bench_test.mbt:71 ("bench HashSet == Int 10k") ok
+time (mean ± σ)         range (min … max) 
+  93.96 µs ±   7.81 µs    84.91 µs … 101.17 µs  in 10 ×   1162 runs
+[moonbitlang/core] bench hashset/intersection_bench_test.mbt:16 ("bench intersection Int large/small overlap 100000/100") ok
+time (mean ± σ)         range (min … max) 
+   2.72 µs ±   1.24 ns     2.72 µs …   2.72 µs  in 10 ×  36669 runs
+[moonbitlang/core] bench hashset/intersection_bench_test.mbt:23 ("bench intersection Int large/small disjoint 100000/100") ok
+time (mean ± σ)         range (min … max) 
+ 582.42 ns ±   0.12 ns   582.23 ns … 582.61 ns  in 10 × 100000 runs
+[moonbitlang/core] bench hashset/intersection_bench_test.mbt:30 ("bench intersection Int small/large overlap 100/100000") ok
+time (mean ± σ)         range (min … max) 
+   2.78 µs ±   4.51 ns     2.77 µs …   2.79 µs  in 10 ×  35917 runs
+[moonbitlang/core] bench hashset/intersection_bench_test.mbt:37 ("bench intersection Int equal tables half overlap 10000/10000") ok
+time (mean ± σ)         range (min … max) 
+ 405.84 µs ±   1.91 µs   403.57 µs … 409.29 µs  in 10 ×    247 runs
+[moonbitlang/core] bench hashset/intersection_bench_test.mbt:46 ("bench intersection Int small tables half overlap 8/8") ok
+time (mean ± σ)         range (min … max) 
+ 115.48 ns ±   0.11 ns   115.31 ns … 115.64 ns  in 10 × 100000 runs
+[moonbitlang/core] bench hashset/intersection_bench_test.mbt:53 ("bench intersection Int empty right 100000/0") ok
+time (mean ± σ)         range (min … max) 
+  38.71 ns ±   0.06 ns    38.58 ns …  38.79 ns  in 10 × 100000 runs
+[moonbitlang/core] bench hashset/intersection_bench_test.mbt:60 ("bench intersection String large/small overlap 100000/100") ok
+time (mean ± σ)         range (min … max) 
+   4.11 µs ± 260.75 ns     4.02 µs …   4.85 µs  in 10 ×  24824 runs
+[moonbitlang/core] bench hashset/intersection_bench_test.mbt:67 ("bench intersection sparse left table 100/100") ok
+time (mean ± σ)         range (min … max) 
+   1.67 µs ±  38.64 ns     1.64 µs …   1.74 µs  in 10 ×  60687 runs
+[moonbitlang/core] bench hashset/hashset_bench_test.mbt:19 ("bench HashSet::insert n=50000") ok
+time (mean ± σ)         range (min … max) 
+   2.90 ms ±   1.48 µs     2.90 ms …   2.90 ms  in 10 ×     35 runs
+[moonbitlang/core] bench hashset/hashset_bench_test.mbt:30 ("bench HashSet::contains n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.01 ms ±   1.24 µs     1.01 ms …   1.01 ms  in 10 ×    100 runs
+[moonbitlang/core] bench hashset/hashset_bench_test.mbt:56 ("bench HashSet::filter n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 671.81 µs ± 318.81 ns   671.34 µs … 672.36 µs  in 10 ×    149 runs
+[moonbitlang/core] bench hashset/hashset_bench_test.mbt:62 ("bench HashSet comprehension filter n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.30 ms ±  59.78 µs     1.28 ms …   1.47 ms  in 10 ×     79 runs
+[moonbitlang/core] bench hashset/disjoint_bench_test.mbt:16 ("bench is_disjoint with sparse and dense tables") ok
+name                   time (mean ± σ)         range (min … max) 
+8 sparse / 128 dense    151.01 µs ± 619.45 ns   150.09 µs … 151.66 µs  in 10 ×    687 runs
+128 dense / 8 sparse    392.13 ns ±   0.19 ns   391.89 ns … 392.50 ns  in 10 × 100000 runs
+empty / 128 dense         2.14 ns ±   0.00 ns     2.13 ns …   2.14 ns  in 10 × 100000 runs
+128 dense / 128 dense   533.41 ns ±   0.29 ns   533.07 ns … 533.85 ns  in 10 × 100000 runs
+8 sparse / 49152 dense   71.29 µs ± 165.90 ns    71.05 µs …  71.47 µs  in 10 ×   1402 runs
+49152 dense / 8 sparse  231.13 µs ±   5.24 µs   227.71 µs … 241.03 µs  in 10 ×    436 runs
+[moonbitlang/core] bench immut/hashmap/update_bench_test.mbt:21 ("bench HashMap::remove absent x1000 n=100000") ok
+time (mean ± σ)         range (min … max) 
+  41.96 µs ±   1.94 µs    40.98 µs …  46.73 µs  in 10 ×   2434 runs
+[moonbitlang/core] bench immut/hashmap/update_bench_test.mbt:32 ("bench HashMap::remove present x1000 n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 808.20 µs ±   1.09 µs   807.25 µs … 811.06 µs  in 10 ×    124 runs
+[moonbitlang/core] bench immut/hashmap/update_bench_test.mbt:43 ("bench HashMap::union with a derived version n=100000") ok
+time (mean ± σ)         range (min … max) 
+   1.31 µs ±   0.75 ns     1.31 µs …   1.31 µs  in 10 ×  76418 runs
+[moonbitlang/core] bench immut/hashmap/update_bench_test.mbt:49 ("bench HashMap::intersection with a derived version n=100000") ok
+time (mean ± σ)         range (min … max) 
+   1.33 µs ±   0.56 ns     1.33 µs …   1.33 µs  in 10 ×  75065 runs
+[moonbitlang/core] bench immut/hashmap/hashmap_build_bench_test.mbt:37 ("bench HashMap constructor ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+   2.23 ms ±   1.13 µs     2.23 ms …   2.23 ms  in 10 ×     45 runs
+[moonbitlang/core] bench immut/hashmap/hashmap_build_bench_test.mbt:43 ("bench HashMap constructor random n=10000") ok
+time (mean ± σ)         range (min … max) 
+   2.23 ms ±   1.04 µs     2.23 ms …   2.23 ms  in 10 ×     45 runs
+[moonbitlang/core] bench immut/hashmap/hashmap_build_bench_test.mbt:49 ("bench HashMap::from_iter random n=10000") ok
+time (mean ± σ)         range (min … max) 
+   2.30 ms ±  52.31 µs     2.27 ms …   2.40 ms  in 10 ×     44 runs
+[moonbitlang/core] bench immut/hashset/update_bench_test.mbt:21 ("bench HashSet::insert existing x1000 n=100000") ok
+time (mean ± σ)         range (min … max) 
+  46.71 µs ± 107.61 ns    46.54 µs …  46.80 µs  in 10 ×   2149 runs
+[moonbitlang/core] bench immut/hashset/update_bench_test.mbt:32 ("bench HashSet::remove absent x1000 n=100000") ok
+time (mean ± σ)         range (min … max) 
+  41.20 µs ±  45.56 ns    41.09 µs …  41.24 µs  in 10 ×   2440 runs
+[moonbitlang/core] bench immut/hashset/update_bench_test.mbt:43 ("bench HashSet::insert new x1000 n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 670.63 µs ± 579.76 ns   670.19 µs … 672.20 µs  in 10 ×    150 runs
+[moonbitlang/core] bench immut/hashset/update_bench_test.mbt:54 ("bench HashSet::union with a derived version n=100000") ok
+time (mean ± σ)         range (min … max) 
+   1.02 µs ±  25.10 ns     1.00 µs …   1.09 µs  in 10 ×  99615 runs
+[moonbitlang/core] bench immut/hashset/hashset_build_bench_test.mbt:34 ("bench HashSet constructor ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+   2.20 ms ±  12.21 µs     2.18 ms …   2.21 ms  in 10 ×     46 runs
+[moonbitlang/core] bench immut/hashset/hashset_build_bench_test.mbt:40 ("bench HashSet constructor random n=10000") ok
+time (mean ± σ)         range (min … max) 
+   2.19 ms ±   8.37 µs     2.18 ms …   2.20 ms  in 10 ×     46 runs
+[moonbitlang/core] bench immut/hashset/hashset_build_bench_test.mbt:46 ("bench HashSet::from_iter random n=10000") ok
+time (mean ± σ)         range (min … max) 
+   2.23 ms ±  13.09 µs     2.21 ms …   2.24 ms  in 10 ×     45 runs
+[moonbitlang/core] bench immut/priority_queue/priority_queue_build_bench_test.mbt:38 ("bench PriorityQueue::from_array ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 155.38 µs ±   3.85 µs   152.34 µs … 162.93 µs  in 10 ×    650 runs
+[moonbitlang/core] bench immut/priority_queue/priority_queue_build_bench_test.mbt:44 ("bench PriorityQueue::from_array reverse n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 145.23 µs ±   7.24 µs   142.22 µs … 165.72 µs  in 10 ×    707 runs
+[moonbitlang/core] bench immut/priority_queue/priority_queue_build_bench_test.mbt:50 ("bench PriorityQueue::from_array random n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 153.42 µs ± 705.78 ns   152.38 µs … 154.27 µs  in 10 ×    651 runs
+[moonbitlang/core] bench immut/priority_queue/priority_queue_build_bench_test.mbt:56 ("bench PriorityQueue::from_iter random n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 190.74 µs ±   1.41 µs   189.39 µs … 193.39 µs  in 10 ×    524 runs
+[moonbitlang/core] bench immut/sorted_map/sorted_map_build_bench_test.mbt:54 ("bench SortedMap constructor reverse n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 218.85 µs ±   1.12 µs   217.10 µs … 220.38 µs  in 10 ×    459 runs
+[moonbitlang/core] bench immut/sorted_map/sorted_map_build_bench_test.mbt:60 ("bench SortedMap::from_iter ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+   3.99 ms ±  24.57 µs     3.95 ms …   4.02 ms  in 10 ×     26 runs
+[moonbitlang/core] bench immut/sorted_map/sorted_map_build_bench_test.mbt:66 ("bench SortedMap::from_iter almost ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+   4.03 ms ± 141.37 µs     3.95 ms …   4.42 ms  in 10 ×     26 runs
+[moonbitlang/core] bench immut/sorted_map/sorted_map_build_bench_test.mbt:72 ("bench SortedMap::from_iter random n=10000") ok
+time (mean ± σ)         range (min … max) 
+   3.72 ms ±  24.69 µs     3.68 ms …   3.75 ms  in 10 ×     28 runs
+[moonbitlang/core] bench immut/sorted_map/sorted_map_build_bench_test.mbt:78 ("bench SortedMap constructor ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 224.46 µs ±   5.67 µs   220.12 µs … 235.93 µs  in 10 ×    449 runs
+[moonbitlang/core] bench immut/sorted_map/sorted_map_build_bench_test.mbt:84 ("bench SortedMap constructor almost ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 587.46 µs ±   1.95 µs   585.01 µs … 590.86 µs  in 10 ×    171 runs
+[moonbitlang/core] bench immut/sorted_map/sorted_map_build_bench_test.mbt:90 ("bench SortedMap constructor random n=10000") ok
+time (mean ± σ)         range (min … max) 
+   1.42 ms ±   5.68 µs     1.41 ms …   1.43 ms  in 10 ×     71 runs
+[moonbitlang/core] bench immut/sorted_map/merge_bench_test.mbt:29 ("bench merge disjoint n=1000") ok
+time (mean ± σ)         range (min … max) 
+   6.12 µs ± 281.39 ns     5.97 µs …   6.91 µs  in 10 ×  16544 runs
+[moonbitlang/core] bench immut/sorted_map/merge_bench_test.mbt:36 ("bench merge disjoint n=5000") ok
+time (mean ± σ)         range (min … max) 
+   8.53 µs ±  59.09 ns     8.43 µs …   8.60 µs  in 10 ×  11726 runs
+[moonbitlang/core] bench immut/sorted_map/merge_bench_test.mbt:43 ("bench merge disjoint n=10000") ok
+time (mean ± σ)         range (min … max) 
+   9.69 µs ±  86.84 ns     9.58 µs …   9.81 µs  in 10 ×  10334 runs
+[moonbitlang/core] bench immut/sorted_map/merge_bench_test.mbt:50 ("bench merge overlapping 50% n=1000") ok
+time (mean ± σ)         range (min … max) 
+  24.64 µs ± 195.63 ns    24.34 µs …  24.91 µs  in 10 ×   4074 runs
+[moonbitlang/core] bench immut/sorted_map/merge_bench_test.mbt:57 ("bench merge overlapping 50% n=5000") ok
+time (mean ± σ)         range (min … max) 
+ 129.30 µs ± 611.17 ns   128.19 µs … 130.25 µs  in 10 ×    781 runs
+[moonbitlang/core] bench immut/sorted_map/merge_bench_test.mbt:64 ("bench merge overlapping 50% n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 221.47 µs ± 873.00 ns   219.81 µs … 222.61 µs  in 10 ×    435 runs
+[moonbitlang/core] bench immut/sorted_map/merge_bench_test.mbt:71 ("bench merge identical n=1000") ok
+time (mean ± σ)         range (min … max) 
+  32.90 µs ± 242.02 ns    32.59 µs …  33.26 µs  in 10 ×   2566 runs
+[moonbitlang/core] bench immut/sorted_map/merge_bench_test.mbt:78 ("bench merge identical n=5000") ok
+time (mean ± σ)         range (min … max) 
+ 182.69 µs ± 948.48 ns   181.36 µs … 184.05 µs  in 10 ×    548 runs
+[moonbitlang/core] bench immut/sorted_map/merge_bench_test.mbt:85 ("bench merge interleaved n=1000") ok
+time (mean ± σ)         range (min … max) 
+ 129.95 µs ± 614.48 ns   129.06 µs … 130.86 µs  in 10 ×    771 runs
+[moonbitlang/core] bench immut/sorted_map/merge_bench_test.mbt:92 ("bench merge interleaved n=5000") ok
+time (mean ± σ)         range (min … max) 
+ 651.23 µs ±   3.16 µs   647.36 µs … 655.76 µs  in 10 ×    155 runs
+[moonbitlang/core] bench immut/sorted_map/merge_bench_test.mbt:99 ("bench merge small into large n=100+10000") ok
+time (mean ± σ)         range (min … max) 
+  11.82 µs ±  96.41 ns    11.69 µs …  11.93 µs  in 10 ×   8445 runs
+[moonbitlang/core] bench immut/sorted_map/filter_bench_test.mbt:16 ("bench filter keep all n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 608.82 µs ±  31.96 µs   593.33 µs … 698.25 µs  in 10 ×    168 runs
+[moonbitlang/core] bench immut/sorted_map/filter_bench_test.mbt:22 ("bench filter keep 99% n=100000") ok
+time (mean ± σ)         range (min … max) 
+   1.13 ms ±  22.00 µs     1.11 ms …   1.17 ms  in 10 ×     91 runs
+[moonbitlang/core] bench immut/sorted_map/filter_bench_test.mbt:28 ("bench filter keep half n=100000") ok
+time (mean ± σ)         range (min … max) 
+   2.77 ms ±  38.06 µs     2.73 ms …   2.87 ms  in 10 ×     36 runs
+[moonbitlang/core] bench immut/sorted_map/filter_bench_test.mbt:34 ("bench filter drop all n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 315.11 µs ±   1.48 µs   312.43 µs … 317.31 µs  in 10 ×    320 runs
+[moonbitlang/core] bench immut/sorted_map/filter_bench_test.mbt:40 ("bench filter keep all n=31") ok
+time (mean ± σ)         range (min … max) 
+ 192.99 ns ±   2.33 ns   191.23 ns … 197.44 ns  in 10 × 100000 runs
+[moonbitlang/core] bench immut/sorted_map/filter_bench_test.mbt:46 ("bench filter drop all n=31") ok
+time (mean ± σ)         range (min … max) 
+ 117.48 ns ±   0.74 ns   116.35 ns … 118.63 ns  in 10 × 100000 runs
+[moonbitlang/core] bench immut/sorted_map/balance_bench_test.mbt:43 ("bench SortedMap::insert ascending n=10000") ok
+time (mean ± σ)         range (min … max) 
+   3.93 ms ±  39.51 µs     3.88 ms …   3.98 ms  in 10 ×     27 runs
+[moonbitlang/core] bench immut/sorted_map/balance_bench_test.mbt:49 ("bench SortedMap::insert scrambled n=10000") ok
+time (mean ± σ)         range (min … max) 
+   3.72 ms ± 149.49 µs     3.63 ms …   4.11 ms  in 10 ×     28 runs
+[moonbitlang/core] bench immut/sorted_map/balance_bench_test.mbt:55 ("bench SortedMap::remove ascending n=10000") ok
+time (mean ± σ)         range (min … max) 
+   2.71 ms ±  16.01 µs     2.68 ms …   2.72 ms  in 10 ×     38 runs
+[moonbitlang/core] bench immut/sorted_map/balance_bench_test.mbt:68 ("bench SortedMap::remove scrambled n=10000") ok
+time (mean ± σ)         range (min … max) 
+   3.43 ms ±  17.65 µs     3.40 ms …   3.46 ms  in 10 ×     29 runs
+[moonbitlang/core] bench immut/sorted_map/balance_bench_test.mbt:81 ("bench SortedMap::get ascending-built n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 368.67 µs ±   4.01 µs   364.85 µs … 379.16 µs  in 10 ×    271 runs
+[moonbitlang/core] bench immut/sorted_map/balance_bench_test.mbt:96 ("bench SortedMap::get scrambled-built n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 369.31 µs ±   1.77 µs   366.98 µs … 371.59 µs  in 10 ×    271 runs
+[moonbitlang/core] bench immut/sorted_set/sorted_set_build_bench_test.mbt:51 ("bench SortedSet constructor reverse n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 213.00 µs ±   6.96 µs   209.05 µs … 232.20 µs  in 10 ×    483 runs
+[moonbitlang/core] bench immut/sorted_set/sorted_set_build_bench_test.mbt:57 ("bench SortedSet::from_iter ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+   3.87 ms ±  22.52 µs     3.83 ms …   3.89 ms  in 10 ×     27 runs
+[moonbitlang/core] bench immut/sorted_set/sorted_set_build_bench_test.mbt:63 ("bench SortedSet::from_iter almost ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+   3.88 ms ±  20.95 µs     3.85 ms …   3.91 ms  in 10 ×     27 runs
+[moonbitlang/core] bench immut/sorted_set/sorted_set_build_bench_test.mbt:69 ("bench SortedSet::from_iter rev almost ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+   4.48 ms ±  38.68 µs     4.42 ms …   4.54 ms  in 10 ×     23 runs
+[moonbitlang/core] bench immut/sorted_set/sorted_set_build_bench_test.mbt:75 ("bench SortedSet::from_iter random n=10000") ok
+time (mean ± σ)         range (min … max) 
+   3.68 ms ±  23.57 µs     3.66 ms …   3.72 ms  in 10 ×     27 runs
+[moonbitlang/core] bench immut/sorted_set/sorted_set_build_bench_test.mbt:81 ("bench SortedSet constructor ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 222.41 µs ±  10.65 µs   216.68 µs … 252.10 µs  in 10 ×    458 runs
+[moonbitlang/core] bench immut/sorted_set/sorted_set_build_bench_test.mbt:87 ("bench SortedSet constructor almost ordered n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 245.94 µs ±   4.42 µs   241.71 µs … 254.45 µs  in 10 ×    414 runs
+[moonbitlang/core] bench immut/sorted_set/sorted_set_build_bench_test.mbt:93 ("bench SortedSet constructor random n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 524.68 µs ±  11.84 µs   514.85 µs … 546.52 µs  in 10 ×    192 runs
+[moonbitlang/core] bench immut/sorted_set/balance_bench_test.mbt:41 ("bench SortedSet::insert ascending n=10000") ok
+time (mean ± σ)         range (min … max) 
+   3.75 ms ±   8.51 µs     3.74 ms …   3.76 ms  in 10 ×     28 runs
+[moonbitlang/core] bench immut/sorted_set/balance_bench_test.mbt:47 ("bench SortedSet::insert scrambled n=10000") ok
+time (mean ± σ)         range (min … max) 
+   3.61 ms ±   7.46 µs     3.60 ms …   3.63 ms  in 10 ×     28 runs
+[moonbitlang/core] bench immut/sorted_set/balance_bench_test.mbt:53 ("bench SortedSet::remove ascending n=10000") ok
+time (mean ± σ)         range (min … max) 
+   2.58 ms ± 885.83 ns     2.58 ms …   2.58 ms  in 10 ×     39 runs
+[moonbitlang/core] bench immut/sorted_set/balance_bench_test.mbt:66 ("bench SortedSet::remove scrambled n=10000") ok
+time (mean ± σ)         range (min … max) 
+   3.26 ms ±  28.86 µs     3.25 ms …   3.34 ms  in 10 ×     26 runs
+[moonbitlang/core] bench immut/sorted_set/balance_bench_test.mbt:79 ("bench SortedSet::contains ascending-built n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 777.67 µs ± 729.14 ns   776.84 µs … 778.91 µs  in 10 ×    129 runs
+[moonbitlang/core] bench immut/sorted_set/balance_bench_test.mbt:94 ("bench SortedSet::contains scrambled-built n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 659.19 µs ±   3.08 µs   654.28 µs … 662.78 µs  in 10 ×    152 runs
+[moonbitlang/core] bench immut/vector/vector_iter_bench_test.mbt:24 ("bench Vector::iter fold n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 657.61 µs ±  14.15 µs   648.97 µs … 685.15 µs  in 10 ×    154 runs
+[moonbitlang/core] bench immut/vector/vector_iter_bench_test.mbt:30 ("bench Vector::iter each n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 684.02 µs ± 297.16 ns   683.67 µs … 684.59 µs  in 10 ×    146 runs
+[moonbitlang/core] bench immut/vector/vector_iter_bench_test.mbt:40 ("bench Vector::iter to_array n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 793.97 µs ±  50.74 µs   776.66 µs … 938.22 µs  in 10 ×    129 runs
+[moonbitlang/core] bench immut/vector/vector_iter_bench_test.mbt:46 ("bench Vector::for-in n=100000") ok
+time (mean ± σ)         range (min … max) 
+ 678.71 µs ± 418.24 ns   678.15 µs … 679.37 µs  in 10 ×    148 runs
+[moonbitlang/core] bench immut/vector/vector_contains_bench_test.mbt:24 ("bench Vector::contains missing n=100000") ok
+time (mean ± σ)         range (min … max) 
+  53.52 µs ±  20.71 ns    53.50 µs …  53.56 µs  in 10 ×   1867 runs
+[moonbitlang/core] bench immut/vector/vector_contains_bench_test.mbt:30 ("bench Vector::contains tree-end n=100000") ok
+time (mean ± σ)         range (min … max) 
+  53.48 µs ±  33.59 ns    53.45 µs …  53.54 µs  in 10 ×   1869 runs
+[moonbitlang/core] bench immut/vector/vector_contains_bench_test.mbt:36 ("bench Vector::contains tail-end n=100000") ok
+time (mean ± σ)         range (min … max) 
+  53.58 µs ±  63.35 ns    53.51 µs …  53.70 µs  in 10 ×   1865 runs
+[moonbitlang/core] bench internal/strconv/parse_double_bench_test.mbt:48 ("bench parse_double fast digits n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 348.88 µs ± 713.31 ns   348.52 µs … 350.88 µs  in 10 ×    288 runs
+[moonbitlang/core] bench internal/strconv/parse_double_bench_test.mbt:55 ("bench parse_double underscores n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 443.15 µs ±   9.77 µs   436.31 µs … 460.94 µs  in 10 ×    207 runs
+[moonbitlang/core] bench internal/strconv/parse_double_bench_test.mbt:62 ("bench parse_double long mantissa n=4096") ok
+time (mean ± σ)         range (min … max) 
+ 441.27 µs ± 824.98 ns   440.27 µs … 442.76 µs  in 10 ×    228 runs
+[moonbitlang/core] bench json/to_json_bytes_bench_test.mbt:16 ("bench ToJson for Bytes all byte values n=4096") ok
+time (mean ± σ)         range (min … max) 
+  31.06 µs ±  12.11 ns    31.03 µs …  31.07 µs  in 10 ×   3195 runs
+[moonbitlang/core] bench json/to_json_bytes_bench_test.mbt:22 ("bench ToJson for Bytes printable n=4096") ok
+time (mean ± σ)         range (min … max) 
+  10.70 µs ±   8.75 ns    10.69 µs …  10.72 µs  in 10 ×   9316 runs
+[moonbitlang/core] bench json/stringify_indent_bench_test.mbt:45 ("bench Json::stringify deep wide indent=2 n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 385.86 µs ± 146.89 ns   385.61 µs … 386.04 µs  in 10 ×    260 runs
+[moonbitlang/core] bench json/stringify_indent_bench_test.mbt:54 ("bench Json::stringify compact n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 300.25 µs ±  11.73 µs   295.85 µs … 333.52 µs  in 10 ×    342 runs
+[moonbitlang/core] bench json/stringify_indent_bench_test.mbt:60 ("bench Json::stringify shallow wide indent=2 n=500") ok
+time (mean ± σ)         range (min … max) 
+ 448.45 µs ± 426.29 ns   447.75 µs … 449.03 µs  in 10 ×    226 runs
+[moonbitlang/core] bench json/stringify_indent_bench_test.mbt:66 ("bench Json::stringify shallow wide compact n=500") ok
+time (mean ± σ)         range (min … max) 
+ 261.60 µs ± 229.71 ns   261.18 µs … 261.84 µs  in 10 ×    376 runs
+[moonbitlang/core] bench json/stringify_escape_bench_test.mbt:24 ("bench Json::stringify strings no escape n=2048") ok
+time (mean ± σ)         range (min … max) 
+  60.90 µs ±   1.46 µs    59.97 µs …  63.54 µs  in 10 ×   1663 runs
+[moonbitlang/core] bench json/stringify_escape_bench_test.mbt:30 ("bench Json::stringify strings slash no escape n=2048") ok
+time (mean ± σ)         range (min … max) 
+  60.05 µs ±  33.73 ns    60.02 µs …  60.13 µs  in 10 ×   1667 runs
+[moonbitlang/core] bench json/stringify_escape_bench_test.mbt:36 ("bench Json::stringify strings slash escaped n=2048") ok
+time (mean ± σ)         range (min … max) 
+ 189.96 µs ±   8.40 µs   186.90 µs … 213.80 µs  in 10 ×    535 runs
+[moonbitlang/core] bench json/stringify_escape_bench_test.mbt:42 ("bench Json::stringify strings quotes controls n=2048") ok
+time (mean ± σ)         range (min … max) 
+ 163.85 µs ± 340.34 ns   163.64 µs … 164.78 µs  in 10 ×    611 runs
+[moonbitlang/core] bench json/stringify_escape_bench_test.mbt:48 ("bench Json::stringify 2KB prose one newline n=64") ok
+time (mean ± σ)         range (min … max) 
+ 185.86 µs ±  68.86 ns   185.77 µs … 185.98 µs  in 10 ×    538 runs
+[moonbitlang/core] bench json/stringify_escape_bench_test.mbt:55 ("bench Json::stringify 2KB prose one late newline n=64") ok
+time (mean ± σ)         range (min … max) 
+  37.35 µs ±  32.88 ns    37.31 µs …  37.41 µs  in 10 ×   2671 runs
+[moonbitlang/core] bench json/parse_bench_test.mbt:45 ("bench json parse mixed object array n=1000") ok
+time (mean ± σ)         range (min … max) 
+   2.46 ms ±   2.09 µs     2.46 ms …   2.47 ms  in 10 ×     41 runs
+[moonbitlang/core] bench json/number_bench_test.mbt:64 ("bench json parse int array n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 479.80 µs ±  15.41 µs   473.11 µs … 521.19 µs  in 10 ×    210 runs
+[moonbitlang/core] bench json/number_bench_test.mbt:70 ("bench json parse float array n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 645.23 µs ±   9.45 µs   640.09 µs … 666.02 µs  in 10 ×    150 runs
+[moonbitlang/core] bench json/number_bench_test.mbt:76 ("bench json parse long mantissa array n=10000") ok
+time (mean ± σ)         range (min … max) 
+   1.27 ms ±   3.05 µs     1.27 ms …   1.28 ms  in 10 ×     79 runs
+[moonbitlang/core] bench json/lex_string_bench_test.mbt:41 ("bench json parse object with short keys n=1000") ok
+time (mean ± σ)         range (min … max) 
+ 213.82 µs ± 362.60 ns   213.26 µs … 214.31 µs  in 10 ×    467 runs
+[moonbitlang/core] bench json/lex_string_bench_test.mbt:57 ("bench json parse strings len=20 n=1000") ok
+time (mean ± σ)         range (min … max) 
+ 137.98 µs ± 243.89 ns   137.69 µs … 138.34 µs  in 10 ×    726 runs
+[moonbitlang/core] bench json/lex_string_bench_test.mbt:64 ("bench json parse strings len=64 n=1000") ok
+time (mean ± σ)         range (min … max) 
+ 181.60 µs ±   7.36 µs   179.02 µs … 202.54 µs  in 10 ×    558 runs
+[moonbitlang/core] bench json/lex_string_bench_test.mbt:70 ("bench json parse strings len=1024 n=64") ok
+time (mean ± σ)         range (min … max) 
+ 100.16 µs ±  63.62 ns   100.06 µs … 100.27 µs  in 10 ×    998 runs
+[moonbitlang/core] bench json/lex_string_bench_test.mbt:76 ("bench json parse single string len=65536") ok
+time (mean ± σ)         range (min … max) 
+  90.83 µs ±  85.83 ns    90.72 µs …  90.97 µs  in 10 ×   1105 runs
+[moonbitlang/core] bench json/lex_string_bench_test.mbt:82 ("bench json parse strings len=1040 escape every 100 n=64") ok
+time (mean ± σ)         range (min … max) 
+  61.34 µs ± 405.98 ns    60.74 µs …  61.97 µs  in 10 ×   1645 runs
+[moonbitlang/core] bench json/lex_string_bench_test.mbt:97 ("bench json parse strings dense escapes n=1000") ok
+time (mean ± σ)         range (min … max) 
+ 302.93 µs ± 251.01 ns   302.54 µs … 303.21 µs  in 10 ×    321 runs
+[moonbitlang/core] bench json/lex_string_bench_test.mbt:111 ("bench json parse strings len=36 n=1000") ok
+time (mean ± σ)         range (min … max) 
+ 140.39 µs ±   5.22 µs   138.06 µs … 154.98 µs  in 10 ×    723 runs
+[moonbitlang/core] bench json/lex_string_bench_test.mbt:118 ("bench json parse strings len=128 n=1000") ok
+time (mean ± σ)         range (min … max) 
+ 298.08 µs ± 311.99 ns   297.69 µs … 298.67 µs  in 10 ×    336 runs
+[moonbitlang/core] bench json/lex_string_bench_test.mbt:124 ("bench json parse strings len=136 n=1000") ok
+time (mean ± σ)         range (min … max) 
+ 308.43 µs ±   1.03 µs   306.75 µs … 309.61 µs  in 10 ×    327 runs
+[moonbitlang/core] bench json/json_inspect_bench_test.mbt:16 ("bench json_inspect passing Int") ok
+time (mean ± σ)         range (min … max) 
+ 272.38 ns ±   0.27 ns   272.04 ns … 272.87 ns  in 10 × 100000 runs
+[moonbitlang/core] bench json/from_json_map_bench_test.mbt:25 ("bench Map::from_json entries=10000") ok
+time (mean ± σ)         range (min … max) 
+ 660.78 µs ±   1.13 µs   658.69 µs … 661.66 µs  in 10 ×    152 runs
+[moonbitlang/core] bench json/from_json_map_bench_test.mbt:34 ("bench Map::from_json entries=100000") ok
+time (mean ± σ)         range (min … max) 
+  11.83 ms ± 238.19 µs    11.68 ms …  12.18 ms  in 10 ×      9 runs
+[moonbitlang/core] bench json/from_json_map_bench_test.mbt:45 ("bench Map::from_json entries=15000") ok
+time (mean ± σ)         range (min … max) 
+   1.64 ms ±  74.70 µs     1.60 ms …   1.79 ms  in 10 ×     63 runs
+[moonbitlang/core] bench json/from_json_map_bench_test.mbt:54 ("bench Map::from_json entries=120000") ok
+time (mean ± σ)         range (min … max) 
+  13.61 ms ±   5.72 µs    13.60 ms …  13.62 ms  in 10 ×      8 runs
+[moonbitlang/core] bench json/from_json_map_bench_test.mbt:65 ("bench Map::from_json entries=100 source_capacity=131072") ok
+time (mean ± σ)         range (min … max) 
+   6.18 µs ±  15.43 ns     6.17 µs …   6.21 µs  in 10 ×  16463 runs
+[moonbitlang/core] bench json/from_json_bench_test.mbt:31 ("bench from_json Array[Array[Int]] 500x50") ok
+time (mean ± σ)         range (min … max) 
+ 179.51 µs ±  67.27 ns   179.43 µs … 179.62 µs  in 10 ×    557 runs
+[moonbitlang/core] bench json/from_json_bench_test.mbt:41 ("bench from_json Array[Double] n=10000") ok
+time (mean ± σ)         range (min … max) 
+  50.72 µs ± 929.32 ns    50.32 µs …  53.33 µs  in 10 ×   1986 runs
+[moonbitlang/core] bench json/from_json_bench_test.mbt:51 ("bench from_json Map[String, Int] n=1000") ok
+time (mean ± σ)         range (min … max) 
+  59.19 µs ±  33.88 ns    59.14 µs …  59.23 µs  in 10 ×   1688 runs
+[moonbitlang/core] bench lazy_list/concat_bench_test.mbt:40 ("bench LazyList build and traverse n=2048") ok
+time (mean ± σ)         range (min … max) 
+ 269.20 µs ±   1.25 µs   265.80 µs … 270.20 µs  in 10 ×    380 runs
+[moonbitlang/core] bench lazy_list/concat_bench_test.mbt:49 ("bench LazyList re-traverse a forced list n=2048") ok
+time (mean ± σ)         range (min … max) 
+  65.19 µs ± 703.89 ns    63.93 µs …  66.28 µs  in 10 ×   1487 runs
+[moonbitlang/core] bench lazy_list/concat_bench_test.mbt:57 ("bench LazyList left-nested concat, build only n=2048") ok
+time (mean ± σ)         range (min … max) 
+ 416.13 µs ±   9.98 µs   408.10 µs … 436.63 µs  in 10 ×    244 runs
+[moonbitlang/core] bench lazy_list/concat_bench_test.mbt:62 ("bench LazyList left-nested concat, build and traverse n=2048") ok
+time (mean ± σ)         range (min … max) 
+ 993.59 µs ±  34.43 µs   926.02 µs …   1.02 ms  in 10 ×     82 runs
+[moonbitlang/core] bench lazy_list/concat_bench_test.mbt:69 ("bench LazyList concat while consuming n=2048") ok
+time (mean ± σ)         range (min … max) 
+ 904.66 µs ±  27.52 µs   881.35 µs … 978.28 µs  in 10 ×    111 runs
+[moonbitlang/core] bench lexbuf/lexbuf_bench_test.mbt:47 ("bench Lexbuf retained token chunks=10000 size=1") ok
+time (mean ± σ)         range (min … max) 
+ 456.55 µs ± 888.19 ns   455.95 µs … 458.99 µs  in 10 ×    220 runs
+[moonbitlang/core] bench lexbuf/lexbuf_bench_test.mbt:52 ("bench Lexbuf retained token chunks=1250 size=8") ok
+time (mean ± σ)         range (min … max) 
+  98.37 µs ±  68.35 ns    98.29 µs …  98.50 µs  in 10 ×   1005 runs
+[moonbitlang/core] bench lexbuf/lexbuf_bench_test.mbt:57 ("bench Lexbuf retained token chunks=157 size=64") ok
+time (mean ± σ)         range (min … max) 
+  50.25 µs ±  51.97 ns    50.19 µs …  50.33 µs  in 10 ×   1987 runs
+[moonbitlang/core] bench lexbuf/lexbuf_bench_test.mbt:62 ("bench Lexbuf retained token chunks=20 size=512") ok
+time (mean ± σ)         range (min … max) 
+  42.40 µs ±  61.69 ns    42.33 µs …  42.50 µs  in 10 ×   2346 runs
+[moonbitlang/core] bench math/complex/complex_bench_wbtest.mbt:25 ("bench mul (1000 ops)") ok
+time (mean ± σ)         range (min … max) 
+   1.39 µs ±  52.58 ns     1.37 µs …   1.53 µs  in 10 ×  72990 runs
+[moonbitlang/core] bench math/complex/complex_bench_wbtest.mbt:39 ("bench div (1000 ops)") ok
+time (mean ± σ)         range (min … max) 
+   4.68 µs ±  87.62 ns     4.62 µs …   4.83 µs  in 10 ×  24506 runs
+[moonbitlang/core] bench math/complex/complex_bench_wbtest.mbt:53 ("bench abs (1000 ops)") ok
+time (mean ± σ)         range (min … max) 
+   4.71 µs ±  12.52 ns     4.69 µs …   4.73 µs  in 10 ×  25642 runs
+[moonbitlang/core] bench math/complex/complex_bench_wbtest.mbt:65 ("bench exp (1000 ops)") ok
+time (mean ± σ)         range (min … max) 
+  60.65 µs ±  37.53 ns    60.59 µs …  60.70 µs  in 10 ×   1648 runs
+[moonbitlang/core] bench math/complex/complex_bench_wbtest.mbt:78 ("bench ln (1000 ops)") ok
+time (mean ± σ)         range (min … max) 
+  43.69 µs ±  43.15 ns    43.63 µs …  43.74 µs  in 10 ×   2291 runs
+[moonbitlang/core] bench math/complex/complex_bench_wbtest.mbt:91 ("bench sin (1000 ops)") ok
+time (mean ± σ)         range (min … max) 
+  79.34 µs ±   4.17 µs    77.71 µs …  91.04 µs  in 10 ×   1287 runs
+[moonbitlang/core] bench math/complex/complex_bench_wbtest.mbt:104 ("bench sqrt (1000 ops)") ok
+time (mean ± σ)         range (min … max) 
+   7.46 µs ±   5.21 ns     7.45 µs …   7.46 µs  in 10 ×  13427 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:41 ("bench sin, 1024 arguments in [-10, 10]") ok
+time (mean ± σ)         range (min … max) 
+  44.35 µs ±  10.51 ns    44.33 µs …  44.36 µs  in 10 ×   2255 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:46 ("bench sin, 1024 arguments in [-1e9, 1e9]") ok
+time (mean ± σ)         range (min … max) 
+  67.98 µs ± 126.29 ns    67.92 µs …  68.33 µs  in 10 ×   1473 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:51 ("bench cos, 1024 arguments in [-10, 10]") ok
+time (mean ± σ)         range (min … max) 
+  42.19 µs ± 922.28 ns    41.57 µs …  43.59 µs  in 10 ×   2402 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:56 ("bench cos, 1024 arguments in [-1e9, 1e9]") ok
+time (mean ± σ)         range (min … max) 
+  66.95 µs ± 168.82 ns    66.87 µs …  67.43 µs  in 10 ×   1496 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:61 ("bench @math.sin, 1024 arguments in [-10, 10]") ok
+time (mean ± σ)         range (min … max) 
+  25.88 µs ± 100.86 ns    25.80 µs …  26.16 µs  in 10 ×   3116 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:66 ("bench @math.sin, 1024 arguments in [-1e9, 1e9]") ok
+time (mean ± σ)         range (min … max) 
+ 306.57 µs ± 265.85 ns   306.27 µs … 306.92 µs  in 10 ×    325 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:71 ("bench @math.cos, 1024 arguments in [-10, 10]") ok
+time (mean ± σ)         range (min … max) 
+  26.71 µs ±   9.53 ns    26.69 µs …  26.73 µs  in 10 ×   3735 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:76 ("bench @math.cos, 1024 arguments in [-1e9, 1e9]") ok
+time (mean ± σ)         range (min … max) 
+ 307.58 µs ± 498.64 ns   307.12 µs … 308.86 µs  in 10 ×    324 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:81 ("bench tan, 1024 arguments in [-pi, pi]") ok
+time (mean ± σ)         range (min … max) 
+  75.33 µs ±  32.29 ns    75.30 µs …  75.38 µs  in 10 ×   1328 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:86 ("bench tan, 1024 arguments in [0, 1e9]") ok
+time (mean ± σ)         range (min … max) 
+ 111.45 µs ±   5.42 µs   109.19 µs … 126.17 µs  in 10 ×    915 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:91 ("bench @math.tan, 1024 arguments in [-pi, pi]") ok
+time (mean ± σ)         range (min … max) 
+  40.62 µs ± 838.76 ns    40.08 µs …  41.93 µs  in 10 ×   2495 runs
+[moonbitlang/core] bench math/correctly_rounded/bench_wbtest.mbt:96 ("bench @math.tan, 1024 arguments in [0, 1e9]") ok
+time (mean ± σ)         range (min … max) 
+ 311.71 µs ± 369.80 ns   311.01 µs … 312.22 µs  in 10 ×    320 runs
+[moonbitlang/core] bench math/correctly_rounded/atan_bench_wbtest.mbt:49 ("bench asin, 1024 arguments in [-1, 1]") ok
+time (mean ± σ)         range (min … max) 
+ 100.23 µs ±  18.32 ns   100.20 µs … 100.25 µs  in 10 ×    998 runs
+[moonbitlang/core] bench math/correctly_rounded/atan_bench_wbtest.mbt:54 ("bench acos, 1024 arguments in [-1, 1]") ok
+time (mean ± σ)         range (min … max) 
+ 101.48 µs ± 175.01 ns   101.37 µs … 101.97 µs  in 10 ×    987 runs
+[moonbitlang/core] bench math/correctly_rounded/atan_bench_wbtest.mbt:59 ("bench atan2, 1024 argument pairs") ok
+time (mean ± σ)         range (min … max) 
+  73.95 µs ±   4.49 µs    71.78 µs …  83.39 µs  in 10 ×   1392 runs
+[moonbitlang/core] bench math/correctly_rounded/atan_bench_wbtest.mbt:64 ("bench @math.asin, 1024 arguments in [-1, 1]") ok
+time (mean ± σ)         range (min … max) 
+   5.53 µs ±  19.24 ns     5.52 µs …   5.58 µs  in 10 ×  18065 runs
+[moonbitlang/core] bench math/correctly_rounded/atan_bench_wbtest.mbt:69 ("bench @math.acos, 1024 arguments in [-1, 1]") ok
+time (mean ± σ)         range (min … max) 
+   5.32 µs ±  25.13 ns     5.31 µs …   5.39 µs  in 10 ×  18788 runs
+[moonbitlang/core] bench math/correctly_rounded/atan_bench_wbtest.mbt:74 ("bench @math.atan2, 1024 argument pairs") ok
+time (mean ± σ)         range (min … max) 
+  17.50 µs ± 131.42 ns    17.35 µs …  17.68 µs  in 10 ×   5612 runs
+[moonbitlang/core] bench math/correctly_rounded/atan_bench_wbtest.mbt:79 ("bench atan, 1024 arguments in [-10, 10]") ok
+time (mean ± σ)         range (min … max) 
+  83.63 µs ±   1.77 µs    82.52 µs …  87.07 µs  in 10 ×   1211 runs
+[moonbitlang/core] bench math/correctly_rounded/atan_bench_wbtest.mbt:84 ("bench @math.atan, 1024 arguments in [-10, 10]") ok
+time (mean ± σ)         range (min … max) 
+  10.30 µs ± 502.16 ns    10.06 µs …  11.65 µs  in 10 ×   9893 runs
+[moonbitlang/core] bench mime/mime_bench_wbtest.mbt:16 ("bench parse_media_type simple") ok
+time (mean ± σ)         range (min … max) 
+ 305.88 ns ±   0.16 ns   305.68 ns … 306.12 ns  in 10 × 100000 runs
+[moonbitlang/core] bench mime/mime_bench_wbtest.mbt:25 ("bench parse_media_type quoted and escaped") ok
+time (mean ± σ)         range (min … max) 
+ 877.20 ns ±   0.39 ns   876.62 ns … 877.85 ns  in 10 × 100000 runs
+[moonbitlang/core] bench mime/mime_bench_wbtest.mbt:34 ("bench parse_media_type rfc2231 utf8") ok
+time (mean ± σ)         range (min … max) 
+   1.30 µs ±   4.98 ns     1.29 µs …   1.30 µs  in 10 ×  77317 runs
+[moonbitlang/core] bench mime/mime_bench_wbtest.mbt:43 ("bench parse_media_type rfc2231 continuation") ok
+time (mean ± σ)         range (min … max) 
+   2.30 µs ±   2.99 ns     2.30 µs …   2.31 µs  in 10 ×  43258 runs
+[moonbitlang/core] bench mime/mime_bench_wbtest.mbt:52 ("bench format_media_type simple") ok
+time (mean ± σ)         range (min … max) 
+ 219.95 ns ±   0.18 ns   219.70 ns … 220.18 ns  in 10 × 100000 runs
+[moonbitlang/core] bench mime/mime_bench_wbtest.mbt:61 ("bench format_media_type multi quoted") ok
+time (mean ± σ)         range (min … max) 
+ 559.82 ns ±   0.19 ns   559.59 ns … 560.20 ns  in 10 × 100000 runs
+[moonbitlang/core] bench mime/mime_bench_wbtest.mbt:74 ("bench format_media_type rfc2231 utf8") ok
+time (mean ± σ)         range (min … max) 
+ 495.11 ns ±  42.37 ns   477.69 ns … 613.61 ns  in 10 × 100000 runs
+[moonbitlang/core] bench net/url/url_bench_wbtest.mbt:16 ("bench parse simple") ok
+time (mean ± σ)         range (min … max) 
+ 251.09 ns ±   0.32 ns   250.73 ns … 251.58 ns  in 10 × 100000 runs
+[moonbitlang/core] bench net/url/url_bench_wbtest.mbt:25 ("bench parse full") ok
+time (mean ± σ)         range (min … max) 
+ 610.44 ns ±   6.77 ns   607.16 ns … 627.62 ns  in 10 × 100000 runs
+[moonbitlang/core] bench net/url/url_bench_wbtest.mbt:34 ("bench parse ipv6") ok
+time (mean ± σ)         range (min … max) 
+ 364.98 ns ±   0.34 ns   364.53 ns … 365.43 ns  in 10 × 100000 runs
+[moonbitlang/core] bench net/url/url_bench_wbtest.mbt:43 ("bench to_string full") ok
+time (mean ± σ)         range (min … max) 
+ 140.91 ns ±   0.19 ns   140.71 ns … 141.26 ns  in 10 × 100000 runs
+[moonbitlang/core] bench net/url/url_bench_wbtest.mbt:51 ("bench resolve_reference") ok
+time (mean ± σ)         range (min … max) 
+ 290.74 ns ±   0.37 ns   290.38 ns … 291.50 ns  in 10 × 100000 runs
+[moonbitlang/core] bench net/url/url_bench_wbtest.mbt:61 ("bench decode_query simple") ok
+time (mean ± σ)         range (min … max) 
+ 458.40 ns ±   0.52 ns   457.64 ns … 459.36 ns  in 10 × 100000 runs
+[moonbitlang/core] bench net/url/url_bench_wbtest.mbt:70 ("bench decode_query percent") ok
+time (mean ± σ)         range (min … max) 
+ 654.80 ns ±   0.93 ns   653.77 ns … 656.30 ns  in 10 × 100000 runs
+[moonbitlang/core] bench net/url/url_bench_wbtest.mbt:79 ("bench encode_query") ok
+time (mean ± σ)         range (min … max) 
+ 287.31 ns ±   0.29 ns   286.94 ns … 287.78 ns  in 10 × 100000 runs
+[moonbitlang/core] bench quickcheck/shrink_collection_bench_test.mbt:16 ("bench shrink Array first candidate size=10000") ok
+time (mean ± σ)         range (min … max) 
+ 476.01 ns ±   0.30 ns   475.51 ns … 476.46 ns  in 10 × 100000 runs
+[moonbitlang/core] bench quickcheck/shrink_collection_bench_test.mbt:22 ("bench shrink List first candidate size=10000") ok
+time (mean ± σ)         range (min … max) 
+ 306.47 µs ±   9.32 µs   302.17 µs … 331.75 µs  in 10 ×    331 runs
+[moonbitlang/core] bench quickcheck/generator_bench_test.mbt:16 ("bench Generator::zip_with n=1000000") ok
+time (mean ± σ)         range (min … max) 
+  39.89 ms ±  15.27 µs    39.87 ms …  39.91 ms  in 10 ×      3 runs
+[moonbitlang/core] bench quickcheck/arbitrary_string_bench_test.mbt:16 ("bench Arbitrary String size=10000 count=100") ok
+time (mean ± σ)         range (min … max) 
+   4.78 ms ±  12.93 µs     4.75 ms …   4.79 ms  in 10 ×     21 runs
+[moonbitlang/core] bench random/random_test.mbt:513 ("bench random") ok
+time (mean ± σ)         range (min … max) 
+  25.14 ms ±  19.32 µs    25.11 ms …  25.17 ms  in 10 ×      4 runs
+[moonbitlang/core] bench set/set_algebra_bench_test.mbt:26 ("bench Set::union String 10k 50% overlap") ok
+time (mean ± σ)         range (min … max) 
+ 973.40 µs ±  11.91 µs   967.51 µs …   1.00 ms  in 10 ×     98 runs
+[moonbitlang/core] bench set/set_algebra_bench_test.mbt:33 ("bench Set::union Int 10k 50% overlap") ok
+time (mean ± σ)         range (min … max) 
+ 787.26 µs ±  29.96 µs   772.00 µs … 856.24 µs  in 10 ×    130 runs
+[moonbitlang/core] bench set/set_algebra_bench_test.mbt:40 ("bench Set::intersection String 10k 50% overlap") ok
+time (mean ± σ)         range (min … max) 
+ 542.55 µs ± 660.52 ns   541.92 µs … 543.73 µs  in 10 ×    185 runs
+[moonbitlang/core] bench set/set_algebra_bench_test.mbt:47 ("bench Set::difference String 10k 50% overlap") ok
+time (mean ± σ)         range (min … max) 
+ 553.84 µs ± 559.66 ns   552.99 µs … 554.94 µs  in 10 ×    182 runs
+[moonbitlang/core] bench set/set_algebra_bench_test.mbt:54 ("bench Set::is_subset String 10k true") ok
+time (mean ± σ)         range (min … max) 
+ 161.55 µs ± 703.09 ns   160.11 µs … 162.15 µs  in 10 ×    618 runs
+[moonbitlang/core] bench set/set_algebra_bench_test.mbt:61 ("bench Set == String 10k") ok
+time (mean ± σ)         range (min … max) 
+ 161.02 µs ± 457.67 ns   160.53 µs … 162.00 µs  in 10 ×    619 runs
+[moonbitlang/core] bench set/set_algebra_bench_test.mbt:68 ("bench Set == Int 10k") ok
+time (mean ± σ)         range (min … max) 
+ 114.70 µs ±   3.38 µs   111.29 µs … 123.25 µs  in 10 ×    874 runs
+[moonbitlang/core] bench set/linked_hash_set_bench_test.mbt:19 ("bench Set::insert n=50000") ok
+time (mean ± σ)         range (min … max) 
+   3.29 ms ±  18.75 µs     3.28 ms …   3.34 ms  in 10 ×     31 runs
+[moonbitlang/core] bench set/linked_hash_set_bench_test.mbt:30 ("bench Set::contains n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.02 ms ±   3.23 µs     1.01 ms …   1.02 ms  in 10 ×     97 runs
+[moonbitlang/core] bench set/linked_hash_set_bench_test.mbt:47 ("bench Set::contains miss n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.09 ms ± 524.89 ns     1.09 ms …   1.09 ms  in 10 ×     92 runs
+[moonbitlang/core] bench set/linked_hash_set_bench_test.mbt:67 ("bench Set::insert+remove n=50000") ok
+time (mean ± σ)         range (min … max) 
+   5.06 ms ±   8.77 µs     5.05 ms …   5.08 ms  in 10 ×     20 runs
+[moonbitlang/core] bench set/linked_hash_set_bench_test.mbt:86 ("bench Set::filter n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 592.02 µs ±  25.63 µs   581.65 µs … 662.58 µs  in 10 ×    172 runs
+[moonbitlang/core] bench set/linked_hash_set_bench_test.mbt:92 ("bench Set comprehension filter n=50000") ok
+time (mean ± σ)         range (min … max) 
+   1.14 ms ±   1.85 µs     1.13 ms …   1.14 ms  in 10 ×     89 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:32 ("bench V128 i64x2_add n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.44 µs ±   0.84 ns     5.43 µs …   5.44 µs  in 10 ×  18359 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:44 ("bench V128 i32x4_add n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.44 µs ±   3.44 ns     5.43 µs …   5.44 µs  in 10 ×  18380 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:56 ("bench V128 i8x16_add n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.50 µs ± 114.98 ns     5.43 µs …   5.68 µs  in 10 ×  18371 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:68 ("bench V128 i8x16_splat n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.47 µs ± 189.47 ns     5.41 µs …   6.01 µs  in 10 ×  18475 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:79 ("bench V128 i8x16_extract_lane_u n=10000") ok
+time (mean ± σ)         range (min … max) 
+   8.85 µs ± 244.58 ns     8.69 µs …   9.21 µs  in 10 ×  10857 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:93 ("bench V128 i8x16_replace_lane n=10000") ok
+time (mean ± σ)         range (min … max) 
+  39.29 µs ±   6.85 ns    39.28 µs …  39.30 µs  in 10 ×   2545 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:108 ("bench V128 i8x16_bitmask n=10000") ok
+time (mean ± σ)         range (min … max) 
+   7.55 µs ± 130.66 ns     7.47 µs …   7.75 µs  in 10 ×  12895 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:120 ("bench V128 load/store n=10000") ok
+time (mean ± σ)         range (min … max) 
+  32.51 µs ±  10.14 ns    32.50 µs …  32.52 µs  in 10 ×   3074 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:135 ("bench V128 load8x8_u n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.42 µs ±   1.41 ns     5.41 µs …   5.42 µs  in 10 ×  18446 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:147 ("bench V128 load8x8_s n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.46 µs ±  84.75 ns     5.41 µs …   5.64 µs  in 10 ×  16908 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:159 ("bench V128 load16x4_u n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.49 µs ± 128.37 ns     5.41 µs …   5.72 µs  in 10 ×  18453 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:171 ("bench V128 load16x4_s n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.41 µs ±   1.57 ns     5.41 µs …   5.42 µs  in 10 ×  18447 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:183 ("bench V128 load32x2_u n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.42 µs ±   1.32 ns     5.41 µs …   5.42 µs  in 10 ×  18448 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:195 ("bench V128 load32x2_s n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.42 µs ±   3.05 ns     5.41 µs …   5.42 µs  in 10 ×  18452 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:207 ("bench V128 load_splat n=10000") ok
+time (mean ± σ)         range (min … max) 
+  22.01 µs ± 699.86 ns    21.67 µs …  23.84 µs  in 10 ×   4613 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:223 ("bench V128 load8_lane n=10000") ok
+time (mean ± σ)         range (min … max) 
+  39.40 µs ±  71.68 ns    39.36 µs …  39.60 µs  in 10 ×   2538 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:235 ("bench V128 load16_lane n=10000") ok
+time (mean ± σ)         range (min … max) 
+  39.34 µs ±  21.41 ns    39.32 µs …  39.38 µs  in 10 ×   2539 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:247 ("bench V128 load32_lane n=10000") ok
+time (mean ± σ)         range (min … max) 
+  39.48 µs ±  35.07 ns    39.44 µs …  39.53 µs  in 10 ×   2534 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:259 ("bench V128 load64_lane n=10000") ok
+time (mean ± σ)         range (min … max) 
+  35.23 µs ±   8.07 ns    35.22 µs …  35.24 µs  in 10 ×   2715 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:271 ("bench V128 extend i8x16 to i16x8 n=10000") ok
+time (mean ± σ)         range (min … max) 
+  11.00 µs ± 374.69 ns    10.83 µs …  12.01 µs  in 10 ×   9215 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:285 ("bench V128 extend i16x8 to i32x4 n=10000") ok
+time (mean ± σ)         range (min … max) 
+  10.83 µs ±   7.67 ns    10.83 µs …  10.85 µs  in 10 ×   9213 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:299 ("bench V128 extend i32x4 to i64x2 n=10000") ok
+time (mean ± σ)         range (min … max) 
+  10.84 µs ±  19.36 ns    10.83 µs …  10.88 µs  in 10 ×   9208 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:313 ("bench V128 all_true n=10000") ok
+time (mean ± σ)         range (min … max) 
+  23.93 µs ±  38.88 ns    23.89 µs …  23.99 µs  in 10 ×   4167 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:337 ("bench V128 bitmask all widths n=10000") ok
+time (mean ± σ)         range (min … max) 
+  16.77 µs ±  30.53 ns    16.71 µs …  16.80 µs  in 10 ×   5957 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:353 ("bench V128 swizzle n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.54 µs ± 269.33 ns     5.43 µs …   6.28 µs  in 10 ×  18349 runs
+[moonbitlang/core] bench simd/v128_bench_test.mbt:371 ("bench V128 shuffle n=10000") ok
+time (mean ± σ)         range (min … max) 
+  10.99 µs ± 240.95 ns    10.84 µs …  11.48 µs  in 10 ×   9198 runs
+[moonbitlang/core] bench simd/splat_bench_test.mbt:16 ("bench byte splat and XOR n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.42 µs ±   0.85 ns     5.42 µs …   5.42 µs  in 10 ×  18422 runs
+[moonbitlang/core] bench simd/splat_bench_test.mbt:28 ("bench UInt16 splat and XOR n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.43 µs ±  10.00 ns     5.42 µs …   5.45 µs  in 10 ×  18429 runs
+[moonbitlang/core] bench simd/byte_binary_bench_test.mbt:16 ("bench byte subtraction n=10000") ok
+time (mean ± σ)         range (min … max) 
+   5.43 µs ±   1.84 ns     5.43 µs …   5.44 µs  in 10 ×  17973 runs
+[moonbitlang/core] bench simd/byte_binary_bench_test.mbt:31 ("bench mixed byte operations n=10000") ok
+time (mean ± σ)         range (min … max) 
+  22.25 µs ± 923.83 ns    21.79 µs …  24.15 µs  in 10 ×   4579 runs
+[moonbitlang/core] bench sorted_map/reverse_range_bench_test.mbt:16 ("reverse iter n=16384") ok
+time (mean ± σ)         range (min … max) 
+ 360.31 µs ± 255.33 ns   360.00 µs … 360.85 µs  in 10 ×    276 runs
+[moonbitlang/core] bench sorted_map/reverse_range_bench_test.mbt:22 ("reverse keys n=16384") ok
+time (mean ± σ)         range (min … max) 
+ 189.30 µs ± 119.86 ns   189.07 µs … 189.45 µs  in 10 ×    528 runs
+[moonbitlang/core] bench sorted_map/reverse_range_bench_test.mbt:28 ("reverse values n=16384") ok
+time (mean ± σ)         range (min … max) 
+ 191.73 µs ± 129.76 ns   191.56 µs … 191.92 µs  in 10 ×    522 runs
+[moonbitlang/core] bench sorted_map/reverse_range_bench_test.mbt:34 ("range bounds middle n=8192") ok
+time (mean ± σ)         range (min … max) 
+ 157.57 µs ± 103.09 ns   157.42 µs … 157.73 µs  in 10 ×    600 runs
+[moonbitlang/core] bench sorted_map/reverse_range_bench_test.mbt:47 ("reverse range bounds middle n=8192") ok
+time (mean ± σ)         range (min … max) 
+ 158.80 µs ±   5.82 µs   156.46 µs … 175.05 µs  in 10 ×    632 runs
+[moonbitlang/core] bench sorted_map/reverse_range_bench_test.mbt:60 ("range bounds unbounded n=16384") ok
+time (mean ± σ)         range (min … max) 
+ 312.34 µs ± 458.75 ns   311.80 µs … 313.03 µs  in 10 ×    318 runs
+[moonbitlang/core] bench sorted_map/reverse_range_bench_test.mbt:73 ("reverse range bounds unbounded n=16384") ok
+time (mean ± σ)         range (min … max) 
+ 307.36 µs ± 177.48 ns   307.13 µs … 307.67 µs  in 10 ×    324 runs
+[moonbitlang/core] bench sorted_map/reverse_range_bench_test.mbt:86 ("reverse iter take n=8") ok
+time (mean ± σ)         range (min … max) 
+ 447.28 ns ±   0.21 ns   446.92 ns … 447.63 ns  in 10 × 100000 runs
+[moonbitlang/core] bench sorted_map/reverse_range_bench_test.mbt:94 ("range bounds take n=8") ok
+time (mean ± σ)         range (min … max) 
+ 421.11 ns ±   0.35 ns   420.73 ns … 421.64 ns  in 10 × 100000 runs
+[moonbitlang/core] bench sorted_map/reverse_range_bench_test.mbt:108 ("reverse range bounds take n=8") ok
+time (mean ± σ)         range (min … max) 
+ 395.33 ns ±   0.36 ns   394.70 ns … 395.80 ns  in 10 × 100000 runs
+[moonbitlang/core] bench sorted_map/reverse_range_bench_test.mbt:122 ("forward iter n=16384 control") ok
+time (mean ± σ)         range (min … max) 
+ 366.02 µs ± 564.15 ns   365.71 µs … 367.54 µs  in 10 ×    274 runs
+[moonbitlang/core] bench sorted_map/iter_bench_test.mbt:21 ("bench sorted_map iter n=16384") ok
+time (mean ± σ)         range (min … max) 
+ 373.58 µs ±  16.15 µs   367.34 µs … 418.84 µs  in 10 ×    272 runs
+[moonbitlang/core] bench sorted_map/iter_bench_test.mbt:27 ("bench sorted_map keys n=16384") ok
+time (mean ± σ)         range (min … max) 
+ 245.79 µs ±   5.23 µs   242.05 µs … 254.24 µs  in 10 ×    406 runs
+[moonbitlang/core] bench sorted_map/iter_bench_test.mbt:33 ("bench sorted_map values n=16384") ok
+time (mean ± σ)         range (min … max) 
+ 243.25 µs ± 249.51 ns   243.00 µs … 243.65 µs  in 10 ×    405 runs
+[moonbitlang/core] bench sorted_map/iter_bench_test.mbt:39 ("bench sorted_map iter take n=8") ok
+time (mean ± σ)         range (min … max) 
+ 528.99 ns ±   0.48 ns   528.37 ns … 529.65 ns  in 10 × 100000 runs
+[moonbitlang/core] bench sorted_map/iter_bench_test.mbt:47 ("bench sorted_map empty iter") ok
+time (mean ± σ)         range (min … max) 
+  56.01 ns ±   0.18 ns    55.76 ns …  56.35 ns  in 10 × 100000 runs
+[moonbitlang/core] bench sorted_map/iter_bench_test.mbt:53 ("bench sorted_map iter string keys and values n=16384") ok
+time (mean ± σ)         range (min … max) 
+ 375.58 µs ± 175.78 ns   375.29 µs … 375.87 µs  in 10 ×    267 runs
+[moonbitlang/core] bench sorted_map/iter_bench_test.mbt:64 ("bench sorted_map rev_iter n=16384 control") ok
+time (mean ± σ)         range (min … max) 
+ 372.24 µs ±  20.48 µs   363.96 µs … 428.90 µs  in 10 ×    274 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:16 ("bench SortedMap build ascending n=10000") ok
+time (mean ± σ)         range (min … max) 
+ 203.31 µs ± 152.11 ns   203.11 µs … 203.61 µs  in 10 ×    491 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:22 ("bench SortedMap build ascending n=100000") ok
+time (mean ± σ)         range (min … max) 
+   2.14 ms ±   3.08 µs     2.13 ms …   2.14 ms  in 10 ×     47 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:28 ("bench SortedMap build descending n=100000") ok
+time (mean ± σ)         range (min … max) 
+   2.14 ms ±   3.13 µs     2.14 ms …   2.15 ms  in 10 ×     47 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:34 ("bench SortedMap build shuffled n=100000") ok
+time (mean ± σ)         range (min … max) 
+  29.78 ms ± 642.64 µs    29.35 ms …  30.88 ms  in 10 ×      4 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:40 ("bench SortedMap build ascending prefix then duplicate n=100000") ok
+time (mean ± σ)         range (min … max) 
+   2.20 ms ± 100.17 µs     2.15 ms …   2.43 ms  in 10 ×     47 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:49 ("bench SortedMap build descending prefix then duplicate n=100000") ok
+time (mean ± σ)         range (min … max) 
+   2.15 ms ±   6.71 µs     2.14 ms …   2.17 ms  in 10 ×     47 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:58 ("bench SortedMap build ascending prefix then reversal n=100000") ok
+time (mean ± σ)         range (min … max) 
+   2.15 ms ±   4.40 µs     2.15 ms …   2.16 ms  in 10 ×     47 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:67 ("bench SortedMap build descending prefix then reversal n=100000") ok
+time (mean ± σ)         range (min … max) 
+   2.16 ms ±  29.30 µs     2.14 ms …   2.22 ms  in 10 ×     47 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:76 ("bench SortedMap merge disjoint n=10000+10000") ok
+time (mean ± σ)         range (min … max) 
+   2.99 ms ±   1.31 µs     2.99 ms …   2.99 ms  in 10 ×     34 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:83 ("bench SortedMap merge overlapping n=10000+10000") ok
+time (mean ± σ)         range (min … max) 
+   3.34 ms ± 126.05 µs     3.29 ms …   3.68 ms  in 10 ×     31 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:102 ("bench insertion-built merge disjoint") ok
+time (mean ± σ)         range (min … max) 
+   2.86 ms ±  49.38 µs     2.84 ms …   2.97 ms  in 10 ×     36 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:109 ("bench insertion-built merge overlapping") ok
+time (mean ± σ)         range (min … max) 
+   2.73 ms ±   4.48 µs     2.73 ms …   2.74 ms  in 10 ×     37 runs
+[moonbitlang/core] bench sorted_map/build_bench_test.mbt:116 ("bench build and merge disjoint") ok
+time (mean ± σ)         range (min … max) 
+   3.54 ms ±   1.57 µs     3.54 ms …   3.54 ms  in 10 ×     29 runs
+[moonbitlang/core] bench sorted_set/sorted_set_bench_test.mbt:22 ("bench SortedSet::to_array Int n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 405.03 µs ± 148.48 ns   404.80 µs … 405.22 µs  in 10 ×    248 runs
+[moonbitlang/core] bench sorted_set/sorted_set_bench_test.mbt:30 ("bench SortedSet::to_array Ref n=50000") ok
+time (mean ± σ)         range (min … max) 
+ 568.04 µs ±  28.47 µs   557.92 µs … 648.70 µs  in 10 ×    180 runs
+[moonbitlang/core] bench string/regex_bench_test.mbt:16 ("bench regex /aa?b/ on 1MB string") ok
+time (mean ± σ)         range (min … max) 
+   2.28 ms ±   3.79 µs     2.28 ms …   2.29 ms  in 10 ×     44 runs
+[moonbitlang/core] bench string/regex_bench_test.mbt:23 ("bench regex phone lines") ok
+time (mean ± σ)         range (min … max) 
+   2.77 µs ±   5.25 ns     2.77 µs …   2.78 µs  in 10 ×  36058 runs
+[moonbitlang/core] bench string/regex_bench_test.mbt:43 ("bench regex large pattern") ok
+time (mean ± σ)         range (min … max) 
+   1.74 ms ±   3.78 µs     1.73 ms …   1.75 ms  in 10 ×     58 runs
+[moonbitlang/core] bench string/regex_bench_test.mbt:93 ("bench regex periodic literal n=3000") ok
+time (mean ± σ)         range (min … max) 
+   2.19 s ±  13.61 ms     2.18 s …   2.21 s  in 10 ×      1 runs
+Total tests: 840, passed: 840, failed: 0.
