@@ -312,7 +312,7 @@ async fn run_status_badge(matches : @argparse.Matches) -> Unit {
 }
 
 ///|
-async fn main {
+fn main {
   try {
     let matches = @argparse.Command(
       "dashboard",
