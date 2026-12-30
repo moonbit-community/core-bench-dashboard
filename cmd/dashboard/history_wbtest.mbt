@@ -49,8 +49,8 @@ async fn write_current(data_dir : String, date : String, mean : Double) -> Unit 
   let stdout = join3(out_dir, "logs", "stdout.log")
   let stderr = join3(out_dir, "logs", "stderr.log")
   ensure_dir(join(out_dir, "logs"))
-  @fs.write_file(stdout, "stdout \{mean}\n", create_mode=CreateOrTruncate)
-  @fs.write_file(stderr, "stderr \{mean}\n", create_mode=CreateOrTruncate)
+  @fs.write_text(stdout, "stdout \{mean}\n", create_mode=CreateOrTruncate)
+  @fs.write_text(stderr, "stderr \{mean}\n", create_mode=CreateOrTruncate)
   write_file(
     join(out_dir, "data.jsonl"),
     @core_bench.stringify_jsonl(history_metadata(date), [
@@ -62,7 +62,7 @@ async fn write_current(data_dir : String, date : String, mean : Double) -> Unit 
 ///|
 async test "update_history replaces same-day entries, rewrites log paths, and prunes to retention" {
   let root = @fs.tmpdir(prefix="core-bench-history-")
-  defer (@fs.rmdir(root, recursive=true) catch { _ => () })
+  defer (@fs.remove(root, recursive=true) catch { _ => () })
   let data_dir = join(root, "data/core-bench")
   for day in 1..<=15 {
     let name = "2026-05-\{if day < 10 { "0" } else { "" }}\{day}"
@@ -86,7 +86,7 @@ async test "update_history replaces same-day entries, rewrites log paths, and pr
     Some(join3(history_dir, "logs", "stdout.log")),
   )
   assert_eq(
-    @fs.read_file(history.records[0].stdout_path.unwrap()).text(),
+    @fs.read_text(history.records[0].stdout_path.unwrap()),
     "stdout 10\n",
   )
 
@@ -97,7 +97,7 @@ async test "update_history replaces same-day entries, rewrites log paths, and pr
   let history = read_jsonl_file(history_path)
   assert_eq(history.records[0].mean_us, Some(20.0))
   assert_eq(
-    @fs.read_file(history.records[0].stdout_path.unwrap()).text(),
+    @fs.read_text(history.records[0].stdout_path.unwrap()),
     "stdout 20\n",
   )
 }
@@ -105,7 +105,7 @@ async test "update_history replaces same-day entries, rewrites log paths, and pr
 ///|
 async test "update_history refuses a date that is not a calendar day" {
   let root = @fs.tmpdir(prefix="core-bench-history-")
-  defer (@fs.rmdir(root, recursive=true) catch { _ => () })
+  defer (@fs.remove(root, recursive=true) catch { _ => () })
   try
     update_history(join(root, "data/core-bench"), "2026-5-24", 14) |> ignore
   catch {
@@ -145,7 +145,7 @@ async test "a day that measured nothing is not folded into history" {
   // The whole point: a day of failures must not become the day the next run is
   // compared against, or every benchmark reads `new` the morning after.
   let root = @fs.tmpdir(prefix="core-bench-history-")
-  defer (@fs.rmdir(root, recursive=true) catch { _ => () })
+  defer (@fs.remove(root, recursive=true) catch { _ => () })
   let data_dir = join(root, "data/core-bench")
   write_current(data_dir, "2026-05-23", 10.0)
   let (_, folded) = update_history(data_dir, "2026-05-23", 14)
@@ -175,12 +175,12 @@ async test "a day with one failed backend is still folded" {
   // Only a day that measured *nothing* is dropped. A partial failure still
   // carries real numbers for the backends that ran.
   let root = @fs.tmpdir(prefix="core-bench-history-")
-  defer (@fs.rmdir(root, recursive=true) catch { _ => () })
+  defer (@fs.remove(root, recursive=true) catch { _ => () })
   let data_dir = join(root, "data/core-bench")
   let out_dir = join3(data_dir, "current", @core_bench.DASHBOARD_OS)
   let stdout = join3(out_dir, "logs", "stdout.log")
   ensure_dir(join(out_dir, "logs"))
-  @fs.write_file(stdout, "stdout\n", create_mode=CreateOrTruncate)
+  @fs.write_text(stdout, "stdout\n", create_mode=CreateOrTruncate)
   write_file(
     join(out_dir, "data.jsonl"),
     @core_bench.stringify_jsonl(history_metadata("2026-05-24"), [

@@ -1,7 +1,7 @@
 // Running `moon bench` once per backend against a checked-out core tree.
 
 ///|
-const DEFAULT_BENCH_TIMEOUT_SECONDS : Int = 3600
+const DEFAULT_BENCH_TIMEOUT_SECONDS : Int32 = 3600
 
 ///|
 pub(all) struct CollectOptions {
@@ -9,14 +9,14 @@ pub(all) struct CollectOptions {
   os : String
   backends : Array[@core_bench.Backend]
   out_dir : String
-  bench_timeout_seconds : Int
+  bench_timeout_seconds : Int32
 }
 
 ///|
 /// How one `moon bench` invocation ended.
 priv struct ProcessResult {
   success : Bool
-  code : Int
+  code : Int32
   reason : String?
 }
 
@@ -29,13 +29,15 @@ priv struct LogPaths {
 
 ///|
 async fn run_git(args : Array[String], cwd : String) -> String {
-  let (code, stdout, stderr) = @process.collect_output("git", args, cwd~)
-  if code != 0 {
-    let message = stderr.text().trim().to_owned()
+  let result = @process.run("git", args, cwd~, stdout=Collect, stderr=Collect)
+  if result.exit_code != 0 {
+    let message = result.stderr_text().trim().to_owned()
     let detail = if message.is_empty() { "" } else { ": \{message}" }
-    fail("git \{args.join(" ")} failed with exit code \{code}\{detail}")
+    fail(
+      "git \{args.join(" ")} failed with exit code \{result.exit_code}\{detail}",
+    )
   }
-  stdout.text().trim().to_owned()
+  result.stdout_text().trim().to_owned()
 }
 
 ///|
@@ -99,23 +101,26 @@ fn command_for_backend(
 async fn run_bench_command(
   args : Array[String],
   cwd : String,
-  timeout_seconds : Int,
+  timeout_seconds : Int32,
   paths : LogPaths,
 ) -> ProcessResult {
   try {
-    let stdout = @process.redirect_to_file(
-      paths.stdout,
-      create_mode=CreateOrTruncate,
-    )
-    let stderr = @process.redirect_to_file(
-      paths.stderr,
-      create_mode=CreateOrTruncate,
-    )
-    let exit_code = @async.with_timeout_opt(timeout_seconds * 1000, () => {
-      @process.run(args[0], args[1:], cwd~, stdout~, stderr~)
+    let result = @async.with_timeout_opt(timeout_seconds * 1000, () => {
+      @process.run(
+        args[0],
+        args[1:],
+        cwd~,
+        stdout=ToFile(paths.stdout),
+        stderr=ToFile(paths.stderr),
+      )
     })
-    match exit_code {
-      Some(code) => { success: code == 0, code, reason: None }
+    match result {
+      Some(result) =>
+        {
+          success: result.exit_code == 0,
+          code: result.exit_code,
+          reason: None,
+        }
       None =>
         {
           success: false,
@@ -128,10 +133,10 @@ async fn run_bench_command(
       // The command never started, so its stderr log is the only place left to
       // say why.
       let message = "\{error}"
-      @fs.write_file(paths.stderr, message, create_mode=CreateOrTruncate) catch {
+      @fs.write_text(paths.stderr, message, create_mode=CreateOrTruncate) catch {
         _ => ()
       }
-      { success: false, code: 1, reason: Some(message) }
+      { success: false, code: 1, reason: Some(message), }
     }
   }
 }
@@ -184,9 +189,7 @@ async fn collect_backend(
     paths,
   )
   if !result.success {
-    let stderr = @fs.read_file(paths.stderr).text().trim().to_owned() catch {
-        _ => ""
-      }
+    let stderr = @fs.read_text(paths.stderr).trim().to_owned() catch { _ => "" }
     let reason = match result.reason {
       Some(reason) => reason
       None if stderr.is_empty() =>
@@ -196,7 +199,7 @@ async fn collect_backend(
     }
     return [command_error_record(backend, paths, command, reason)]
   }
-  let stdout = @fs.read_file(paths.stdout).text()
+  let stdout = @fs.read_text(paths.stdout)
   let records = @bench_parser.parse_moon_bench_output(stdout, backend).map(record => {
     ..record,
     stdout_path: Some(paths.stdout),
@@ -221,7 +224,7 @@ pub async fn collect_core_bench(
   let core_commit_sha = read_core_commit(options.core_dir)
   let temp_root = @fs.tmpdir(prefix="core-bench-")
   let records = []
-  defer (@fs.rmdir(temp_root, recursive=true) catch { _ => () })
+  defer (@fs.remove(temp_root, recursive=true) catch { _ => () })
   for backend in options.backends {
     for record in collect_backend(options, backend, temp_root) {
       records.push(record)

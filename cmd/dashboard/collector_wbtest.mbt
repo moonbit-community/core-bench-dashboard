@@ -33,9 +33,9 @@ const FAILING_MOON : String =
 
 ///|
 async fn run(command : String, args : Array[String], cwd : String) -> Unit {
-  let (code, _, stderr) = @process.collect_output(command, args, cwd~)
-  if code != 0 {
-    fail("\{command} \{args.join(" ")} failed: \{stderr.text()}")
+  let result = @process.run(command, args, cwd~, stdout=Discard, stderr=Collect)
+  if result.exit_code != 0 {
+    fail("\{command} \{args.join(" ")} failed: \{result.stderr_text()}")
   }
 }
 
@@ -45,7 +45,7 @@ async fn init_git_repo(path : String) -> Unit {
   run("git", ["init"], path)
   run("git", ["config", "user.email", "test@example.com"], path)
   run("git", ["config", "user.name", "Test User"], path)
-  @fs.write_file(
+  @fs.write_text(
     join(path, "README.md"),
     "# test\n",
     create_mode=CreateOrTruncate,
@@ -59,7 +59,7 @@ async fn init_git_repo(path : String) -> Unit {
 async fn install_fake_moon(bin_dir : String, script : String) -> Unit {
   @fs.mkdir(bin_dir, recursive=true)
   let fake_moon = join(bin_dir, "moon")
-  @fs.write_file(fake_moon, script, create_mode=CreateOrTruncate)
+  @fs.write_text(fake_moon, script, create_mode=CreateOrTruncate)
   @fs.chmod(fake_moon, 0o755)
 }
 
@@ -72,7 +72,7 @@ async fn with_fake_moon(
   let old_path = @env.get_env_var("PATH").unwrap_or("")
   defer {
     @env.set_env_var("PATH", old_path)
-    @fs.rmdir(root, recursive=true) catch {
+    @fs.remove(root, recursive=true) catch {
       _ => ()
     }
   }
@@ -109,7 +109,7 @@ async test "collect_core_bench captures a good run and explains a bad one" {
       .join(" ")
       .contains("moon bench --target wasm"),
     )
-    let stderr = @fs.read_file(records[0].stderr_path.unwrap()).text()
+    let stderr = @fs.read_text(records[0].stderr_path.unwrap())
     assert_true(stderr.contains("stderr line"))
   })
   with_fake_moon(FAILING_MOON, (core_dir, out_dir) => {
