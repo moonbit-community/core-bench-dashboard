@@ -52,7 +52,7 @@ fn env_or(name : String, fallback : String) -> String {
 
 ///|
 /// The first `limit` code units of a string.
-fn head(value : String, limit : Int) -> String {
+fn head(value : String, limit : Int32) -> String {
   if value.length() <= limit {
     value
   } else {
@@ -63,7 +63,7 @@ fn head(value : String, limit : Int) -> String {
 ///|
 /// Read a `data.jsonl`, treating a missing file as an empty one.
 async fn read_jsonl_file(path : String) -> @core_bench.Jsonl {
-  let text = @fs.read_file(path).text() catch {
+  let text = @fs.read_text(path) catch {
     _ => return @core_bench.Jsonl::empty()
   }
   @core_bench.parse_jsonl(text)
@@ -88,7 +88,7 @@ async fn ensure_dir(path : String) -> Unit {
 /// Write a file, creating every directory above it.
 async fn write_file(path : String, contents : String) -> Unit {
   ensure_dir(dirname(path))
-  @fs.write_file(path, contents, create_mode=CreateOrTruncate)
+  @fs.write_text(path, contents, create_mode=CreateOrTruncate)
 }
 
 ///|

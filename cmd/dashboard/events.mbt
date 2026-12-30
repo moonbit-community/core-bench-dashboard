@@ -8,9 +8,7 @@ fn events_path(data_dir : String) -> String {
 ///|
 /// Read the event log, treating a missing file as no open events.
 async fn read_events(data_dir : String) -> Array[@core_bench.RegressionEvent] {
-  let text = @fs.read_file(events_path(data_dir)).text() catch {
-    _ => return []
-  }
+  let text = @fs.read_text(events_path(data_dir)) catch { _ => return [] }
   @json.from_string(text) catch {
     _ => []
   }
@@ -22,10 +20,8 @@ async fn read_events(data_dir : String) -> Array[@core_bench.RegressionEvent] {
 /// A missing file is a valid state; a malformed one is not. `events.json` is
 /// derived and can be thrown away, but a note is the only copy of what someone
 /// concluded, so a typo must not quietly publish a run with it dropped.
-async fn read_note_file(path : String) -> @core_bench.Note? raise {
-  let text = @fs.read_file(path).text() catch {
-    _ => return None
-  }
+async fn read_note_file(path : String) -> @core_bench.Note? {
+  let text = @fs.read_text(path) catch { _ => return None }
   Some(@json.from_string(text)) catch {
     error => fail("Could not read \{path}: \{error}")
   }
@@ -36,10 +32,8 @@ async fn read_note_file(path : String) -> @core_bench.Note? raise {
 ///
 /// One file per note rather than one array, so the dashboard can link a reader
 /// straight at the file for a given step. A missing directory means no notes.
-async fn read_notes(dir : String) -> Array[@core_bench.Note] raise {
-  let names = @fs.readdir(dir, sort=true) catch {
-    _ => return []
-  }
+async fn read_notes(dir : String) -> Array[@core_bench.Note] {
+  let names = @fs.readdir(dir, sort=true) catch { _ => return [] }
   let notes = []
   for name in names {
     if !name.has_suffix(".json") {
@@ -61,7 +55,7 @@ async fn read_notes(dir : String) -> Array[@core_bench.Note] raise {
 pub async fn update_regression_events(
   data_dir : String,
   notes_dir : String,
-) -> (Array[@core_bench.RegressionEvent], Int, Int, Int) {
+) -> (Array[@core_bench.RegressionEvent], Int32, Int32, Int32) {
   let existing = read_events(data_dir)
   let data = read_dashboard_data(data_dir)
   let notes = read_notes(notes_dir)

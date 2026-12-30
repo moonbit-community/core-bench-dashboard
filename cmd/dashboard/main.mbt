@@ -25,8 +25,8 @@ fn option_or(
 fn option_int(
   matches : @argparse.Matches,
   name : String,
-  fallback : Int,
-) -> Int raise {
+  fallback : Int32,
+) -> Int32 raise {
   match option_value(matches, name) {
     Some(value) => @string.parse_int(value)
     None => fallback
@@ -339,7 +339,7 @@ fn main {
     }
   } catch {
     error => {
-      @stdio.stderr.write("\{error}\n")
+      @stdio.stderr.text.write("\{error}\n")
       @sys.exit(1)
     }
   }

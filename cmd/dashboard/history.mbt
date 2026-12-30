@@ -1,7 +1,7 @@
 // Folding the current day into history, pruning it, and reading it back.
 
 ///|
-pub const DEFAULT_HISTORY_RETENTION_DAYS : Int = 14
+pub const DEFAULT_HISTORY_RETENTION_DAYS : Int32 = 14
 
 ///|
 /// `YYYY-MM-DD`
@@ -49,9 +49,9 @@ async fn copy_current_logs_to_history(date : String, data_dir : String) -> Unit 
   for name in @fs.readdir(current) {
     let source = join(current, name)
     if @fs.kind(source) is Regular {
-      @fs.write_file(
+      @fs.write_binary(
         join(target, name),
-        @fs.read_file(source),
+        @fs.read_binary(source),
         create_mode=CreateOrTruncate,
       )
     }
@@ -82,7 +82,7 @@ async fn list_history_dates(data_dir : String) -> Array[String] {
 async fn remove_pruned_dates(data_dir : String, keep : Set[String]) -> Unit {
   for date in list_history_dates(data_dir) {
     if !keep.contains(date) {
-      @fs.rmdir(join3(data_dir, "history", date), recursive=true) catch {
+      @fs.remove(join3(data_dir, "history", date), recursive=true) catch {
         _ => ()
       }
     }
@@ -106,7 +106,7 @@ async fn remove_pruned_dates(data_dir : String, keep : Set[String]) -> Unit {
 pub async fn update_history(
   data_dir : String,
   date : String,
-  retention_days : Int,
+  retention_days : Int32,
 ) -> (@core_bench.HistoryIndex, Bool) {
   if !is_date(date) {
     fail("Invalid history date: \{date}")
@@ -157,7 +157,7 @@ async fn fold_current_into_history(
 /// Prune to the retention window and rewrite `history/index.json`.
 async fn rewrite_history_index(
   data_dir : String,
-  retention_days : Int,
+  retention_days : Int32,
 ) -> @core_bench.HistoryIndex {
   let dates = list_history_dates(data_dir)
   let keep_dates = if dates.length() <= retention_days {
@@ -197,7 +197,7 @@ pub async fn read_dashboard_data(
   )
   let index_path = join3(data_dir, "history", "index.json")
   let index : @core_bench.HistoryIndex? = Some(
-    @json.from_string(@fs.read_file(index_path).text()),
+    @json.from_string(@fs.read_text(index_path)),
   ) catch {
     _ => None
   }
@@ -206,10 +206,10 @@ pub async fn read_dashboard_data(
     for day in index.days {
       history.push(
         (
-          { date: day.date, data: read_jsonl_file(day.path) } :
+          { date: day.date, data: read_jsonl_file(day.path), } :
           @core_bench.HistoryEntry),
       )
     }
   }
-  { current, history, history_index: index }
+  { current, history, history_index: index, }
 }
